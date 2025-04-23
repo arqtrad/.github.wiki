@@ -19,7 +19,7 @@ que estruturam os sites dos Documentários.
   e fazer propostas de inclusão de dados,
   ou ainda oferecer apoio para o projeto.
   Para postar nas discussões,
-  basta [criar uma conta gratuita no GitHub] ---
+  basta [criar uma conta gratuita no GitHub] —
   e se for docente ou discente de uma escola ou universidade,
   pode [criar uma conta educacional] com alguns recursos a mais.
 
@@ -29,7 +29,7 @@ que estruturam os sites dos Documentários.
 
 [criar uma conta educacional]: https://github.com/education
 
-- 🗺️ No **[[Roteiro]]** do projeto encontrará os objetivos próximos
+- 🗺️ No **[[Roteiro]]** do projeto encontrará os objetivos imediatos
   a serem vencidos na implantação do projeto, bem como
   a visão de longo prazo que orienta o nosso trabalho.
 
@@ -75,7 +75,7 @@ serão ativados em tempo.
 Atualmente, os Documentários utilizam os seguintes sistemas
 para a estruturação e apresentação do conteúdo:
 
-- 🌐 [Eleventy](https://11ty.dev) para renderização dos sites;
+- 🎈 [Eleventy](https://11ty.dev) para renderização dos sites;
 - 🥾 [Bootstrap](https://getbootstrap.com) como base para os estilos de apresentação dos sites;
 - 🗺️ [Leaflet.js](https://leafletjs.com/) para apresentação dos mapas;
 - ⏳ [Knightlab TimelineJS 3](https://timeline.knightlab.com/) para apresentação das linhas do tempo;

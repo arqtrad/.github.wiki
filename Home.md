@@ -29,6 +29,10 @@ que estruturam os sites dos Documentários.
 
 [criar uma conta educacional]: https://github.com/education
 
+- 🗺️ No **[[Roteiro]]** do projeto encontrará os objetivos próximos
+  a serem vencidos na implantação do projeto, bem como
+  a visão de longo prazo que orienta o nosso trabalho.
+
 - 🗂️ O projeto está dividido em vários
   **repositórios** listados na [página principal].
   Cada repositório abriga um aspecto do projeto:

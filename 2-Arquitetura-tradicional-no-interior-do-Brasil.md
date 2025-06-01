@@ -9,6 +9,24 @@
 
 <!-- 8000 caracteres -->
 
+A originalidade deste projeto de pesquisa se dá em duas frentes: a do conteúdo dos objetos de estudo e a das ferramentas a serem implementadas para sua análise.
+
+Do ponto de vista do conteúdo, este projeto vai realizar uma amostragem da arquitetura tradicional e popular no interior do Brasil num escopo geográfico e tipológico inéditos. O resultado dessa documentação será um panorama abrangente da história da arquitetura doméstica nas regiões de Cerrado (incluindo o sertão do Cariri). Esse panorama permitirá romper com a superficialidade que caracterizou outras histórias abrangentes das casas no Brasil, por falta de base documental então disponível, bem como integrar pesquisas pontuais sobre localidades até o momento percebidas isoladamente umas das outras.
+
+Integrando ambos os aspectos, tecnológico e de conteúdo, a interpretação historiográfica e morfológica assistida por análises computadorizadas pretende fornecer um modelo de boas práticas que podem ser adotadas no campo da pesquisa em história da arquitetura. A capacidade de se tratar um conjunto amplo, no número de exemplos e na sua distribuição geográfica e cronológica, sem abrir mão do rigor e da representatividade no registro documental, é um trunfo para trabalhos futuros que abordem problemas de difusões, inovações e trocas culturais em larga escala.
+
+Não é de estranhar que o foco no período colonial adotado na bibliografia das décadas de 1970 e 80 tenha dado lugar ao predomínio dos séculos XIX e XX nos trabalhos mais recentes. Isso não se deve apenas à bem conhecida reavaliação do neoclassicismo e do ecletismo por parte das atuais gerações de pesquisadores. Em muitos casos, é a própria cronologia da arquitetura tradicional brasileira que vem sendo esclarecida, atribuindo-se ao século XIX ou mesmo ao XX casas que antes teriam sido rotuladas, genericamente, de coloniais ou simplesmente antigas. A maior precisão com que a nossa arquitetura popular vai sendo conhecida pode inclusive levar a uma reavaliação da periodização canônica, baseada em estilos eruditos.
+
+KLÜPPEL, Griselda Pinheiro. A casa e o clima: (trans)formações da arquitetura habitacional no Brasil (século XVII–século XIX). Tese (Doutorado em Arquitetura e Urbanismo)—Salvador: Universidade Federal da Bahia, Faculdade de Arquitetura, 21 dez. 2017.
+
+LIMA, Roberto Pastana Teixeira. Modelos portugueses e arquitetura brasileira : catálogo e análise das formas arquiteturais paulistas e lusitanas no oitocentos. Tese (Doutorado em História)—Campinas: Universidade Estadual de Campinas, Instituto de Filosofia e Ciências Humanas, 2001.
+
+PENIDO DE REZENDE, Marco Antônio et al. Técnicas construtivas vernaculares no Brasil. In: VIÑUALES, Graciela María (Org.). Arquitectura vernácula iberoamericana. Colección textos. Sevilla: Red AVI, 2013. 
+
+SILVA NETO, Eurípedes Afonso da. Panorama da arquitetura em Goiás : séculos XVIII, XIX e XX. Tese de Doutorado em Arquitetura e Urbanismo—Brasília: Universidade de Brasília, Faculdade de Arquitetura e Urbanismo, 21 jan. 2022.
+
+TOGNON, Marcos. O desenho e a história da técnica na arquitetura do Brasil colonial. Varia Historia, v. 27, n. 46, p. 547–556, dez. 2011. 
+
 
 ### Metodologia ###
 

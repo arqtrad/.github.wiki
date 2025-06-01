@@ -1,8 +1,27 @@
+## Projeto de pesquisa ##
+
+### Problema e objetivos ###
+
+<!-- 5000 caracteres -->
+
+
+### Justificativa e bibliografia ###
+
+<!-- 8000 caracteres -->
+
+
+### Metodologia ###
+
+<!-- 5000 caracteres -->
+
+
+## Planos de trabalho em andamento ##
+
 Esta página lista alguns planos de trabalho em andamento que tratam de aspectos do projeto de pesquisa.
 
-## Teatros de Pirenópolis ##
+### Teatros de Pirenópolis ###
 
-### Objetivos ###
+#### Objetivos ####
 
 Este plano de trabalho visa a estudar as particularidades arquitetônicas
 e a inserção urbana dos dois espaços de espetáculos tradicionais
@@ -37,7 +56,7 @@ propõe os seguintes objetivos específicos:
    e do Cine Pirineus ao longo dos séculos XX e XXI.
 
 
-### Metodologia ###
+#### Metodologia ####
 
 O trabalho que será realizado compreende o levantamento de informações
 na bibliografia secundária, a aquisição de materiais documentais em
@@ -70,14 +89,14 @@ A metodologia compreende, portanto, as seguintes etapas de execução:
    edificações ao longo do século XX.
 
 
-### Cronograma ###
+#### Cronograma ####
 
 
 
 
-## Teatros do Brasil imperial ##
+### Teatros do Brasil imperial ###
 
-### Objetivos ###
+#### Objetivos ####
 
 Este plano de trabalho visa a compilar uma tipologia das edificações
 teatrais existentes no Brasil durante o Império. Os teatros monumentais
@@ -104,7 +123,7 @@ no Império do Brasil, com base na bibliografia historiográfica.
   padronizando a representação gráfica dos documentos arquitetônicos.
 
 
-### Metodologia ###
+#### Metodologia ####
 
 O trabalho que será realizado compreende o levantamento de informações
 na bibliografia secundária, a aquisição de materiais documentais em
@@ -135,6 +154,6 @@ A metodologia compreende, portanto, as seguintes etapas de execução:
    desenhos técnicos com representação gráfica convencional.
 
 
-### Cronograma ###
+#### Cronograma ####
 
 

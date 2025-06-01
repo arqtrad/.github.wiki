@@ -4,6 +4,26 @@
 
 <!-- 5000 caracteres -->
 
+Este projeto investiga a arquitetura tradicional e popular no interior do Brasil, nomeadamente o Cerrado e sertão do Cariri. Por meio da documentação em massa de construções, proporá uma tipologia que mostre sua variação no tempo e no espaço, até hoje não sistematizada no seu conjunto. O panorama histórico resultante, além de sua relevância intrínseca para o aprofundamento do conhecimento acerca da arquitetura brasileira, poderá servir como baliza para o reconhecimento de tradições regionais no âmbito do patrimônio cultural.
+
+O recorte temático e geográfico da pesquisa responde à necessidade de oferecer uma visão abrangente da história da nossa arquitetura, assente sobre bases documentais sólidas. Ocupa, portanto, um meio termo entre as já desacreditadas generalizações sobre a uniformidade das casas tradicionais luso-brasileiras e os recortes pormenorizados da maioria das pesquisas recentes.
+
+Além de uma classificação geográfica e tipológica efetivamente baseada nas características construtivas e morfológicas das construções documentadas, esta pesquisa pretende fortalecer a revisão da cronologia da arquitetura tradicional no interior do Brasil. Essa revisão se dá tanto contra a cronologia estilística da arquitetura colonial–neoclássica–eclética baseada na bibliografia sobre os grandes centros urbanos do Nordeste e Sudeste, quanto contra o pressuposto de atemporalidade da construção vernacular, presumida mais por falta de compilação de datas do que por uma efetiva impossibilidade de conhecê-las.
+
+Objetivo geral: Constituir uma base de conhecimentos históricos, construtivos e geométricos sobre construções tradicionais das regiões do Cerrado e do sertão do Cariri — o qual apresenta afinidades de vegetação e clima com o Cerrado —, classificada segundo critérios tipológicos e cronológicos.
+
+Objetivos específicos:
+
+1. Fichar digitalmente as edificações com as informações básicas necessárias à sua identificação, georreferenciamento e, sempre que possível, cronologia e caracterização construtiva.
+
+2. Padronizar a representação gráfica das edificações usando todos os modelos digitais e/ou desenhos técnicos disponíveis em levantamentos existentes ou levantados pela própria equipe do projeto.
+
+3. Realizar análises digitais usando os metadados das fichas, sua distribuição geográfica e cronológica, de modo a discernir variações e convergências regionais, tipológicas e históricas.
+
+4. Estabelecer uma classificação da arquitetura tradicional e popular no território estudado, adotando para tanto critérios históricos, morfológicos e construtivos, e resultando em subáreas de abrangência geográfica e cronológica.
+
+5. Publicar os fichamentos e as análises em repositório online acessível ao público, tanto na forma de um site de divulgação quanto os dados brutos em formato de texto simples.
+
 
 ### Justificativa e bibliografia ###
 

@@ -52,6 +52,13 @@ TOGNON, Marcos. O desenho e a história da técnica na arquitetura do Brasil col
 
 <!-- 5000 caracteres -->
 
+Os objetivos serão atingidos por meio das seguintes ações:
+
+Este projeto de pesquisa estabelece um modelo de fichamento textual de registros de edificações, da sua iconografia histórica, e da sua representação geométrica e construtiva. Tal modelo pode ser imediatamente aproveitado para a criação de outras bases de dados de edificações e artefatos, e com grande flexibilidade, uma vez que o modelo de inserção de dados em arquivos de texto é totalmente independente dos programas que eventualmente venham a ser desenvolvidos e/ou usados para ler, visualizar e analisar os dados .
+
+Além disso, o modelo proposto será validado segundo os padrões nacionais e internacionais estabelecidos, tais como o Sistema Integrado de Conhecimento e Gestão (SICG) do IPHAN, o padrão LIDO (Lightweight Information Describing Objects) para descrição de obras de arte e arquitetura, e o modelo VRA Core de relacionamentos, especialmente desenvolvido para o domínio dos artefatos culturais históricos e arqueológicos.
+
+
 
 ## Planos de trabalho em andamento ##
 

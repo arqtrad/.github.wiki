@@ -37,27 +37,46 @@ Integrando ambos os aspectos, tecnológico e de conteúdo, a interpretação his
 
 Não é de estranhar que o foco no período colonial adotado na bibliografia das décadas de 1970 e 80 tenha dado lugar ao predomínio dos séculos XIX e XX nos trabalhos mais recentes. Isso não se deve apenas à bem conhecida reavaliação do neoclassicismo e do ecletismo por parte das atuais gerações de pesquisadores. Em muitos casos, é a própria cronologia da arquitetura tradicional brasileira que vem sendo esclarecida, atribuindo-se ao século XIX ou mesmo ao XX casas que antes teriam sido rotuladas, genericamente, de coloniais ou simplesmente antigas. A maior precisão com que a nossa arquitetura popular vai sendo conhecida pode inclusive levar a uma reavaliação da periodização canônica, baseada em estilos eruditos.
 
-KLÜPPEL, Griselda Pinheiro. A casa e o clima: (trans)formações da arquitetura habitacional no Brasil (século XVII–século XIX). Tese (Doutorado em Arquitetura e Urbanismo)—Salvador: Universidade Federal da Bahia, Faculdade de Arquitetura, 21 dez. 2017.
+GIL, J.; BEIRÃO, J.N.; MONTENEGRO, N.; et al. On the discovery of urban typologies: data mining the many dimensions of urban form. *Urban Morphology*, v. 16, n. 1, p. 27–40, 2012.
 
-LIMA, Roberto Pastana Teixeira. Modelos portugueses e arquitetura brasileira : catálogo e análise das formas arquiteturais paulistas e lusitanas no oitocentos. Tese (Doutorado em História)—Campinas: Universidade Estadual de Campinas, Instituto de Filosofia e Ciências Humanas, 2001.
+KLÜPPEL, Griselda Pinheiro. *A casa e o clima:* (trans)formações da arquitetura habitacional no Brasil (século XVII–século XIX). Tese (Doutorado em Arquitetura e Urbanismo)—Salvador: Universidade Federal da Bahia, Faculdade de Arquitetura, 21 dez. 2017.
 
-PENIDO DE REZENDE, Marco Antônio et al. Técnicas construtivas vernaculares no Brasil. In: VIÑUALES, Graciela María (Org.). Arquitectura vernácula iberoamericana. Colección textos. Sevilla: Red AVI, 2013. 
+LIMA, Roberto Pastana Teixeira. *Modelos portugueses e arquitetura brasileira* : catálogo e análise das formas arquiteturais paulistas e lusitanas no oitocentos. Tese (Doutorado em História)—Campinas: Universidade Estadual de Campinas, Instituto de Filosofia e Ciências Humanas, 2001.
 
-SILVA NETO, Eurípedes Afonso da. Panorama da arquitetura em Goiás : séculos XVIII, XIX e XX. Tese de Doutorado em Arquitetura e Urbanismo—Brasília: Universidade de Brasília, Faculdade de Arquitetura e Urbanismo, 21 jan. 2022.
+MESQUITA, Liana. *Cidades do nordeste:* do pote à rua: métodos construtivos tradicionais. Recife: CEPE, 2017.
 
-TOGNON, Marcos. O desenho e a história da técnica na arquitetura do Brasil colonial. Varia Historia, v. 27, n. 46, p. 547–556, dez. 2011. 
+MOURA, Ana Clara Mourão. Geoprocessamento na gestão do patrimônio histórico. *Fórum Patrimônio*, v. 2, n. 2, p. 127–157, 2008. Disponível em: <http://www.forumpatrimonio.com.br/view_full.php?articleID=137&modo=1>. Acesso em: 20 fev. 2012.
+
+PALAZZO, Pedro Paulo. Repensar a periodização da construção vernacular luso-brasileira: ou, como a nossa arquitetura tradicional é mais recente do que parece. *Oculum Ensaios*, v. 22, p. 1–19, 2025. Disponível em: <https://periodicos.puc-campinas.edu.br/oculum/article/view/10654>. Acesso em: 6 fev. 2025.
+
+PENIDO DE REZENDE, Marco Antônio et al. Técnicas construtivas vernaculares no Brasil. In: VIÑUALES, Graciela María (Org.). *Arquitectura vernácula iberoamericana.* Colección textos. Sevilla: Red AVI, 2013. 
+
+SILVA NETO, Eurípedes Afonso da. *Panorama da arquitetura em Goiás* : séculos XVIII, XIX e XX. Tese de Doutorado em Arquitetura e Urbanismo—Brasília: Universidade de Brasília, Faculdade de Arquitetura e Urbanismo, 21 jan. 2022.
+
+TOBIÁŠ, Pavel. BIM, GIS and semantic models of cultural heritage buildings. *Geoinformatics* FCE CTU, v. 15, p. 27, 2016.
+
+TOGNON, Marcos. O desenho e a história da técnica na arquitetura do Brasil colonial. *Varia Historia*, v. 27, n. 46, p. 547–556, dez. 2011. 
 
 
 ### Metodologia ###
 
 <!-- 5000 caracteres -->
 
-Os objetivos serão atingidos por meio das seguintes ações:
+Os objetivos desta pesquisa implicam uma sucessão de etapas consistindo em documentar, classificar e analisar vestígios materiais e registros gráficos da construção vernácula luso-brasileira de meados do século XVIII a meados do XX. O paradigma do Historic Building Information Modeling (HBIM) e os Sistemas de Informação Geográfica (SIG) formarão a espinha dorsal metodológica desta pesquisa. Mais do que ferramentas ou softwares específicos, o HBIM e o SIG implicam modos de olhar para a documentação coletada como um conjunto de dados e propriedades inteligíveis, para além de sua representação gráfica abstrata. Eles permitem padronizar a documentação de elementos construtivos e urbanísticos históricos, ao mesmo tempo representar a diversidade de soluções técnicas e formais, e submeter o conjunto de dados coletados a análises quantitativas.
 
-Este projeto de pesquisa estabelece um modelo de fichamento textual de registros de edificações, da sua iconografia histórica, e da sua representação geométrica e construtiva. Tal modelo pode ser imediatamente aproveitado para a criação de outras bases de dados de edificações e artefatos, e com grande flexibilidade, uma vez que o modelo de inserção de dados em arquivos de texto é totalmente independente dos programas que eventualmente venham a ser desenvolvidos e/ou usados para ler, visualizar e analisar os dados .
+O inventário crítico de práticas construtivas históricas é um instrumental capaz de apontar uma variedade de direções nas quais pode se dar a expansão do “alvo” da sustentabilidade. À semelhança do objeto desta pesquisa — os contextos edilícios tradicionais cuja ordem emergente buscaremos evidenciar —, o procedimento de elaboração do inventário procede, à medida do tratamento das fontes, por adaptações recorrentes do seu modelo de classificação. Essas adaptações serão mediadas pelo instrumental analítico dos estudos morfológicos urbanísticos e arquitetônicos.
 
-Além disso, o modelo proposto será validado segundo os padrões nacionais e internacionais estabelecidos, tais como o Sistema Integrado de Conhecimento e Gestão (SICG) do IPHAN, o padrão LIDO (Lightweight Information Describing Objects) para descrição de obras de arte e arquitetura, e o modelo VRA Core de relacionamentos, especialmente desenvolvido para o domínio dos artefatos culturais históricos e arqueológicos.
+A constituição do acervo documental necessário a qualquer análise será, portanto, nossa primeira e principal preocupação. Levantamentos arquitetônicos existentes se encontram dispersos em arquivos e, por vezes, em publicações variadas. O desafio metodológico consiste em sistematizar os dados extraídos desses levantamentos, de modo a torná-los comparáveis entre si. Essa sistematização compreende duas etapas interdependentes: a elaboração de ontologias classificatórias e a representação dos objetos da pesquisa por meio dessas ontologias. Assim, a leitura analítica das fontes documentais e dos levantamentos gráficos e cartográficos conduz à identificação de padrões espaciais e construtivos, que por sua vez empregaremos para organizar o material pesquisado.
 
+As três escalas que configuram nossa abordagem do objeto correspondem, também, a três categorias de ferramentas de apoio ao processamento do universo documental e gráfico. Na escala do parcelamento urbano, utilizaremos Sistemas de Informação Geográfica (SIG) para identificar padrões de dimensões lineares e de proporções de lotes recorrentes, associando-os às configurações arquitetônicas que eles comportam. O instrumental teórico da morfologia urbana, tal como concebido na escola morfológica italiana, permite extrair desses padrões identificados na cartografia os processos de crescimento, consolidação e reforma do tecido das cidades.
+
+As tipologias espaciais nas edificações estudadas podem, igualmente, ser analisadas por meio do SIG para evidenciar relações dimensionais e posicionais entre ambientes. Tais relações são codificadas pelas ferramentas da sintaxe espacial, tendo especial pertinência na escala da edificação os grafos de profundidade e os mapas de visibilidade.
+
+Os padrões construtivos, que evidenciam a persistência e a transformação de práticas profissionais e de modos de organização das cadeias produtivas vernáculas, podem ser documentados graficamente e por meio de modelos digitais tridimensionais. Para além da forma dos componentes da edificação, estes modelos devem conter metadados que identifiquem materiais empregados, procedimentos construtivos e, onde pertinente, sucessivas adaptações e alterações no tecido edificado. O estado da arte da pesquisa em construções históricas está atualmente voltado para o emprego de sistemas de Historic Building Information Modeling (HBIM). No HBIM, a representação tridimensional da edificação serve como suporte para a inclusão de informações semânticas, mas também para a modelagem e avaliação de cenários e prognósticos.
+
+Os resultados alcançados em cada escala de análise devem ser interpretados de modo sistêmico, atentando para as relações entre o substrato urbanístico portante, as configurações espaciais e edilícias realizáveis nos padrões de parcelamento do solo observados, e a materialização construtiva desses espaços arquitetônicos. As aproximações e divergências eventualmente verificadas no universo de objetos a serem documentados oferecerão os indícios para elaborar taxonomias de sistemas edilícios tradicionais.
+
+O modelo proposto será validado segundo os padrões nacionais e internacionais estabelecidos, tais como o Sistema Integrado de Conhecimento e Gestão (SICG) do IPHAN, o padrão LIDO (Lightweight Information Describing Objects) para descrição de obras de arte e arquitetura, e o modelo VRA Core de relacionamentos, especialmente desenvolvido para o domínio dos artefatos culturais históricos e arqueológicos.
 
 
 ## Planos de trabalho em andamento ##

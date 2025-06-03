@@ -88,18 +88,29 @@ Esta página lista alguns planos de trabalho em andamento que tratam de aspectos
 #### Objetivos ####
 
 Este plano de trabalho visa a estudar as particularidades arquitetônicas
-e a inserção urbana dos dois espaços de espetáculos tradicionais
+e a preservação dos dois espaços de espetáculos tradicionais
 existentes na cidade de Pirenópolis, Goiás: o Teatro Pirenópolis e o
-Cine Pirineus, originalmente também uma sala teatral. A antiga vila de
+Cine Pireneus, originalmente também uma sala teatral. A antiga vila de
 Meia Ponte, hoje conhecida como Pirenópolis, tinha uma situação peculiar
 no século XIX e início do XX devido à sua cena literária e cultural que
 rivalizava com a capital da província e do estado, caso raro no contexto
 brasileiro. A existência de duas salas de espetáculos na primeira metade
 do século XX testemunha a importância de tal cenário.
 
+Os dois edifícios, cujos lotes são adjacentes em seus fundos,
+foram restaurados e reformulados em 1996 (Cine) e 2019 (Teatro).
+A importância cultural de ambos os espaços ao longo da história de
+Pirenópolis e as vicissitudes das intervenções que eles sofreram são
+significativas da relação que a comunidade local e os órgãos de
+preservação do patrimônio mantêm com a arquitetura tradicional.
 Fazer uma análise comparativa de ambas permitirá revelar semelhanças e
-diferenças nos seus propósitos e contextos. Para tanto, este plano
-propõe os seguintes objetivos específicos:
+diferenças nos seus propósitos e contextos.
+É especialmente marcante a diferença de atitude teórica entre o
+tratamento do Cine Pireneus, ao menos em parte, como uma ruína, e
+o respeito à integridade formal da construção original no caso do
+restauro do Teatro Pirenópolis.
+
+Para tanto, este plano propõe os seguintes objetivos específicos:
 
 1. Levantar documentação arquitetônica sobre o Teatro Pirenópolis e o
    Cine Pirineus junto aos órgãos públicos relevantes (prefeitura e
@@ -116,8 +127,10 @@ propõe os seguintes objetivos específicos:
 
 [documentário de arquitetura cívica tradicional]: https://arquitetura-civica.tradicional.arq.br
 
-4. Tecer considerações críticas sobre a trajetória do Teatro Pirenópolis
-   e do Cine Pirineus ao longo dos séculos XX e XXI.
+4. Avaliar a trajetória do Teatro Pirenópolis
+   e do Cine Pireneus ao longo dos séculos XX e XXI,
+   especialmente no que diz respeito à conservação e alteração
+   do seu caráter de salas de espetáculo.
 
 
 #### Metodologia ####
@@ -131,7 +144,7 @@ gráfica e expressão textual específicos ao campo da arquitetura.
 
 O escopo da pesquisa está focado em duas edificações de grande destaque
 na história e na preservação patrimonial de Pirenópolis, pelo que
-espera-se que as fontes necessárias sejam adquiridas com alguma
+se espera que as fontes necessárias sejam adquiridas com alguma
 facilidade. Isto deve manter o trabalho dentro do escopo cronológico e
 intelectual esperados de uma iniciação científica.
 

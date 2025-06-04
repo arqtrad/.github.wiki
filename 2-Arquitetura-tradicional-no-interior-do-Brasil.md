@@ -176,7 +176,7 @@ A metodologia compreende, portanto, as seguintes etapas de execução:
 #### Objetivos ####
 
 Este plano de trabalho visa a compilar uma tipologia das edificações
-teatrais existentes no Brasil durante o Império. Os teatros monumentais
+teatrais existentes no Brasil durante o século XIX. Os teatros monumentais
 construídos durante a primeira República têm grande destaque na história
 da arquitetura, mas as salas de espetáculo em atividade no período
 imperial são menos conhecidas e mal documentadas. Contudo, é bem sabido
@@ -187,7 +187,7 @@ Diante dessas circunstâncias, este plano de trabalho propõe os seguintes
 objetivos específicos:
 
 1. Compilar uma lista de salas de espetáculo em atividade
-no Império do Brasil, com base na bibliografia historiográfica.
+no Brasil durante o século XIX, com base na bibliografia historiográfica.
 
 2. Levantar documentação arquitetônica sobre as edificações compiladas,
    recorrendo à bibliografia de história da arquitetura
@@ -198,6 +198,13 @@ no Império do Brasil, com base na bibliografia historiográfica.
   [documentário de arquitetura cívica tradicional],
   preenchendo informações históricas e construtivas e
   padronizando a representação gráfica dos documentos arquitetônicos.
+
+O trabalho envolve levantamento de bibliografia e aquisição de
+documentos técnicos, bem como um conhecimento elementar da história
+da arquitetura brasileira. A reflexão acerca da tipologia teatral
+se baseia nos conhecimentos adquiridos no curso de Arquitetura e
+Urbanismo, tanto nas disciplinas de teoria e história quanto
+naquelas de teoria do projeto.
 
 
 #### Metodologia ####
@@ -229,6 +236,14 @@ A metodologia compreende, portanto, as seguintes etapas de execução:
 3. Sistematização das informações conhecidas sobre cada edificação
    numa ficha de cadastro padronizada, associando a esta ficha
    desenhos técnicos com representação gráfica convencional.
+
+O trabalho será realizado mediante consultas às bibliotecas
+universitárias relevantes, bem como aos órgãos de preservação do
+patrimônio cultural. O fichamento não requer recursos tecnológicos
+especializados, uma vez que será realizado em arquivos de texto simples.
+Por outro lado, o registro das informações será feito em articulação
+com o desenvolvimento do vocabulário controlado, que é objeto
+de outro plano de trabalho de iniciação científica.
 
 
 #### Cronograma ####

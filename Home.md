@@ -29,7 +29,7 @@ que estruturam os sites dos Documentários.
 
 [criar uma conta educacional]: https://github.com/education
 
-- 🗺️ No **[[Roteiro]]** do projeto encontrará os objetivos imediatos
+- 🗺️ No **[[Roteiro|1 Roteiro]]** do projeto encontrará os objetivos imediatos
   a serem vencidos na implantação do projeto, bem como
   a visão de longo prazo que orienta o nosso trabalho.
 

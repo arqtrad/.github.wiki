@@ -33,6 +33,10 @@ que estruturam os sites dos Documentários.
   a serem vencidos na implantação do projeto, bem como
   a visão de longo prazo que orienta o nosso trabalho.
 
+- O [[Modelo de ficha]] é um arquivo comentado que demonstra o formato
+  de inserção das informações e explica a lógica estruturante do
+  cadastro.
+
 - 🗂️ O projeto está dividido em vários
   **repositórios** listados na [página principal].
   Cada repositório abriga um aspecto do projeto:
@@ -68,20 +72,4 @@ Atualmente temos os seguintes módulos ativos:
 
 Outros módulos, como o de vocabulário controlado e o de cidades,
 serão ativados em tempo.
-
-
-## Sistemas de informação
-
-Atualmente, os Documentários utilizam os seguintes sistemas
-para a estruturação e apresentação do conteúdo:
-
-- 🎈 [Eleventy](https://11ty.dev) para renderização dos sites;
-- 🥾 [Bootstrap](https://getbootstrap.com) como base para os estilos de apresentação dos sites;
-- 🗺️ [Leaflet.js](https://leafletjs.com/) para apresentação dos mapas;
-- ⏳ [Knightlab TimelineJS 3](https://timeline.knightlab.com/) para apresentação das linhas do tempo;
-- 🇺🇳 [Country Code Emoji](https://www.npmjs.com/package/country-code-emoji) para mostrar emojis com as bandeiras nacionais;
-- 📜 [js-yaml](https://www.npmjs.com/package/js-yaml) para tornar os metadados mais legíveis;
-- 📊 [csv-parse](https://www.npmjs.com/package/csv-parse) para ler tabelas;
-- 📝 [Pandoc](https://pandoc.org) e [node-pandoc](https://www.npmjs.com/package/node-pandoc) para formatar o texto das fichas;
-- 🪢 [Node.js e NPM](https://www.npmjs.com/) para gerenciar tudo isso e mais alguns plugins.
 

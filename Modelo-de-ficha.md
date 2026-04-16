@@ -1,4 +1,8 @@
 
+O modelo de ficha abaixo ainda está sujeito a ajustes, mas
+demonstra a estrutura geral dos dados que será mantida em todos os
+subprojetos deste documentário.
+
 ```yaml
 ########################################################################
 # INSTRUÇÕES DE PREENCHIMENTO                                     {{{1 #

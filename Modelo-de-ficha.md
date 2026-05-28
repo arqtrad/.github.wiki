@@ -4,6 +4,7 @@ demonstra a estrutura geral dos dados que será mantida em todos os
 subprojetos deste documentário.
 
 ```yaml
+---
 ########################################################################
 # INSTRUÇÕES DE PREENCHIMENTO                                     {{{1 #
 # Este arquivo é um gabarito (template). Todas as informações de cada  #
@@ -19,7 +20,7 @@ subprojetos deste documentário.
 # Linhas que contêm campos não preenchidos ou idênticos aos deste      #
 # template também podem ser apagadas das fichas.                       #
 # -------------------------------------------------------------------- #
-# Todos os blocos que começam com um hífen `-` são listas que podem    #
+# Todos os grupos que começam com um hífen `-` são listas que podem    #
 # conter qualquer número de linhas ou blocos.                          #
 # -------------------------------------------------------------------- #
 # A ordem dos blocos não é importante, mas a hierarquia dentro de cada #
@@ -1008,5 +1009,8 @@ header:
   overlay_filter: 0.7
 layout: "layouts/obra.njk"
 # vim: foldmethod=marker
+...
+
+A descrição textual da edificação vai aqui.
 ```
 

@@ -897,125 +897,21 @@ resource:
 # </lido:resourceWrap>
 # -------------------------------------------------------------------- #
 # </lido:administrativeMetadata>
-########################################################################
-########################################################################
-##              CAMPOS PADRÃO, NÃO COPIAR NA FICHA               {{{1 ##
-########################################################################
-########################################################################
-# -------------------------------------------------------------------- #
-########################################################################
-#                       Bloco 3 : Administrativo                  {{{2 #
-########################################################################
-# <lido:administrativeMetadata xml:lang="@lang">
-# <lido:recordWrap>                                                 {{{3
-record:
-  # <lido:recordID lido:source="@source" lido:type="@type">         {{{4
-  id:
-    source: "https://docmod.unb.br"
-    type  : "http://terminology.lido-schema.org/lido00100" # local
-    refid : # Será automaticamente preenchido com o nome do arquivo da ficha.
-  # <lido:recordType><skos:Concept rdf:about="@href">               {{{4
-  type:
-    href: "http://terminology.lido-schema.org/lido00141"
-    display: # <skos:prefLabel xml:lang="@lang">text</skos:prefLabel>
-      - text: "Cadastro de item singular"
-        lang: "pt"
-        pref: true
-  # </lido:recordID>
-  # <lido:recordSource>                                             {{{4
-  source:
-    # <lido:legalBodyID lido:type="@type">refid</lido:legalBodyID>
-    type : "http://terminology.lido-schema.org/lido00100" # local
-    refid: "https://tradicional.arq.br"
-    href : "https://tradicional.arq.br" # <lido:legalBodyWebLink>
-    display: # <lido:legalBodyName>
-      - text: "Documentário da arquitetura tradicional — CNPq 406601/2025-9" # <lido:appellationValue>
-        lang: "pt"
-        pref: true
-  # </lido:recordSource>
-  # <lido:recordRights>                                             {{{4
-  rights: # Direitos sobre o conteúdo da ficha e não sobre o objeto.
-    - type: "generic"
-      # Generic or specific: http://terminology.lido-schema.org/rightsType_type
-      href: "https://creativecommons.org/licenses/by-sa/4.0/"
-      display: # <lido:creditLine>
-        - lang : "pt"
-          text: "Atribuição-CompartilhaIgual 4.0 Internacional (CC BY-SA 4.0)"
-          media : |
-            <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
-            <img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
-            <img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
-            <img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
-      temporal: # <lido:rightsDate>
-        earliestDate: 2024
-        latestDate: 9999
-      # <lido:rightsHolder>
-      # Formatar como `legalBody` mesmo em se tratando de pessoa física.
-      holder:
-          # <lido:legalBodyID lido:type="@type">refid</lido:legalBodyID>
-        - type : "http://terminology.lido-schema.org/lido00099" # local
-          refid: "00.038.174/0001-43"
-          href : "https://docmod.unb.br" # <lido:legalBodyWebLink>
-          display: # <lido:legalBodyName>
-            - text: "Universidade de Brasília" # <lido:appellationValue>
-              lang: "pt"
-              pref: true
-    # </lido:recordRights>
-  # <lido:recordInfoSet lido:type="@type">                          {{{4
-  # TODO: planejar preenchimento automático do recordInfoSet
-  info:
-    - type: "" # http://terminology.lido-schema.org/recordInfoSet_type
-      format: "text/html"
-      href: # <lido:recordInfoLink>
-    # <lido:recordMetadataDate>
-      created : # http://terminology.lido-schema.org/lido00472
-      modified: # http://terminology.lido-schema.org/lido00473
-  # </lido:recordInfoSet>
-# </lido:recordWrap>
-# -------------------------------------------------------------------- #
-# <lido:category>                                                   {{{2
-category:
-  href: "http://terminology.lido-schema.org/lido00096"
-#   <skos:Concept rdf:about="http://terminology.lido-schema.org/lido00096">
-#     <skos:prefLabel xml:lang="pt">Artefato</skos:prefLabel>
-#     <skos:prefLabel xml:lang="en">Human-made object</skos:prefLabel>
-#     <skos:prefLabel xml:lang="de">Künstlicher Gegenstand</skos:prefLabel>
-#     <skos:exactMatch>http://vocab.getty.edu/aat/300386957</skos:exactMatch>
-#     <skos:exactMatch>http://erlangen-crm.org/current/E22_Human-Made_Object</skos:exactMatch>
-#   </skos:Concept>
-# </lido:category>
-# <lido:applicationProfile lido:type="http://terminology.lido-schema.org/lido00099"> {{{2
-applicationProfile: "https://lido-schema.org/profiles/v1.1/lido-v1.1-profile-architecture-v1.0.xsd"
-# </lido:applicationProfile>
-# -------------------------------------------------------------------- #
-########################################################################
-#                          Bloco 2 : Descrição                    {{{2 #
-########################################################################
-# <lido:descriptiveMetadata xml:lang="pt">
-# </lido:descriptiveMetadata>
-# -------------------------------------------------------------------- #
-########################################################################
-#                  Não pertencem à especificação LIDO             {{{2 #
-########################################################################
-conformsTo: "https://schema.org/LandmarksOrHistoricalBuildings"
-dcmiType: "physicalObject" # https://www.dublincore.org/specifications/dublin-core/dcmi-type-vocabulary/
 # -------------------------------------------------------------------- #
 ########################################################################
 # Os campos abaixo referem-se a informações de formatação da ficha.    #
 ########################################################################
 header:
+  # Incluir uma imagem de cabeçalho e teaser (miniatura) se possível:
   teaser        : "https://placehold.co/600x400"
   overlay_image : "https://i.pinimg.com/originals/f7/76/49/f7764902ee90d4fc48b6f795307bc366.jpg"
-  overlay_filter: 0.7
-layout: "layouts/obra.njk"
-# vim: foldmethod=marker
 ...
 
 A descrição textual da edificação vai aqui.
 
 ---
 # Indicar as referências bilbiográficas para a descrição textual aqui,
-# usando a chave de citação do Zoter precedida por "@".
+# usando a chave de citação do Zotero precedida por "@".
 # Separar referências por vírgula.
 nocite: ""
 ...

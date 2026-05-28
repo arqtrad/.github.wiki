@@ -34,8 +34,8 @@ subprojetos deste documentário.
 ########################################################################
 #                          Bloco 1 : Cadastro                    {{{2  #
 ########################################################################
-lang: "pt"
-# <lido:lidoRecID lido:type="http://terminology.lido-schema.org/lido00100" lido:source="">
+# <lido:lidoRecID lido:type="http://terminology.lido-schema.org/lido00100" 
+lido:source="">
 #   arqtrad/casa/PlusCode+11
 #   <!--
 #      -Cadastrar somente o PlusCode+11 no campo abaixo, os prefixos

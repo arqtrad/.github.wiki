@@ -1012,5 +1012,12 @@ layout: "layouts/obra.njk"
 ...
 
 A descrição textual da edificação vai aqui.
+
+---
+# Indicar as referências bilbiográficas para a descrição textual aqui,
+# usando a chave de citação do Zoter precedida por "@".
+# Separar referências por vírgula.
+nocite: ""
+...
 ```
 

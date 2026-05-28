@@ -366,30 +366,6 @@ inscriptions:
 # </lido:inscriptions>
 # </lido:inscriptionsWrap>
 # -------------------------------------------------------------------- #
-# <lido:objectDescriptionWrap>                                      {{{4
-description:
-  # <lido:objectDescriptionSet>
-  - note:
-      - lang: "pt"
-        value: "" # <lido:descriptiveNoteValue xml:lang="@lang">
-    author: "" # ORCID do membro da equipe responsável pelo conteúdo.
-               # Não incluir se o grupo `source` for preenchido.
-    source:    # TODO: Formatar como os demais campos `source`.
-               # Não incluir se o campo `author` for preenchido.
-    rights: # http://terminology.lido-schema.org/rightsType_type
-      type: "http://terminology.lido-schema.org/lido00921"
-      date:
-        earliestDate: # ISO 8601.
-        latestDate:   # Domínio público não tem latestDate.
-      holder:  # TODO: Formatar como os demais campos `legalBody`.
-      href: "" # URI de uma licença genérica. Omitir se não houver.
-      value:   # Se não houver `href`, preencher este grupo.
-        - lang: "pt"
-          text: ""
-    credit: "" # Representação textual de autoria e direitos.
-  # </lido:objectDescriptionSet>
-# </lido:objectDescriptionWrap>
-# -------------------------------------------------------------------- #
 # DCMI format (continua <lido:objectIdentificationWrap>)            {{{3
 format:
 # <lido:objectMeasurementsWrap>                                     {{{4
@@ -907,13 +883,37 @@ header:
   overlay_image : "https://i.pinimg.com/originals/f7/76/49/f7764902ee90d4fc48b6f795307bc366.jpg"
 ...
 
+<!-- <lido:objectDescriptionWrap>                                      {{{1 -->
+<!-- <lido:objectDescriptionSet> -->
+<!--
+  - Obs.: A especificação LIDO permite várias unidades de notas descritivas.
+  - Por ora, nosso formato de ficha só tem suporte para um único campo.
+  -->
 A descrição textual da edificação vai aqui.
+É permitido formatar o texto usando Markdown Pandoc
+(ver https://pandoc.org).
 
 ---
 # Indicar as referências bilbiográficas para a descrição textual aqui,
 # usando a chave de citação do Zotero precedida por "@".
 # Separar referências por vírgula.
+# <lido:objectDescriptionSet><lido:source>
 nocite: ""
+# Outros metadados referentes à descrição textual devem ser incluídos a seguir,
+# pendendo encontrarmos uma solução melhor para eles.
+author: "" # ORCID do membro da equipe responsável pelo conteúdo.
+rights: # http://terminology.lido-schema.org/rightsType_type
+  type: "http://terminology.lido-schema.org/lido00921"
+  date:
+    earliestDate: # ISO 8601.
+  holder:  # TODO: Formatar como os demais campos `legalBody`.
+  href: "" # URI de uma licença genérica. Omitir se não houver.
+  value:   # Se não houver `href`, preencher este grupo.
+    - lang: "pt"
+      text: ""
+credit: "" # Representação textual de autoria e direitos.
 ...
+<!-- </lido:objectDescriptionSet> -->
+<!-- </lido:objectDescriptionWrap> -->
 ```
 

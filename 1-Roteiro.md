@@ -26,3 +26,9 @@ As seguintes ações são prioritárias no âmbito deste projeto :
   para SIG e HBIM ;
 - [ ] Implantar rotinas de verificação dos dados preenchidos.
 
+## O que a equipe está fazendo
+
+- [[Próximos planos de trabalho]]
+- [[Planos de trabalho em andamento]]
+- [[Planos de trabalho concluídos]]
+

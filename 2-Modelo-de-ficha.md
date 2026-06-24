@@ -70,31 +70,15 @@ id:
 # <lido:objectClassificationWrap>                                   {{{3
 # <lido:objectWorkTypeWrap>                                         {{{4
 workType:
-# Incluir o maior número possível de categorias tiplógicas conforme:
+# Incluir um tipo em cada uma das sete categorias tiplógicas conforme:
 # http://terminology.lido-schema.org/objectWorkType_type
 # Em particular, indicar o contexto (urbano/rural), morfotipologia e
-# estado de conservação e de preservação.
-  - type: "http://terminology.lido-schema.org/lido00767"
-    href: ""
+# estado de preservação.
+  - type: "uri" # 'uri' (padrão), 'iri' ou 'local'
+    display: "" # Descrição textual opcional.
+    terminology: "" # Categoria tipológica conforme link acima
+    refid: "" # Endereço de um termo de vocabulário controlado
 # </lido:objectWorkTypeWrap>
-# -------------------------------------------------------------------- #
-# <lido:classificationWrap>                                         {{{4
-classification:
-# Incluir o maior número possível de classificações conforme:
-# http://terminology.lido-schema.org/ > classification_type
-# TODO: substituir Getty pelo nosso vocabulário
-# <lido:classification lido:type:"@type">
-#   <skos:Concept rdf:about="@href">
-  - type: "http://terminology.lido-schema.org/lido00853"
-    href: "https://vocab.getty.edu/aat/300451032"
-#     <skos:prefLabel xml:lang="pt">arquitetura doméstica</skos:prefLabel>
-#     <skos:prefLabel xml:lang="en">domestic architecture</skos:prefLabel>
-#     <skos:mappingRelation>http://www.wikidata.org/entity/Q63127402</skos:mappingRelation>
-#   </skos:Concept>
-# </lido:classification>
-# Não alterar a classificação padrão, acima.
-# Acrescentar mais blocos abaixo conforme apropriado.
-# </lido:classificationWrap>
 # -------------------------------------------------------------------- #
 # <lido:objectIdentificationWrap>                                   {{{3
 # <lido:titleWrap>                                                  {{{4
@@ -107,17 +91,15 @@ classification:
 # <lido:appellationValue lido:pref="http://terminology.lido-schema.org/lido00169" xml:lang="pt">
 title: ""
 # </lido:appellationValue>
-titleType: "https://vocab.getty.edu/aat/300417199"
-# Os tipos de título estão listados na hierarquia do Getty:
-# http://vocab.getty.edu/page/aat/300417193
-# Equivalentes DCMI: brandName, cited, creator, descriptive, former, inscribed, owner, popular, repository, translated, other
+title_type: "descriptive"
+# Titpos de título segundo DCMI:
+# brandName, cited, creator, descriptive, former, inscribed, owner, popular, repository, translated, other
 # <lido:sourceAppellation>
 # A fonte do título é opcional ; um título pode ser atestado em mais de
 # uma fonte. Equivalente DCMI: bibliographiCitation
-titleSource:
-  - citekey: "" # Consultar a biblioteca do grupo de pesquisa no Zotero.
-    href: ""    # Caso não tenha DOI ou outro URI, omitir esta linha.
-    text: ""    # Citação formatada.
+title_source:
+  - refid: "" # Chave de citação usada na biblioteca do nosso projeto de pesquisa no Zotero.
+    note: ""  # Número de página ou outro detalhamento da referência.
 # </lido:sourceAppellation>
 # </lido:titleSet>
 # </lido:titleWrap>
@@ -131,60 +113,36 @@ spatial:
 # <lido:repositoryWrap>                                             {{{4
 # <lido:repositorySet lido:type="http://terminology.lido-schema.org/lido01018">
   - type: "site"                                                  # {{{5
-  # O tipo de local padrão é "current location".
-  # Outro tipos de localização possíveis:
-  # http://terminology.lido-schema.org/repositorySet_type
-  # Equivalentes DCMI:
+  # Tipos de localização possíveis:
   #   site       == http://terminology.lido-schema.org/lido01018
   #   formerSite == http://terminology.lido-schema.org/lido01020
   #   intended   == http://terminology.lido-schema.org/lido01190
-  #   other
+  #   other (usado para informar perímetros tombados e outros agrupamentos)
   # <lido:displayRepository xml:lang="@lang">                       {{{6
   # O nome da localização é opcional, mas recomendado para cadastrar
   # o endereço postal ou outra identificação nomeável do local.
-  # TODO: Antigo mapping "name" agora é lista "display"
-    display:
-      - lang: "pt"
-        text: ""
+    display: ""
   # </lido:displayRepository>
+  # <lido:repositoryName>                                           {{{6
+    repository: # Instituição que tombou o bem, por exemplo.
+      type: "corporate" # personal, corporate, family, other
+      term:
+        type: "uri"
+        refid: "" # Referência ao repositório numa API ou vocabulário.
+  # </lido:repositoryName>
   # <lido:repositoryLocation>                                       {{{6
     # <lido:placeID lido:type="http://terminology.lido-schema.org/lido00099"> {{{7
-    city: "" # URI do Wikidata ou TODO: do nosso vocabulário
+    TODO: A nomenclatura do lugar agora depende do vocabulário controlado.
+          "term" substitui as referências a cidade, estado, país.
+    term: "" # URI referenciada no vocabulário controlado.
     # </lido:placeID>
     # <lido:namePlaceSet>                                           {{{7
-    #   <appellationValue lido:pref="http://terminology.lido-schema.org/lido00169" xml:lang="pt">
-    #   TODO: preencher nome e hierarquia geográfica automaticamente a partir do URI.
-    #   </appellationValue>
-    locationHistoric:                                             # {{{7
-    # O campo `locationHistoric` se refere a designações alternativas
-    # ou jursidições antigas para o mesmo local, NÃO à localização
-    # original de uma construção fisicamente deslocada (para tanto,
-    # cadastrar outra localização do tipo "formerSite").
-    # Preencher apenas caso a nomenclatura seja relevante, por
-    # exemplo para nomear as antigas províncias de Portugal ou
-    # o Oeste da Bahia, que originalmente pertencia a Pernambuco,
-    # ou ainda se for relevante informar uma região física.
-    #   <appellationValue lido:pref="http://terminology.lido-schema.org/lido00170" xml:lang="pt">
-      - type: "corporate" # DublinCore: corporate, geographic, personal, other
-        href: "" # Se houver uma URI do Wikidata, não é preciso preencher os campos abaixo.
-        lang: "pt"
-        text: ""
-    #   </appellationValue>
-    # </lido:namePlaceSet>
-    # <lido:partOfPlace>                                            {{{7
-    #   <lido:placeID lido:type="http://terminology.lido-schema.org/lido00099">
-    state: "" # Nome do estado ou distrito segundo a ISO 3166-2.
-              # O nome do país está implícito.
-              # TODO: Substituir código ISO por URI (automaticamente?).
-              # TODO: Incluir placeClassification e hierarquia para entidades políticas.
-    #   </lido:placeID>
-    # </lido:partOfPlace>
     # <lido:gml>
     extent:                                                       # {{{7
       # A implantação da edificação pode ser composta por mais de um polígono.
       # <gml:Polygon><gml:pos>
       - type: "Polygon" # gml:Point, gml:LineString, gml:Polygon
-        coordinates:
+        coordinates: ""
         # Como obter as coordenadas em formato JSON:
         # 1. Selecionar o polígono da edificação seguindo os passos 1 a 3 nas linhas 26 a 30, acima.
         # 2. Rodar o comando Plugin > Lat Lon Tools > Geometry to WKT/JSON
@@ -194,17 +152,19 @@ spatial:
         # O campo "srsName" não é usado no LIDO mas pertence ao GML.
         # Substituir o padrão pela projeção da planta cadastral municipal
         # ou do levantamento georreferenciado, caso sejam usados.
-        srsName: "https://www.opengis.net/def/crs/EPSG/0/4326"
+        srsName:
+          type: "uri"
+          refid: "https://www.opengis.net/def/crs/EPSG/0/4326"
+          display: "EPSG4328:WGS84"
         # Identificar a fonte de autoridade da implantação
         # (não previsto no LIDO).
         # TODO: rightsSource
-        source:
-          type: "geographic"
-          href: "https://doi.org/10.14459/2025mp1782307"
-          name:
-            - lang  : "en"
-              text  : "GlobalBuildingAtlas"
-              source: "https://github.com/zhu-xlab/GlobalBuildingAtlas"
+        source: # Mesmos campos que "repository", acima.
+          type: "corporate"
+          term:
+            type: "uri"
+            refid: "https://github.com/zhu-xlab/GlobalBuildingAtlas"
+            display: "GlobalBuildingAtlas"
       # </gml:pos></gml:Polygon>
     # </lido:gml>
 #     </lido:repositoryLocation>
@@ -223,52 +183,29 @@ spatial:
       lat:
       lon:
       alt: # Em metros acima do nível do mar. Não usado no LIDO.
-      # O campo "srsName" não é usado no LIDO mas pertence ao GML.
-      # Substituir o valor padrão pela projeção da planta cadastral
-      # ou do levantamento georreferenciado, se for o caso.
-      srsName: "https://www.opengis.net/def/crs/EPSG/0/4326"
-      # Identificar a fonte de autoridade das coordenadas
-      # (não previsto no LIDO).
-      # TODO: rightsSource
-      source:
-        type : "geographic" # DublinCore: corporate, geographic, personal, other
-        refid: ""
-        href : ""
-        name:
-          - lang  : "pt"
-            text  : ""
-            source: ""
+      srsName: # Como no grupo "extent"
+      source: # Como no grupo "extent"
       # </gml:pos></gml:Point>
-    - type: "other"                                               # {{{5
-    # <lido:displayRepository>                                      {{{6
-      display: # Opcional
-        - lang: "pt"
-          text: ""
-    # </lido:displayRepository>
-    # <lido:repositoryName>                                         {{{6
-      name: # Órgão responsável pela classificação.
-            # LIDO não prevê um tipo para o <repositoryName>.
-            # DublinCore: corporate, geographic, personal, other
-        type: "corporate"
-        # TODO: revisar campos abaixo com base no esquema LIDO.
-        legalBodyID:
-          - refid: ""
-        legalBodyName:
-          - lang  : "pt"
-            text  : ""
-            source: ""
-        legalBodyWeblink:
-          - href: ""
-    # </lido:repositoryName>
-    # <lido:workID>
-      workID:
-        - refid: ""
-    # </lido:workID>
-    # </lido:repositoryName>
-    # <lido:repositoryLocation>                                     {{{6
-    # Identificar localização como no exemplo acima.
-    # </lido:repositoryLocation>
 #   </lido:repositorySet>
+#   <lido:repositorySet>
+locationHistoric:                                                 # {{{5
+# O campo `locationHistoric` se refere a designações alternativas
+# ou jursidições antigas para o mesmo local, NÃO à localização
+# original de uma construção fisicamente deslocada (para tanto,
+# cadastrar outra localização do tipo "formerSite").
+# Preencher apenas caso a nomenclatura seja relevante, por
+# exemplo para nomear as antigas províncias de Portugal ou
+# o Oeste da Bahia, que originalmente pertencia a Pernambuco,
+# ou ainda se for relevante informar uma região física.
+# TODO: este campo deixou de fazer parte de `spatial`.
+#   <appellationValue lido:pref="http://terminology.lido-schema.org/lido00170" xml:lang="pt">
+  - type: "corporate" # DublinCore: corporate, geographic, personal, other
+    term:
+      type: "uri"
+      refid: "" # Link para o termo no vocabulário controlado
+      display: "" # Opcional
+#   </lido:repositorySet>
+# </lido:namePlaceSet>
 # </lido:repositoryWrap>
 # -------------------------------------------------------------------- #
 # (Continuação de <lido:objectIdentificationWrap>)                  {{{3
@@ -299,12 +236,12 @@ author: "" # Quem incluiu a ficha no repositório e preencheu esta ficha. Não c
 #      -Quando existir uma URI, o campo `source` é opcional, mas o campo
 #      -`text` não é permitido.
 #      -->
-identifier:
-  - href  : "" # Se esta linha existir, `type` será URI.
-    text  : "" # Se esta linha existir, `type` será local.
-    refid : "" # No formato repositoryID/objectID
-    source: "" # Instituição ou autoridade cadastradora, de preferência
-               # identificada por uma URI.
+identifiers:
+  - term:
+      type: "uri"
+      display: "" # Se esta linha existir, `type` será local.
+      refid: "" # No formato repositoryID/objectID
+    source: # Formatar como os demais grupos source.
 # </lido:objectPublishedID>
 # -------------------------------------------------------------------- #
 ########################################################################
@@ -326,15 +263,12 @@ titles:
 # http://vocab.getty.edu/page/aat/300417193
 # Equivalentes DCMI: brandName, cited, creator, descriptive, former, inscribed, owner, popular, repository, translated, other
   - type: ""
-    lang: "pt"
     text: "" # <lido:appellationValue lido:pref="http://terminology.lido-schema.org/lido00170" xml:lang="pt">
+    pref: "" # http://terminology.lido-schema.org/pref
 #   <lido:sourceAppellation>
     # A fonte do título é opcional ; um título pode ser atestado em mais
     # de uma fonte. Equivalente DCMI: bibliographiCitation
-    source:
-      - refid: "" # Usar citekey na biblioteca do grupo de pesquisa no Zotero.
-        href : "" # Caso não tenha DOI ou outro URI, omitir esta linha.
-        text : "" # Citação formatada.
+    source: # Formatar como os outros grupos source.
 #   </lido:sourceAppellation>
 # </lido:titleSet>
 # </lido:titleWrap>
@@ -345,9 +279,7 @@ titles:
 # alguma de suas partes. Não usar para iconografia.
 inscriptions:
 # <lido:inscriptions lido:type="@type">
-# Os tipos de inscrições podem seguir a hierarquia Getty:
-# http://vocab.getty.edu/page/aat/300028702
-# Equivalentes VRA Core:
+# Os tipos de inscrições podem seguir a hierarquia VRA Core:
 # signature, mark, caption, date, text, translation, other
   - type: ""
     transcription: # <lido:inscriptionTranscription xml:lang="@lang">
@@ -358,11 +290,8 @@ inscriptions:
 # http://vocab.getty.edu/page/aat/300220469
     description:   # <lido:inscriptionDescription type="@type">
                    # <lido:descriptiveNoteID>[index]</lido:descriptiveNoteID>
-      - type:
-        value:     # <lido:descriptiveNoteValue xml:lang="@lang">
-          - lang: ""
-            text: ""
-        source: "" # <lido:sourceDescriptiveNote>
+      - text: ""
+        source: # <lido:sourceDescriptiveNote>
 # </lido:inscriptions>
 # </lido:inscriptionsWrap>
 # -------------------------------------------------------------------- #
@@ -371,9 +300,7 @@ format:
 # <lido:objectMeasurementsWrap>                                     {{{4
   extent:
     # <lido:displayObjectMeasurements>                              {{{5
-    display:
-      - lang: "pt"
-        text: ""
+    display: ""
     # </lido:displayObjectMeasurements>
     # <lido:objectMeasurementsSet>                                  {{{5
     measurements:
@@ -396,6 +323,7 @@ format:
         format: # <lido:formatMeasurements><skos:Concept>
         shape:  # <lido:shapeMeasurements><skos:Concept>
         scale:  # <lido:scaleMeasurements><skos:Concept>
+        source: # Opcional
 #   </lido:objectMeasurementsSet>
 # </lido:objectMeasurementsWrap>
 # -------------------------------------------------------------------- #
@@ -406,9 +334,7 @@ format:
   # <lido:objectMaterialsTechSet>
   medium:
     # <lido:displayMaterialsTech>                                   {{{5
-    display:
-      - lang: "pt"
-        text: ""
+    display: ""
     # </lido:displayMaterialsTech>
     # <lido:materialsTech type="http://terminology.lido-schema.org/lido00132"> {{{5
     material:
@@ -423,16 +349,7 @@ format:
         source:  # <lido:sourceMaterialsTech> Formatar como os demais grupos `source`.
     # </lido:materialsTech>
     # <lido:materialsTech type="http://terminology.lido-schema.org/lido00131"> {{{5
-    technique:
-      - type: "support" # medium, support, other
-      # Repetir quantas vezes necessário.
-      # <lido:termMaterialsTech><skos:Concept>
-      # Usar vocabulário controlado em :
-      # http://vocab.getty.edu/page/aat/300010358
-        term:
-      # </lido:termMaterialsTech>
-        extent:  # Formatar como <lido:extentMeasurements>.
-        source:  # Formatar como os demais grupos `source`.
+    technique: # Estrutura idêntica à de `material`
 #     </lido:materialsTech>
 #   </lido:objectMaterialsTechSet>
 # </lido:objectMaterialsTechWrap>
@@ -455,9 +372,10 @@ events:
 # <lido:eventSet lido:sortorder="n">                                {{{4
   # <lido:displayEvent xml:lang="@lang">                            {{{5
   - text:
-      lang: "pt"   # Não usado pelo TimelineJS
       headline: ""
-      text: ""     # associar a <lido:eventDescriptionSet>?
+  # <lido:eventDescriptionSet>                                      {{{6
+      text: ""
+  # </lido:eventDescriptionSet>
   # </lido:displayEvent>
     # Os campos abaixo não são usados pelo TimelineJS.
     sortorder: # 1-n
@@ -474,10 +392,9 @@ events:
   #  </lido:eventType>
   #  <lido:roleInEvent> ??????????????????
   #  <lido:eventActor>                                              {{{6
-    actor:
+    actor_role:
       # <lido:displayActorInRole>                                   {{{7
-      - display:
-          - lang: "pt"
+      - display: ""
             text: ""
       # </lido:displayActorInRole>
     # <lido:actorInRole>                                            {{{7
@@ -521,9 +438,8 @@ events:
     # Os campos acima não são usados pelo TimelineJS.
   # <lido:eventDate>                                                {{{6
   # <lido:displayDate xml:lang="@lang">                             {{{7
-    displayDate: # Não usado pelo TimelineJS
-      - lang: "pt"
-        text:
+    # TODO: Gerar automaticamente usando uma combinação de
+    # start_date > display_date e end_date > display_date
     # </lido:displayDate>
     # <lido:earliestDate lido:type="@type">concat(year, '-', month, '-', day) {{{7
     start_date:
@@ -543,14 +459,14 @@ events:
     # </lido:latestDate>
   # </lido:eventDate>
   # <lido:periodName type="@type">                                  {{{6
-    period: # <skos:Concept rdf:about="@href">
-      - type: "" # http://terminology.lido-schema.org/periodName_type
-        href: "" # http://vocab.getty.edu/page/aat/300015646
+    periods: # <skos:Concept rdf:about="@href">
+      - type: "uri"
+        terminology: "" # http://terminology.lido-schema.org/periodName_type
+        refid: ""
+        display: ""
   # </lido:periodName>
   # <lido:culture type="@type">                                     {{{6
-    culture: # <skos:Concept rdf:about="@href">
-      - type: "" # Talvez usar: http://vocab.getty.edu/page/aat/300192630
-        href: "" # http://vocab.getty.edu/page/aat/300111079
+    cultures: # <skos:Concept rdf:about="@href"> Mesma estrutura que períodos.
   # </lido:culture>
   # <lido:eventPlace lido:type="@type">                             {{{6
   # O grupo eventPlace menciona outros lugares relacionados a um evento
@@ -582,19 +498,16 @@ events:
   # <lido:thingPresent>                                             {{{6
   # Menciona coisas presentes no evento.
   # </lido:thingPresent>
-  # <lido:eventDescriptionSet>                                      {{{6
-    description:
-      - type: "" # http://terminology.lido-schema.org/eventDescriptionSet_type
-        display: # <lido:descriptiveNoteValue xml:lang="@lang">
-          - lang: ""
-            text: ""
-  # </lido:eventDescriptionSet>
   # O grupo `media` não é usado pelo LIDO, apenas pelo TimelineJS.  {{{6
     media:        # Uma mídia por evento, opcional:
-      href   : "" # pode ser uma prévia da Wikipédia, imagem ou vídeo.
+      teaser: ""
+      href: "" # pode ser uma prévia da Wikipédia, imagem ou vídeo.
       caption: "" # Legenda.
-      credit : "" # Créditos, se houver.
-      alt    : "" # Descrição sucinta da mídia para acessibilidade.
+      credit: "" # Créditos, se houver.
+      alt: "" # Descrição sucinta da mídia para acessibilidade.
+      rights:
+      type: # http://terminology.lido-schema.org/resourceRepresentation_type
+      measurements:
 # </lido:event>
 # </lido:eventSet>
 # </lido:eventWrap>
@@ -617,9 +530,7 @@ events:
 subject:
 # <lido:subjectSet>                                                 {{{5
   # Repetir tantas vezes quanto necessário.
-  - display: # <lido:displaySubject xml:lang="@lang">               {{{6
-      - lang: "pt"
-        text: ""
+  - display: "" # <lido:displaySubject xml:lang="@lang">            {{{6
     # <lido:subject lido:type="@type">                              {{{6
     # Para o tipo de tema, seguir o vocabulário controlado em:
     # http://terminology.lido-schema.org/subject_type
@@ -694,9 +605,7 @@ subject:
 relation:
   # <lido:relatedWorksSet lido:sortorder="@sortorder">              {{{5
   - sortorder: # [1-n]
-    display: # <lido:displayRelatedWork xml:lang="@lang">           {{{6
-      lang: "pt"
-      text: ""
+    display: "" # <lido:displayRelatedWork xml:lang="@lang">        {{{6
   # <lido:relatedWorkRelType><skos:Concept>                         {{{6
     type: "" # http://terminology.lido-schema.org/relatedWorkRelType
     # ATENÇÃO: A obra titular desta ficha é o SUJEITO da relação.
@@ -705,16 +614,14 @@ relation:
     # voz passiva.
   # </lido:relatedWorkRelType>
   # <lido:relatedWork>                                              {{{6
-    displayObject: # <lido:displayObject xml:lang="@lang">          {{{7
-      - lang: "pt"
-        text: ""
+    displayObject: "" # <lido:displayObject xml:lang="@lang">       {{{7
     # <lido:object>                                                 {{{7
     # Para objetos não cadastrados no nosso banco de dados,
     # usar preferencialmente um identificador universal como Wikidata.
     object: # <lido:objectID> Formatar como o grupo <lido:objectPublishedID>
     # Preencher os grupos abaixo no caso de o objeto não estar
     # cadastrado nas nossas bases de dados.
-    webResource: # <lido:objectWebResource>
+    resource: # <lido:objectWebResource>
       - href: ""
     type: # <lido:objectType> Formatar como o grupo <lido:objectWorkTypeWrap>
     name: # <lido:objectName> Formatar como o grupo <lido:titleSet>
@@ -786,9 +693,7 @@ resource:
     type: "" # Trata-se do suporte (no caso, digital) e não do teor do desenho (planta, corte, etc.).
     # </lido:resourceType>
     # <lido:resourceDescription xml:lang="@lang">                   {{{5
-    description:
-      - lang: "pt"
-        text: ""
+    description: ""
     # </lido:resourceDescription>
     # <lido:resourcePerspective>                                    {{{5
     # Tipo de vista do desenho.

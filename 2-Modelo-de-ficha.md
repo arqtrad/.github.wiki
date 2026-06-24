@@ -537,39 +537,13 @@ subject:
     # Equivalentes VRA Core:
     # conceptTopic, descriptiveTopic, iconographicTopic, otherTopic
     type: "descriptiveTopic"
-    extent: "" # <lido:extentSubject><skos:Concept [Objects Facet]>
+    extent: # Opcional <lido:extentSubject><skos:Concept [Objects Facet]>
     # Usar vocabulário controlado para apresentar o tema em termos de
     # descrição, identificação ou interpretação:
-    href: ""   # <lido:subjectConcept><skos:Concept>
-    # Caso uma pessoa, família, grupo ou corporação esteja representado
-    # (por exemplo, para identificar um brasão), usar o grupo abaixo.
-    # Atenção: não se trata de identificar a autoria e sim quem está
-    # retratado ou representado na iconografia!
-    # Não usar para pessoas alegóricas (p. ex. Minerva, Clio, o
-    # Espírito Santo) mas somente para pessoas reais retratadas na sua
-    # especificidade (p. ex. D. João VI, S. Francisco de Assis,
-    # autorretrato do artista...)
-    # Seguir a mesma estrutura que `temporal: event: actor`.
-    actor: # <lido:subjectActor>
-    # De igual modo, caso a iconografia retrate algum evento histórico,
-    # usar o grupo `event`.
-    # Novamente, não se refere ao evento de produção da iconografia,
-    # nem a uma data inscrita na edificação, nem a um evento alegórico
-    # (p. ex. Titanomaquia, Dilúvio bíblico...) mas a um acontecimento
-    # verdadeiro ou presumido representado no elemento iconográfico.
-    # Seguir a mesma estrutura que `temporal: event`.
-    event: # <lido:subjectEvent>
-    # Continuando, usar o grupo abaixo para nomear lugares verdadeiros
-    # representados na iconografia.
-    # Não usar para lugares alegóricos (Paraíso, Cocanha...).
-    # Seguir a mesma estrutura que `spatial: location`.
-    location: # <lido:subjectPlace>
-    # Por fim, o grupo abaixo permite indicar objetos representados
-    # na iconografia. Não usar para conceitos de objetos (p. ex.
-    # pinha, folha de acanto, martelo de Thor) mas APENAS para objetos
-    # específicos (p. ex. a fachada da igreja de São Francisco de Assis
-    # retratada num mural de azulejos)
-    object: # <lido:subjectObject>
+    concept: # <lido:subjectConcept><skos:Concept>
+      type: "uri"
+      refid: ""
+      display: "" # Opcional
 #   </lido:subject>
 # </lido:subjectSet>
 # </lido:subjectWrap>
@@ -604,8 +578,7 @@ subject:
 ########################################################################
 relation:
   # <lido:relatedWorksSet lido:sortorder="@sortorder">              {{{5
-  - sortorder: # [1-n]
-    display: "" # <lido:displayRelatedWork xml:lang="@lang">        {{{6
+  - display: "" # <lido:displayRelatedWork xml:lang="@lang">        {{{6
   # <lido:relatedWorkRelType><skos:Concept>                         {{{6
     type: "" # http://terminology.lido-schema.org/relatedWorkRelType
     # ATENÇÃO: A obra titular desta ficha é o SUJEITO da relação.
@@ -614,20 +587,24 @@ relation:
     # voz passiva.
   # </lido:relatedWorkRelType>
   # <lido:relatedWork>                                              {{{6
-    displayObject: "" # <lido:displayObject xml:lang="@lang">       {{{7
+    display_object: "" # <lido:displayObject xml:lang="@lang">       {{{7
     # <lido:object>                                                 {{{7
     # Para objetos não cadastrados no nosso banco de dados,
     # usar preferencialmente um identificador universal como Wikidata.
-    object: # <lido:objectID> Formatar como o grupo <lido:objectPublishedID>
+    term: # <lido:objectID> Formatar como o grupo <lido:objectPublishedID>
     # Preencher os grupos abaixo no caso de o objeto não estar
     # cadastrado nas nossas bases de dados.
     resource: # <lido:objectWebResource>
-      - href: ""
-    type: # <lido:objectType> Formatar como o grupo <lido:objectWorkTypeWrap>
+      - teaser: "" # Link para uma imagem de pré-visualização, se houver.
+        alt: ""
+        caption: ""
+        credit: ""
+        href: "" # Link para uma página externa que descreve o objeto
+    object_type: # <lido:objectType> Formatar como o grupo <lido:objectWorkTypeWrap>
     name: # <lido:objectName> Formatar como o grupo <lido:titleSet>
-    note: # <lido:objectNote>
-      - lang: "pt"
-        text: ""
+    object_note: # <lido:objectNote>
+      text: ""
+      source: # Fonte para a descrição do objeto, se houver.
     # </lido:object>
   # </lido:relatedWork>
   # <lido:sourceRelatedWorkSet>                                     {{{6
@@ -646,132 +623,83 @@ relation:
 # <lido:rightsWorkWrap>                                             {{{3
 # Direitos
 rights:
-  - type: "generic"
-    # Generic or specific: http://terminology.lido-schema.org/rightsType_type
-    href: "https://rightsstatements.org/vocab/NKC/1.0/"
-    display: # <lido:creditLine>
-      - lang : "pt"
-        text : "Sem direito autoral conhecido"
-        media: |
-          <img src="https://rightsstatements.org/files/buttons/NKC.white.svg" alt="Marca da licença: sem direito autoral conhecido" style="max-width: 1em;max-height:1em;" />
+  - scope: "generic" # Generic or specific: http://terminology.lido-schema.org/rightsType_type
+    type:
+      type: "uri"
+      refid: "https://rightsstatements.org/vocab/NKC/1.0/"
+      display: "Sem direito autoral conhecido" # <lido:creditLine>
     temporal: # <lido:rightsDate>
-      earliestDate: # Formatar como outros grupos de data.
-      latestDate:
+      earliest_date: # Formatar como outros grupos de data.
+      latest_date:
     holder: # Formatar como `legalBody` mesmo em se tratando de uma
             # pessoa física.
 # </lido:rightsWorkWrap>
 # -------------------------------------------------------------------- #
 # <lido:collection>                                                 {{{3
-# O formato deste grupo não segue o padrão LIDO, mas tem uma sintaxe
-# simplificada para se adequar ao funcionamento do gerador de sites.
-# As tags padrão não precisam ser copiadas para a ficha específica.
-# O acréscimo de novas coleções (tags) só deve ser feito mediante
-# decisão curatorial da coordenação deste projeto de pesquisa.
-tags:
-  - "casa"
-  - "edifício"
+# TODO: Ainda não implementamos este grupo.
 # </lido:collection>
 # -------------------------------------------------------------------- #
 # <lido:resourceWrap>                                               {{{3
 resource:
   # <lido:resourceSet lido:sortorder="@sort">                       {{{4
   - sort: # [1-n] Ordem de apresentação dos itens.
+    id: # <lido:resourceID>
+      type: "uri"
+      refid: ""
     # <lido:resourceRepresentation lido:type="@type">               {{{5
     # Cada recurso pode ser apresentado sob várias representações, como
     # pré-visualização, ampliação, ou serviço IIIF.
     representation:
       # http://terminology.lido-schema.org/resourceRepresentation_type
-      - type: "placeholder"
-        format: ""
-        href: ""
-        measurements:
-          - type:
-            unit:
-            value:
+      - type: "placeholder" # http://terminology.lido-schema.org/resourceRepresentation_type
+        teaser: "" # Link para uma miniatura, se houver
+        format: "" # https://www.dublincore.org/specifications/dublin-core/dcmi-terms/elements11/format/
+        href: "" # Link para o arquivo ou a página que contém a sua representação.
+        measurements: # Um grupo de lista para cada medida (largura, altura, etc.)
+          - type: "http://terminology.lido-schema.org/lido00927"
+            unit: "pixels" # Usar "mm" somente se o desenho tiver uma prancha
+                           # com correspondência a uma medida física.
+            value: # Dimensão numérica, sem unidade nem aspas.
+            scale: # Representação numérica da escala, ou seja, se a escala for
+                   # 1:100, registrar 0.01, por exemplo.
     # </lido:resourceRepresentation>
     # <lido:resourceType><skos:Concept rdt:about="@type">           {{{5
-    type: "" # Trata-se do suporte (no caso, digital) e não do teor do desenho (planta, corte, etc.).
+    # Trata-se do suporte (no caso, digital) e não do teor do desenho (planta, corte, etc.).
+    # Provisoriamente incluir LoD neste campo.
+    type: "Desenho técnico LoD100"
     # </lido:resourceType>
     # <lido:resourceDescription xml:lang="@lang">                   {{{5
+    # Metadados arquitetônicos
+    # Incluir extent, revision, suitability (B1192), LoD, period/date 
+    # (representados, não do desenho).
     description: ""
     # </lido:resourceDescription>
     # <lido:resourcePerspective>                                    {{{5
     # Tipo de vista do desenho.
-    # TODO: como padronizar vistas previstas na ISO 19650-2?
-    # 0 = geral, 1 = planta baixa (padrão), 2 = elevação, 3 = corte, 4 = mapa de elementos, 5 = detalhe, 6 = mapa de revestimentos, 7 = planta de forro, 8 = vista ou modelo 3D, 9 = definido pelo agente
-    # Cotejar com vocabulário AAT.
-    perspective:
+    # 0 = geral, 1 = planta baixa (padrão), 2 = elevação, 3 = corte, 4 = mapa 
+    # de elementos, 5 = detalhe, 6 = mapa de revestimentos, 7 = planta de 
+    # forro, 8 = vista ou modelo 3D, 9 = definido pelo agente
+    perspective: 1
     # </lido:resourcePerspective>
     # <lido:resourceDateTaken>                                      {{{5
     date: # Data da versão atual deste desenho.
-      display: # <lido:displayDate>text</lido:displayDate>
-        - lang: "pt"
-          text:
+      # Incluir descrição textual em `display` somente se houver necessidade de
+      # mencionar alguma particularidade sobre o processo de produção deste
+      # desenho, diferenças com respeito a versões anteriores, etc.
+      display: "" # <lido:displayDate>text</lido:displayDate>
       # <lido:date>
-      earliestDate:
-      latestDate:
+      earliest_date:
+      latest_date:
       # </lido:date>
     # </lido:resourceDateTaken>
     # <lido:resourceSource>                                         {{{5
-    source: # Responsável(is) pelo desenho e outros papéis.
+    source: # Fontes de informação usadas na produção deste desenho.
+    credit: # Pessoa(s) responsável(is) pelo desenho e outros papéis.
+            # Formatar como `legal_body`.
     # </lido:resourceSource>
     # <lido:rightsResource>                                         {{{5
-    rights:
-        # Generic or specific: http://terminology.lido-schema.org/rightsType_type
-      - type: "generic"
-        href: "https://creativecommons.org/licenses/by-sa/4.0/"
-        display: # <lido:creditLine>
-          - lang : "pt"
-            text: "Atribuição-CompartilhaIgual 4.0 Internacional (CC BY-SA 4.0)"
-            media : |
-              <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
-              <img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
-              <img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
-              <img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
-        temporal: # <lido:rightsDate>
-          earliestDate: 2024
-          latestDate: 9999
-        # <lido:rightsHolder>
-        # Formatar como `legalBody` mesmo em se tratando de pessoa física.
-        holder:
-            # <lido:legalBodyID lido:type="@type">refid</lido:legalBodyID>
-          - type : "http://terminology.lido-schema.org/lido00099" # local
-            refid: "00.038.174/0001-43"
-            href : "https://docmod.unb.br" # <lido:legalBodyWebLink>
-            display: # <lido:legalBodyName>
-              - text: "Universidade de Brasília" # <lido:appellationValue>
-                lang: "pt"
-                pref: true
-    # <lido:rightsResource>
-  # Metadados arquitetônicos                                        {{{5
-  # Os grupos abaixo não fazem parte da especificação LIDO.
-  # Usamos unicamente para cadastrar metadados referentes a desenhos
-  # arquitetônicos usados nas normas técnicas e boas práticas correntes.
-  # Não devem ser usados para outros tipos de relação.
-    extent: # Parte do objeto respectiva à relação, como um pavimento,
-            # bloco ou setor, ou ainda locação, situação, etc.
-            # Formatar como os demais grupos `extent`.
-            # Obs.: a especificação LIDO determina que, nesses casos,
-            # se cadastre uma ficha separada para a parte do objeto
-            # em questão. Não faremos isso por acarretar excessiva
-            # complexidade no cadastramento e recuperação de dados.
-    revision   : "" # BS1192
-    suitability: "" # BS1192
-    coverage: # Período histórico representado no desenho,
-              # sem relação com a data na qual o desenho foi feito.
-              # Todos os grupos são opcionais.
-      period:   # Formatar como `event: period`.
-      temporal: # Formatar como outros grupos de data.
-        earliestDate:
-          type:
-          date:
-          qualifier:
-          displayDate:
-        latestDate:
-          type:
-          date:
-          qualifier:
-          displayDate:
+    rights: # Formatar como os outros grupos `rights`.
+    # </lido:rightsResource>
 # </lido:relatedWorksSet>
 # </lido:relatedWorksWrap>
 # </lido:objectRelationWrap>
@@ -784,8 +712,8 @@ resource:
 ########################################################################
 header:
   # Incluir uma imagem de cabeçalho e teaser (miniatura) se possível:
-  teaser        : "https://placehold.co/600x400"
-  overlay_image : "https://i.pinimg.com/originals/f7/76/49/f7764902ee90d4fc48b6f795307bc366.jpg"
+  teaser: "https://i.pinimg.com/564x/f7/76/49/f7764902ee90d4fc48b6f795307bc366.jpg"
+  overlay_image: "https://i.pinimg.com/originals/f7/76/49/f7764902ee90d4fc48b6f795307bc366.jpg"
 ...
 
 <!-- <lido:objectDescriptionWrap>                                      {{{1 -->

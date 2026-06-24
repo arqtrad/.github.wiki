@@ -76,7 +76,7 @@ workType:
 # estado de preservação.
   - type: "uri" # 'uri' (padrão), 'iri' ou 'local'
     display: "" # Descrição textual opcional.
-    terminology: "" # Categoria tipológica conforme link acima
+    concept: "" # Categoria tipológica conforme link acima
     refid: "" # Endereço de um termo de vocabulário controlado
 # </lido:objectWorkTypeWrap>
 # -------------------------------------------------------------------- #
@@ -461,7 +461,7 @@ events:
   # <lido:periodName type="@type">                                  {{{6
     periods: # <skos:Concept rdf:about="@href">
       - type: "uri"
-        terminology: "" # http://terminology.lido-schema.org/periodName_type
+        concept: "" # http://terminology.lido-schema.org/periodName_type
         refid: ""
         display: ""
   # </lido:periodName>

@@ -623,7 +623,8 @@ relation:
 # <lido:rightsWorkWrap>                                             {{{3
 # Direitos
 rights:
-  - scope: "generic" # Generic or specific: http://terminology.lido-schema.org/rightsType_type
+  - concept: "generic" # Generic or specific: 
+    http://terminology.lido-schema.org/rightsType_type
     type:
       type: "uri"
       refid: "https://rightsstatements.org/vocab/NKC/1.0/"

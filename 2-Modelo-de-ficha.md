@@ -314,7 +314,7 @@ format:
         # </lido:measurementType>
         value:     # <lido:measurementValue>
         # TODO: formatar campos skos:Concept como workType, etc.
-        unit: ""   # <lido:measurementUnit><skos:Concept>
+        unit: # Usar vocabulário controlado <lido:measurementUnit><skos:Concept>
         extent: "" # <lido:extentMeasurements><skos:Concept [Objects Facet]>
         # <lido:qualifierMeasurements>
         # Vocabulário controlado : http://vocab.getty.edu/page/aat/300435720
@@ -500,14 +500,10 @@ events:
   # </lido:thingPresent>
   # O grupo `media` não é usado pelo LIDO, apenas pelo TimelineJS.  {{{6
     media:        # Uma mídia por evento, opcional:
-      teaser: ""
       href: "" # pode ser uma prévia da Wikipédia, imagem ou vídeo.
       caption: "" # Legenda.
       credit: "" # Créditos, se houver.
       alt: "" # Descrição sucinta da mídia para acessibilidade.
-      rights:
-      type: # http://terminology.lido-schema.org/resourceRepresentation_type
-      measurements:
 # </lido:event>
 # </lido:eventSet>
 # </lido:eventWrap>
@@ -658,8 +654,9 @@ resource:
         href: "" # Link para o arquivo ou a página que contém a sua representação.
         measurements: # Um grupo de lista para cada medida (largura, altura, etc.)
           - type: "http://terminology.lido-schema.org/lido00927"
-            unit: "pixels" # Usar "mm" somente se o desenho tiver uma prancha
-                           # com correspondência a uma medida física.
+            unit:
+              type: "uri"
+              refid: "https://vocab.getty.edu/aat/300266190" # pixels
             value: # Dimensão numérica, sem unidade nem aspas.
             scale: # Representação numérica da escala, ou seja, se a escala for
                    # 1:100, registrar 0.01, por exemplo.

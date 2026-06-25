@@ -5,6 +5,8 @@
 > Documentação digital com arquivos de texto,
 > automatizar processamento de dados de pesquisa.
 
+Bolsa : CNPq (universal)
+
 
 ### Escopo e objetivos
 
@@ -13,9 +15,10 @@ de arquitetura em fichas de texto simples,
 passíveis de serem processadas digitalmente por programas diversos e com 
 variadas finalidades em pesquisa histórica e gestão de bens culturais.
 As obras pertencem ao escopo do projeto de pesquisa "Documentário de casas 
-tradicionais e populares no interior do Brasil" e carecem, até o momento, de 
-uma normalização na formatação das fichas que permita tanto a sua publicação 
-quanto a sua reutilização em pesquisas específicas.
+tradicionais e populares no interior do Brasil", financiado pelo CNPq.
+Essas casas carecem, até o momento, de uma normalização na formatação das 
+fichas que permita tanto a sua publicação quanto a sua reutilização em 
+pesquisas específicas.
 Para tanto, implementará a especificação LIDO (Lightweight Information 
 Describing Objects), concebida pelo Icom (Conselho Internacional de Museus), e 
 o seu perfil de aplicação a obras de arquitetura,
@@ -36,6 +39,10 @@ no preenchimento de informações referentes a:
    elementos do modelo digital de informação histórica da construção (HBIM), 
    com vistas a aproximar o conhecimento científico e a gestão da conservação 
    das edificações.
+
+Trata-se de conhecimentos e habilidades descritivas relacionadas com o curso 
+superior em Arquitetura e Urbanismo, exigindo um domínio de ferramentas 
+genéricas de informática condizente com o grau de formação.
 
 
 ### Metodologia
@@ -59,7 +66,10 @@ uma plataforma para controle de versão e publicação online das fichas,
 usando para tanto a plataforma GitHub.
 O material se encontra publicado e em processo de atualização no site 
 <https://tradicional.arq.br>.
-Tais recursos garantem a sustentabilidade do projeto
+Tais recursos garantem a sustentabilidade do projeto em termos de 
+viabilidade econômica e técnica da continuidade das suas atividades, bem 
+como a possibilidade de desenvolvimento da pesquisa por parte dos alunos 
+envolvidos.
 
 À luz dos recursos disponíveis, a metodologia do trabalho compreende as 
 seguintes etapas:
@@ -153,7 +163,7 @@ e recebeu instrução no uso do sistema de controle de versão Git.
 |  03 | Mapear informações necessárias e disponíveis na bibliografia         |
 |  04 | Normalizar dados tipológicos e classificações interpretativas        |
 |  05 | Validar dados contra a especificação LIDO e o perfil                 |
-|  06 | Obtenr dados geográficos e cronológicos na bibliografia              |
+|  06 | Obter dados geográficos e cronológicos na bibliografia               |
 |  07 | Normalizar dados geográficos e cronológicos                          |
 |  08 | Validar dados contra a especificação e o gerador do site do projeto  |
 |  09 | Revisar e sintetizar realizações e dificuldades na normalização      |
@@ -168,6 +178,194 @@ e recebeu instrução no uso do sistema de controle de versão Git.
 
 Levantamento de bibliografia e iconografia, georreferenciamento (QGIS), 
 documentação digital com controle de versão (Git).
+
+
+## Falando dos lugares, da construção e da arquitetura tradicional
+
+### um vocabulário controlado para a diversidade regional brasileira
+
+
+### Escopo e objetivos
+
+Este plano de trabalho visa a desenvolver uma ontologia de vocabulário para 
+nomear lugares, sistemas construtivos e elementos arquitetônicos no universo de 
+casas identificadas no âmbito do projeto de pesquisa "Documentário de casas 
+tradicionais e populares no interior do Brasil", financiado pelo CNPq.
+A tradição arquitetônica regional tem particularidades reconhecidas na 
+bibliografia, resultantes de um processo de recombinação de matrizes vindas de 
+diversas regiões do litoral brasileiro e do mundo de influência portuguesa em 
+geral.
+Essa situação resulta numa ausência de padronização de vocabulário que, 
+juntamente com a necessidade de se reconhecer variantes regionais nas técnicas 
+e nos modos de nomeá-las, dificulta a realização de pesquisas seriadas com 
+instrumentos de análise de texto.
+Para tanto, o trabalho parte de referências bibliográficas e dicionários 
+consagrados, cotejando-os com categorias de hierarquização em vocabulários 
+controlados.
+
+Nesse escopo, o plano de trabalho propõe os seguintes objetivos específicos:
+
+1. Identificar o campo técnico e semântico da arquitetura e construção no 
+   interior do Brasil, cotejando-o com a terminologia empregada na bibliografia 
+   de referência sobre sistemas construtivos no Brasil;
+
+2. Contribuir com o referenciamento das fichas de edificações cadastradas no 
+   projeto de pesquisa, facilitando a localização e o agrupamento de resultados 
+   de busca por meio da indexação de características construtivas e de lugares 
+   usando vocabulários controlados;
+
+3. Produzir verbetes de divulgação dos sistemas construtivos e elementos 
+   arquitetônicos tradicionais usando os resultados deste trabalho,
+   os quais serão publicados no site do projeto de pesquisa 
+   <https://tradicional.arq.br>.
+
+Trata-se de conhecimentos e habilidades descritivas relacionadas com o curso 
+superior em Arquitetura e Urbanismo, exigindo um domínio de ferramentas 
+genéricas de informática condizente com o grau de formação.
+
+
+### Metodologia
+
+O plano de trabalho se vale dos recursos bibliográficos sobre 
+arquitetura histórica disponíveis nas bibliotecas da Universidade de 
+Brasília, em repositórios bibliográficos de periódicos e trabalhos 
+acadêmicos disponíveis em acesso livre online, e em materiais produzidos 
+por órgãos públicos e obtidos no âmbito do projeto de pesquisa.
+A documentação da especificação LIDO e o manual de preenchimento para o perfil 
+de aplicação a obras de arquitetura encontram-se disponíveis em acesso livre 
+online.
+Os arquivos das fichas são editados em editores de texto simples e 
+sincronizados por meio da plataforma de controle de versão GitHub.
+
+O laboratório Vereda, sediado na Faculdade de Arquitetura e Urbanismo,
+dispõe de computadores equipados com os recursos necessários para o 
+desenvolvimento das atividades, incluindo instalação do programa Protégé, 
+concebido na Universidade Stanford, para criação de ontologias.
+O projeto de pesquisa dispões de uma biblioteca online no programa Zotero e de 
+uma plataforma para controle de versão e publicação online das fichas,
+usando para tanto a plataforma GitHub.
+O material se encontra publicado e em processo de atualização no site 
+<https://tradicional.arq.br>.
+Tais recursos garantem a sustentabilidade do projeto em termos de 
+viabilidade econômica e técnica da continuidade das suas atividades, bem 
+como a possibilidade de desenvolvimento da pesquisa por parte dos alunos 
+envolvidos.
+
+À luz dos recursos disponíveis, a metodologia do trabalho compreende as 
+seguintes etapas:
+
+1. Cotejar as fichas descritivas de casas já cadastradas no projeto de pesquisa 
+   com a bibliografia de referência sobre arquitetura e construção tradicional 
+   no interior do Brasil, identificando o vocabulário dos elementos;
+
+2. Revisar as categorias ontológicas canônicas do Getty Art and Architecture 
+   Thesaurus, bem como dos dicionários de arquitetura em língua portuguesa, 
+   avaliando a sua adequação ao estudo da arquitetura vernácula no interior do 
+   Brasil;
+
+3. Mapear os conceitos construtivos e morfológicos na bibliografia de 
+   referência do campo disciplinar, observando a diversidade de nomenclatura e 
+   as nuances de significado nos termos empregados;
+
+4. Propor um vocabulário controlado limitado a lugares, sistemas construtivos e 
+   elementos arquitetônicos atestados no ambiente construído vernáculo 
+   tradicional do interior do Brasil, com ênfase nas casas já identificadas no 
+   âmbito do projeto de pesquisa, cadastrando o vocabulário numa estrutura 
+   ontológica usando o software livre Protégé.
+
+
+### Bibliografia específica
+
+- BAKER, James. Preservar os seus dados de investigação. *Programming 
+  Historian*, Trad. Márcia T. Cavalcanti. 2014. Disponível em: 
+  <https://programminghistorian.org/pt/licoes/preservar-os-seus-dados-de-investigacao>. 
+  Acesso em: 17 jul. 2021.
+
+- CAMPOS, Teresa; VENTURA, José Madeira. *Terminologia controlada para a 
+  indexação de documentos na área da arquitectura*. Lisboa: Biblioteca 
+  Nacional Portugal, 2003. Disponível em: <https://purl.pt/259>. Acesso 
+  em: 24 maio 2025.
+
+- CORONA, Eduardo; LEMOS, Carlos. *Dicionário da arquitetura 
+  brasileira.* 2. ed. São Paulo: Romano Guerra, 
+  2017. (RG Facsimile, 3).
+
+- GARCÍA-ESPARZA, Juan A. Epistemological paradigms in the perception 
+  and assessment of vernacular architecture. *International Journal of 
+  Heritage Studies*, v. 21, n. 9, p. 869–888, 
+  2015. Disponível em: <https://doi.org/10.1080/13527258.2012.666755>. 
+  Acesso em: 10 out. 2019.
+
+- HARPRING, Patricia. *Introdução aos vocabulários controlados*: 
+  terminologia para arte, arquitetura e outras obras culturais. Trad. 
+  Murtha Baca. São Paulo: Secretaria da Cultura do Estado : Pinacoteca 
+  de São Paulo : ACAM Portinari, 2016. (Introduction to Controlled 
+  Vocabularies: Terminology for Art, Architecture, and Other Cultural 
+  Works. Los Angeles: Getty Research Institute, 2013).
+
+- IPHAN, Instituto do Patrimônio Histórico e Artistico Nacional. 
+  *Dicionário Iphan de patrimônio cultural.* Rio de Janeiro: Iphan, 
+  2008. (Cadernos de pesquisa e documentação, 3). Disponível em: 
+  <http://archive.org/details/dicionario-iphan-de-patrimonio-cultural>. 
+  Acesso em: 24 maio 2025.
+
+- LIMA, Vânia Mara Alves; COSTA, Ivani Di Grazia; GUIMARÃES, Magda de 
+  Oliveira. A Controlled Vocabulary to Support Art Documentation in 
+  Brazil. *Art Documentation*: Journal of the Art Libraries Society of 
+  North America, v. 35, n. 2, p. 321–328, 2016. Disponível em: 
+  <https://www.journals.uchicago.edu/doi/abs/10.1086/688731>. Acesso em: 
+  2 set. 2025.
+
+- MORTON, Amanda. Digital tools: Zotero and Omeka. *Journal of American 
+  History*, v. 98, n. 3, p. 952–953, 2011. Disponível em: 
+  <https://doi.org/10.1093/jahist/jar520>. Acesso em: 12 jun. 2021.
+
+- SANTOS, Cibele Araújo Camargo Marques Dos; LIMA, Vânia Mara Alves. 
+  *Vocabulário controlado e indexação social de imagens de arquitetura*: 
+  um sistema de organização do conhecimento em ambiente colaborativo. 
+  Revista Ibero-Americana de Ciência da Informação, v. 13, n. 1, 
+  p. 316–326, 2020. Disponível em: 
+  <https://periodicos.unb.br/index.php/RICI/article/view/29566>. Acesso 
+  em: 10 ago. 2024.
+
+- SHINTAKU, Milton; SABBAG, Deise Maria Marcos; COSTAL, Marcelle; et al. 
+  *Guia sobre a construção de Tesauros.*Brasília: Ibict, 2021.
+
+- SILVA, Jorge Henrique Pais da; CALADO, Margarida. *Dicionário de 
+  termos de arte e arquitectura.* 1. ed. Lisboa: Presença, 2005. 
+  (Biblioteca da arte, 7).
+
+
+### Justificativa
+
+A aluna responsável por este plano de trabalho,
+[Ana Luísa Oliveira],
+é estudante de Arquitetura e Urbanismo, estando em processo de aceleração de 
+estudos e, com isso, está em vias de finalizar antecipadamente a cadeia de 
+disciplinas em teoria e história da arquitetura e urbanismo.
+Graças a essa situação, adquiriu conhecimentos e domínio de conceitos e 
+vocabulário referentes à arquitetura e às construções históricas.
+Além disso, demonstra excelente capacidade de síntese de informações 
+documentais e interpretativas, requisito central para compilar e hierarquizar 
+os dados deste plano de trabalho.
+
+
+### Cronograma
+
+| Mês | Atividade                                                               |
+|----:|-------------------------------------------------------------------------|
+|  01 | Analisar as fichas de edificações existentes no projeto de pesquisa     |
+|  02 | Revisar a estrutura ontológica dos vocabulários controlados             |
+|  03 | Mapear informações necessárias e disponíveis na bibliografia            |
+|  04 | Identificar semelhanças e diferenças entre termos, conceitos e técnicas |
+|  05 | Estruturar definições e relações entre termos e conceitos               |
+|  06 | Obter dados geográficos na bibliografia                                 |
+|  07 | Incluir a terminologia nas fichas das edificações existentes do projeto |
+|  08 | Validar dados contra os vocabulários e a especificação das fichas       |
+|  09 | Revisar e sintetizar realizações e dificuldades na pesquisa             |
+|  10 | Redigir artigo científico apresentando os resultados do trabalho        |
+|  11 | Revisar e formatar o artigo                                             |
+|  12 | Produção de verbetes descritivos para divulgação online                 |
 
 
 ## Grandes casas tradicionais goianas

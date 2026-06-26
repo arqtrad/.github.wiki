@@ -176,8 +176,36 @@ e recebeu instrução no uso do sistema de controle de versão Git.
 
 ### com banco de dados em formato de texto
 
-Levantamento de bibliografia e iconografia, georreferenciamento (QGIS), 
-documentação digital com controle de versão (Git).
+> Levantamento de bibliografia e iconografia, georreferenciamento (QGIS), 
+> documentação digital com controle de versão (Git).
+
+### Escopo e objetivos
+
+Este plano de trabalho visa a estabelecer um sistema de identificação 
+descentralizado de sítios históricos por meio do georreferenciamento,
+de modo a desvincular tal identificação da necessidade de um banco de dados 
+centralizado que controle uma numeração sequencial.
+Os sítios pertencem ao escopo do projeto de pesquisa "Documentário de casas 
+tradicionais e populares no interior do Brasil", financiado pelo CNPq.
+Essas casas carecem, até o momento, de uma normalização na sua identificação
+que permita tanto a sua publicação quanto a sua reutilização em pesquisas 
+específicas.
+Para atingir o objetivo pretendido, este trabalho desenvolverá um roteiro para 
+a obtenção de coordenadas geográficas, o cadastramento de tais coordenadas de 
+modo normalizado em fichas de texto simples, e a geração informatizada do 
+código Open Location com resolução de 11 posições.
+Em seguida, utilizará a base de dados do Global Building Atlas para
+extrair as coordenadas do polígono de implantação da edificação de modo a 
+normalizar o georreferenciamento dos modelos digitais das edificações.
+
+
+### Metodologia
+
+### Bibliografia específica
+
+### Justificativa
+
+### Cronograma
 
 
 ## Falando dos lugares, da construção e da arquitetura tradicional

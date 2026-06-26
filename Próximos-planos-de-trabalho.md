@@ -480,6 +480,29 @@ os dados deste plano de trabalho.
 
 ### Escopo e objetivos
 
+Este plano de trabalho propõe revisar o conhecimento existente sobre casas 
+tradicionais de grande porte em Goiás e Tocantins,
+nos contextos rural e urbano.
+A partir da bibliografia de referência em história da arquitetura e das lacunas 
+de documentação no projeto de pesquisa "Documentário de casas tradicionais e 
+populares no interior do Brasil", financiado pelo CNPq,
+realizará o cadastramento e a análise comparativa da arquitetura doméstica 
+tradicional dos séculos XVIII a XX.
+Para tanto, desdobra os seguintes objetivos específicos:
+
+1. Documentar informações históricas, localização geográfica, morfologias 
+   arquitetônicas e sistemas construtivos em casas tradicionais e populares, 
+   urbanas e rurais, no recorte geográfico escolhido, usando as fichas 
+   normalizadas do projeto de pesquisa;
+
+2. Identificar semelhanças e diferenças tipomorfológicas e a distribuição 
+   geográfica de sistemas construtivos considerando o processo histórico no 
+   recorte cronológico pretendido;
+
+3. Com base nas informações bibliográficas e documentais sobre as casas, 
+   atualizar o vocabulário controlado de sistemas construtivos associado ao 
+   projeto de pesquisa.
+
 
 ### Metodologia
 

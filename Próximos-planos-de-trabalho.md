@@ -190,22 +190,96 @@ tradicionais e populares no interior do Brasil", financiado pelo CNPq.
 Essas casas carecem, até o momento, de uma normalização na sua identificação
 que permita tanto a sua publicação quanto a sua reutilização em pesquisas 
 específicas.
-Para atingir o objetivo pretendido, este trabalho desenvolverá um roteiro para 
-a obtenção de coordenadas geográficas, o cadastramento de tais coordenadas de 
-modo normalizado em fichas de texto simples, e a geração informatizada do 
-código Open Location com resolução de 11 posições.
+Para atingir o objetivo pretendido, este trabalho tem os seguintes objetivos 
+específicos:
+
+1. Definir um roteiro para estabelecer as fontes de autoridade preferenciais na 
+   obtenção de coordenadas geográficas, e vincular a identificação de cada casa 
+   ao georreferenciamento;
 
 2. Constituir um vocabulário controlado, normalizado e referenciável em buscas, 
-   de lugares para inclusão no cadastro do projeto de pesquisa.
+   de lugares para inclusão no cadastro do projeto de pesquisa;
+
+3. Validar o georreferenciamento das casas mediante testes de 
+   interoperabilidade do cadastro em formato textual com Sistemas de 
+   Informações Geográficas (SIG).
 
 
 ### Metodologia
 
+O plano de trabalho se vale dos recursos bibliográficos sobre as edificações 
+históricas disponíveis nas bibliotecas da Universidade de Brasília, em 
+repositórios bibliográficos de periódicos e trabalhos acadêmicos disponíveis em 
+acesso livre online, e em materiais produzidos por órgãos públicos e obtidos no 
+âmbito do projeto de pesquisa.
+A principal fonte de autoridade para o georreferenciamento de edificações 
+históricas é o Sistema Integrado de Conhecimento e Gestão (SICG) do IPHAN, 
+disponível em portal público online.
+Os arquivos das fichas são editados em editores de texto simples e 
+sincronizados por meio da plataforma de controle de versão GitHub.
+
+O laboratório Vereda, sediado na Faculdade de Arquitetura e Urbanismo,
+dispõe de computadores equipados com os recursos necessários para o 
+desenvolvimento das atividades.
+O projeto de pesquisa dispões de uma biblioteca online no programa Zotero e de 
+uma plataforma para controle de versão e publicação online das fichas,
+usando para tanto a plataforma GitHub, bem como a instalação do programa QGIS 
+para análise de dados georreferenciados.
+O material se encontra publicado e em processo de atualização no site 
+<https://tradicional.arq.br>.
+Tais recursos garantem a sustentabilidade do projeto em termos de 
+viabilidade econômica e técnica da continuidade das suas atividades, bem 
+como a possibilidade de desenvolvimento da pesquisa por parte dos alunos 
+envolvidos.
+
+À luz dos recursos disponíveis, a metodologia do trabalho compreende as 
+seguintes etapas:
+
+1. Estabelecer as fontes de autoridade para o georreferenciamento das casas, 
+   cadastrando suas coordenadas de modo normalizado em fichas de texto simples, 
+   com geração informatizada do código Open Location com resolução de 11 
+   posições;
+
+2. Analisar os vocabulários controlados canônicos para nomes de lugares, 
+   especialmente o Getty Thesaurus of Geographic Names (TGN), de modo a 
+   compatibilizar a estrutura de dados do vocabulário de lugares para o projeto 
+   de pesquisa;
+
+3. Estabelecer um padrão de cadastramento para nomes de lugares a serem 
+   cadastrados no projeto de pesquisa, de modo que este cadastro seja 
+   compatível com a documentação das edificações históricas e com as boas 
+   práticas de vocabulários controlados.
+
+
 ### Bibliografia específica
+
 
 ### Justificativa
 
+A aluna que desenvolverá este plano de trabalho,
+[Ana Clara Mota de Siqueira],
+é estudante de Arquitetura e Urbanismo e possui experiência com Sistemas de 
+Informação Geográficas, inclusive com o programa QGIS que será usado neste 
+projeto.
+Tem, também, formação compatível com o estudo de casas históricas no Brasil.
+
+
 ### Cronograma
+
+| Mês | Atividade                                                              |
+|----:|------------------------------------------------------------------------|
+|  01 | Analisar georreferenciamentos existentes no cadastro do projeto        |
+|  02 | Inspecionar SICG e cadastros municipais como fontes de autoridade      |
+|  03 | Testar sistemas de conversão de coordenadas em identificadores         |
+|  04 | Preencher informações de georreferenciamento nas fichas                |
+|  05 | Levantamento de nomes e hierarquias de lugares referentes ao projeto   |
+|  06 | Estabelecer padrão de cadastramento de lugares em fichas               |
+|  07 | Preencher lugares cadastrados e prever métodos de recuperação de dados |
+|  08 | Validar lugares cadastrados e métodos de recuperação de dados          |
+|  09 | Revisar e sintetizar realizações e dificuldades na pesquisa            |
+|  10 | Redigir artigo científico apresentando os resultados do trabalho       |
+|  11 | Revisar e formatar o artigo                                            |
+|  12 | Revisão e normalização final dos dados nas fichas para divulgação      |
 
 
 ## Falando dos lugares, da construção e da arquitetura tradicional
@@ -357,7 +431,7 @@ seguintes etapas:
   em: 10 ago. 2024.
 
 - SHINTAKU, Milton; SABBAG, Deise Maria Marcos; COSTAL, Marcelle; et al. 
-  *Guia sobre a construção de Tesauros.*Brasília: Ibict, 2021.
+  *Guia sobre a construção de Tesauros.* Brasília: Ibict, 2021.
 
 - SILVA, Jorge Henrique Pais da; CALADO, Margarida. *Dicionário de 
   termos de arte e arquitectura.* 1. ed. Lisboa: Presença, 2005. 

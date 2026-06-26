@@ -400,15 +400,54 @@ os dados deste plano de trabalho.
 
 ### construção, tipologia espacial e regulação geométrica
 
-Levantamento bibliográfico, redesenho vetorial, documentação digital com 
-arquivos de texto, mapeamento e análise dos resultados.
+> Levantamento bibliográfico, redesenho vetorial, documentação digital com 
+> arquivos de texto, mapeamento e análise dos resultados.
+
+
+### Escopo e objetivos
+
+
+### Metodologia
+
+
+### Bibliografia específica
+
+
+### Justificativa
+
+
+### Cronograma
 
 
 ## Casas tradicionais no sertão oriental
 
 ### construção, tipologia espacial e regulação geométrica
 
-Levantamento bibliográfico, redesenho vetorial, documentação digital com 
-arquivos de texto, mapeamento e análise dos resultados.
+> Levantamento bibliográfico, redesenho vetorial, documentação digital com 
+> arquivos de texto, mapeamento e análise dos resultados.
+
+
+### Escopo e objetivos
+
+Este plano de trabalho se dedica a documentar casas históricas
+no sertão oriental do Brasil, denominação que damos à região lindeira entre os 
+biomas Cerrado e Caatinga.
+Especificamente, toma como objetos de estudo os inventários do patrimônio 
+arquitetônico da serra Geral e chapada Diamantina, no oeste da Bahia, de 
+Barbalha, no sul do Ceará, e processos do IPHAN referentes a edificações 
+históricas no norte de Minas Gerais e leste de Goiás e Tocantins.
+A documentação tem os seguintes objetivos específicos:
+
+
+### Metodologia
+
+
+### Bibliografia específica
+
+
+### Justificativa
+
+
+### Cronograma
 
 

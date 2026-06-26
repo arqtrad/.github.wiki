@@ -194,9 +194,9 @@ Para atingir o objetivo pretendido, este trabalho desenvolverá um roteiro para
 a obtenção de coordenadas geográficas, o cadastramento de tais coordenadas de 
 modo normalizado em fichas de texto simples, e a geração informatizada do 
 código Open Location com resolução de 11 posições.
-Em seguida, utilizará a base de dados do Global Building Atlas para
-extrair as coordenadas do polígono de implantação da edificação de modo a 
-normalizar o georreferenciamento dos modelos digitais das edificações.
+
+2. Constituir um vocabulário controlado, normalizado e referenciável em buscas, 
+   de lugares para inclusão no cadastro do projeto de pesquisa.
 
 
 ### Metodologia
@@ -436,7 +436,24 @@ Especificamente, toma como objetos de estudo os inventários do patrimônio
 arquitetônico da serra Geral e chapada Diamantina, no oeste da Bahia, de 
 Barbalha, no sul do Ceará, e processos do IPHAN referentes a edificações 
 históricas no norte de Minas Gerais e leste de Goiás e Tocantins.
-A documentação tem os seguintes objetivos específicos:
+O trabalho visa a estender o escopo de casas identificadas no âmbito do projeto 
+de pesquisa "Documentário de casas tradicionais e populares no interior do 
+Brasil", financiado pelo CNPq.
+A documentação tem, portanto, os seguintes objetivos específicos:
+
+1. Documentar informações históricas, localização geográfica, morfologias 
+   arquitetônicas e sistemas construtivos em casas tradicionais e populares, 
+   urbanas e rurais, no recorte geográfico escolhido, usando as fichas 
+   normalizadas do projeto de pesquisa;
+
+2. Identificar semelhanças e diferenças tipomorfológicas e a distribuição 
+   geográfica de sistemas construtivos entre as três subregiões do recorte: 
+   norte de Minas/sul da Bahia, leste de Goiás e Tocantins, e Cariri (sul do 
+   Ceará);
+
+3. Com base nas informações bibliográficas e documentais sobre as casas, 
+   atualizar o vocabulário controlado de sistemas construtivos associado ao 
+   projeto de pesquisa.
 
 
 ### Metodologia

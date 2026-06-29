@@ -37,7 +37,7 @@ A ordem de prioridade ao gerar chaves de citação é a seguinte :
 2. Se for um livro monográfico, usar ISBN ;
 3. Se o livro monográfico tiver mais de um volume, acrescentar "\_v" seguido do 
    número do volume, ao final ;
-4. :warn: Se for um capítulo de livro, **acrescentar manualmente** "\_" seguido 
+4. :warning: Se for um capítulo de livro, **acrescentar manualmente** "\_" seguido 
    do número do capítulo, ao final (o plugin não permite fazer isso de modo 
    automático) ;
 5. Se nenhum dos casos anteriores se aplicar, usar a fórmula : sobrenome do 

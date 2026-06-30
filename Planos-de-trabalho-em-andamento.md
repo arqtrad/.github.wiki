@@ -3,6 +3,8 @@ do projeto de pesquisa.
 
 ## Teatros de Pirenópolis
 
+Execução: 2025–2026
+
 ### Objetivos
 
 Este plano de trabalho visa a estudar as particularidades arquitetônicas
@@ -90,6 +92,8 @@ A metodologia compreende, portanto, as seguintes etapas de execução:
 
 
 ## Teatros do Brasil imperial
+
+Execução: 2025–2026
 
 ### Objetivos
 

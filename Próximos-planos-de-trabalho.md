@@ -27,13 +27,13 @@ proposto pela Universidade de Heidelberg.
 Em particular, este plano de trabalho se concentra na padronização do formato e 
 no preenchimento de informações referentes a:
 
-1. Identificação das edificações, organizando e padronizando referências a 
-   nomes, lugares e recortes cronológicos e culturais;
+1. Identificar as edificações, organizando e padronizando referências a nomes, 
+   lugares e recortes cronológicos e culturais;
 
-2. Caracterização tipológica e classificação interpretativa das edificações, 
-   associando a terminologia empregada à organização de dados proposta pelo 
-   LIDO de modo a permitir a recuperação e a pesquisa informatizada de tais 
-   dados;
+2. Caracterizar as edificações segundo critérios tipológicos e classificação 
+   interpretativa, associando a terminologia empregada à organização de dados 
+   proposta pelo LIDO de modo a permitir a recuperação e a pesquisa 
+   informatizada de tais dados;
 
 3. Explorar mecanismos para vincular as informações textuais cadastradas a 
    elementos do modelo digital de informação histórica da construção (HBIM), 
@@ -253,6 +253,46 @@ seguintes etapas:
 
 ### Bibliografia específica
 
+- DORE, C.; MURPHY, M. Integration of Historic Building Information Modeling 
+  (HBIM) and 3D GIS for recording and managing cultural heritage sites. In: 
+  *18th International Conference on Virtual Systems and Multimedia*. [s.l.: 
+  s.n.], 2012, p. 369–376.
+
+- GETTY RESEARCH INSTITUTE, The. *Getty Vocabulary Program Editorial 
+  Guidelines*. Santa Monica, Calif.: The J. Paul Getty Trust, 2024. Disponível 
+  em: 
+  <https://www.getty.edu/publications/vocabularies-editorial-guidelines/undefined>. 
+  Acesso em: 26 maio 2025.
+
+- JESUS, E. G. V. DE; DE AMORIM, A. L.; GROETELAARS, N. J.; et al. Modeling 
+  cities for 3D-GIS purposes. *ISPRS* - International Archives of the 
+  Photogrammetry, Remote Sensing and Spatial Information Sciences, v. XLII, 
+  n. 4, p. 135–142, 2018. Disponível em: 
+  <https://www.int-arch-photogramm-remote-sens-spatial-inf-sci.net/XLII-4/135/2018/>. 
+  Acesso em: 5 out. 2019.
+
+- LIMA, Ana Carolina Gleria. Da moradia popular à casa burguesa: as maneiras de 
+  morar através dos registros oficiais de Ribeirão Preto da década de 1920. 
+  *Anais do Museu Paulista*: História e Cultura Material, v. 30, p. e16, 2022. 
+  Disponível em: 
+  <https://www.scielo.br/j/anaismp/a/pY8L3Nkw6NfGvvP8vwYdMFJ/?lang=pt>.
+  Acesso em: 4 abr. 2026.
+
+- MONTEIRO, Juliana; LARA, Marilda Ginez Lopes de. *A noção de documentação em 
+  museus nas normas Spectrum e CIDOC/ICOM*. [s.l.: s.n.], 2014. Disponível em: 
+  <http://repositorios.questoesemrede.uff.br/repositorios/handle/123456789/2600>. 
+  Acesso em: 3 set. 2017.
+
+- NOY, Natalya F.; MCGUINNESS, Deborah L. *Ontology development 101*: a guide 
+  to creating your first ontology. Disponível em: 
+  <https://protege.stanford.edu/publications/ontology_development/ontology101-noy-mcguinness.html>. 
+  Acesso em: 24 maio 2025.
+
+- WILKINSON, Mark D.; DUMONTIER, Michel; AALBERSBERG, IJsbrand Jan; et al. The 
+  FAIR Guiding Principles for scientific data management and stewardship. 
+  *Scientific Data*, v. 3, n. 1, p. 160018, 2016. Disponível em: 
+  <https://www.nature.com/articles/sdata201618>. Acesso em: 22 nov. 2025.
+
 
 ### Justificativa
 
@@ -447,6 +487,10 @@ estudos e, com isso, está em vias de finalizar antecipadamente a cadeia de
 disciplinas em teoria e história da arquitetura e urbanismo.
 Graças a essa situação, adquiriu conhecimentos e domínio de conceitos e 
 vocabulário referentes à arquitetura e às construções históricas.
+
+Demonstrou afinidade temática e capacidade de organizar trabalhos dentro da 
+área da pesquisa ao ter sido monitora da disciplina Arquitetura e Urbanismo no 
+Brasil Colônia e Império durante o primeiro semestre de 2026.
 Além disso, demonstra excelente capacidade de síntese de informações 
 documentais e interpretativas, requisito central para compilar e hierarquizar 
 os dados deste plano de trabalho.
@@ -497,7 +541,7 @@ Para tanto, desdobra os seguintes objetivos específicos:
 
 2. Identificar semelhanças e diferenças tipomorfológicas e a distribuição 
    geográfica de sistemas construtivos considerando o processo histórico no 
-   recorte cronológico pretendido;
+   recorte cronológico pretendido e a implantação rural ou urbana das casas;
 
 3. Com base nas informações bibliográficas e documentais sobre as casas, 
    atualizar o vocabulário controlado de sistemas construtivos associado ao 
@@ -506,14 +550,120 @@ Para tanto, desdobra os seguintes objetivos específicos:
 
 ### Metodologia
 
+O plano de trabalho se vale dos recursos bibliográficos sobre as edificações 
+históricas disponíveis nas bibliotecas da Universidade de Brasília, em 
+repositórios bibliográficos de periódicos e trabalhos acadêmicos disponíveis em 
+acesso livre online, e em materiais produzidos por órgãos públicos e obtidos no 
+âmbito do projeto de pesquisa.
+A documentação da especificação LIDO e o manual de preenchimento para o perfil 
+de aplicação a obras de arquitetura encontram-se disponíveis em acesso livre 
+online.
+Os arquivos das fichas são editados em editores de texto simples e 
+sincronizados por meio da plataforma de controle de versão GitHub.
+
+O laboratório Vereda, sediado na Faculdade de Arquitetura e Urbanismo,
+dispõe de computadores equipados com os recursos necessários para o 
+desenvolvimento das atividades.
+O projeto de pesquisa dispões de uma biblioteca online no programa Zotero e de 
+uma plataforma para controle de versão e publicação online das fichas,
+usando para tanto a plataforma GitHub.
+O material se encontra publicado e em processo de atualização no site 
+<https://tradicional.arq.br>.
+Tais recursos garantem a sustentabilidade do projeto em termos de 
+viabilidade econômica e técnica da continuidade das suas atividades, bem 
+como a possibilidade de desenvolvimento da pesquisa por parte dos alunos 
+envolvidos.
+
+À luz dos recursos disponíveis, a metodologia do trabalho compreende as 
+seguintes etapas:
+
+1. Identificar na bibliografia e em processos administrativos adquiridos pelo 
+   projeto de pesquisa as edificações a serem cadastradas em fichas 
+   informativas e interpretativas;
+
+2. Preencher as fichas de cadastro para cada edificação, validando as 
+   informações e o formato de preenchimento contra a especificação LIDO, e 
+   complementando concomitantemente os vocabulários controlados;
+
+3. Redesenhar os levantamentos arquitetônicos disponíveis, em formato vetorial 
+   aberto (dxf ou svg), usando as convenções gráficas do projeto, referenciando 
+   tais desenhos no cadastro das fichas;
+
+4. Realizar análise comparativa de morfologias arquitetônicas, sistemas 
+   construtivos e implantação urbana ou rural das casas.
+
 
 ### Bibliografia específica
+
+- BERTRAN, Paulo. *História da terra e do homem no Planalto Central*: 
+  eco-história do Distrito Federal : do indígena ao colonizador. Brasília: 
+  Editora UnB, 2011.
+
+- CAVALCANTE, Silvio; CAVALCANTE, Neusa. *Barro, madeira e pedra*: patrimônios 
+  de Pirenópolis. 2. ed. Brasília: Instituto do Patrimônio Histórico e 
+  Artístico Nacional, 2019.
+
+- COELHO, Gustavo Neiva. *Arquitetura da mineração em Goiás*. Goiânia: Trilhas 
+  Urbanas, 2007.
+
+- COELHO, Gustavo Neiva. *Vila Boa*. Goiânia: Trilhas Urbanas, 2001. (Guia dos 
+  bens imóveis tombados em Goiás 1).
+
+- IPHAN, Instituto do Patrimônio Histórico e Artistico Nacional. *Casas em 
+  Pilar de Goiás*. Processo administrativo n.º 01516.000354/2023-10. Goiânia: 
+  Superintendência do Iphan em Goiás, 2023.
+
+- IPHAN, Instituto do Patrimônio Histórico e Artistico Nacional. *Salvamento 
+  emergencial de imóvel privado: rua 13 de maio n. 19, pertencente ao conjunto 
+  arquitetônico e urbanístico da cidade de Goiás*. Processo administrativo n.º 
+  01516.000377/2019-30. Goiânia: Superintendência do Iphan em Goiás, 2019.
+
+- OLIVEIRA, Adriana Mara Vaz de. *A casa como universo de fronteira.* Tese de 
+  Doutorado, Unicamp, IFCH, Campinas, 2004. Disponível em: 
+  <http://www.bibliotecadigital.unicamp.br/document/?code=vtls000336347>. 
+  Acesso em: 5 nov. 2013.
+
+- OLIVEIRA, Adriana Mara Vaz de. *Uma ponte para o mundo goiano do século XIX*: 
+  um estudo da casa meia-pontense. Goiânia: Agência Goiana de Cultura Pedro 
+  Ludovico Teixeira, 2001.
+
+- SILVA NETO, Eurípedes Afonso da. *Panorama da arquitetura em Goiás*: séculos 
+  XVIII, XIX e XX. Tese de Doutorado em Arquitetura e Urbanismo, Universidade 
+  de Brasília, Faculdade de Arquitetura e Urbanismo, Brasília, 2022. Disponível 
+  em: <https://repositorio.unb.br/handle/10482/43399>. Acesso em: 12 set. 2022.
+
+- VAZ, Maria Diva Araújo Coelho; ZÁRATE, Maria Heloisa Veloso e. *A casa 
+  goiana*: documentação arquitetônica. Goiânia: Editora UCG, 2003. (Série 
+  Raízes, 4).
 
 
 ### Justificativa
 
+A aluna responsável por este plano de trabalho,
+[Gabrielly Mangabeira],
+é estudante de Arquitetura e Urbanismo, em qual curso adquiriu competências em 
+descrição, análise e levantamento arquitetônico de edificações históricas.
+Já adquiriu o necessário domínio das ferramentas digitais que serão usadas na 
+execução do plano de trabalho e tem participado das atividades do projeto de 
+pesquisa.
+
 
 ### Cronograma
+
+| Mês | Atividade                                                         |
+|----:|-------------------------------------------------------------------|
+|  01 | Levantar bibliografia e selecionar casas a serem cadastradas      |
+|  02 | Organizar dados históricos, construtivos e morfológicos           |
+|  03 | Organizar dados históricos, construtivos e morfológicos           |
+|  04 | Redesenhar levantamentos arquitetônicos                           |
+|  05 | Complementar vocabulários controlados                             |
+|  06 | Preencher fichas de cadastro seguindo especificação LIDO          |
+|  07 | Normalizar dados geográficos e cronológicos                       |
+|  08 | Revisar articulação entre fichas, desenhos e georreferenciamento  |
+|  09 | Realizar análises de distribuição morfológica e construtiva       |
+|  10 | Redigir artigo científico apresentando os resultados do trabalho  |
+|  11 | Revisar e formatar o artigo                                       |
+|  12 | Revisão e normalização final dos dados nas fichas para divulgação |
 
 
 ## Casas tradicionais no sertão oriental
@@ -555,13 +705,121 @@ A documentação tem, portanto, os seguintes objetivos específicos:
 
 ### Metodologia
 
+O plano de trabalho se vale dos recursos bibliográficos sobre as edificações 
+históricas disponíveis nas bibliotecas da Universidade de Brasília, em 
+repositórios bibliográficos de periódicos e trabalhos acadêmicos disponíveis em 
+acesso livre online, e em materiais produzidos por órgãos públicos e obtidos no 
+âmbito do projeto de pesquisa.
+A documentação da especificação LIDO e o manual de preenchimento para o perfil 
+de aplicação a obras de arquitetura encontram-se disponíveis em acesso livre 
+online.
+Os arquivos das fichas são editados em editores de texto simples e 
+sincronizados por meio da plataforma de controle de versão GitHub.
+
+O laboratório Vereda, sediado na Faculdade de Arquitetura e Urbanismo,
+dispõe de computadores equipados com os recursos necessários para o 
+desenvolvimento das atividades.
+O projeto de pesquisa dispões de uma biblioteca online no programa Zotero e de 
+uma plataforma para controle de versão e publicação online das fichas,
+usando para tanto a plataforma GitHub.
+O material se encontra publicado e em processo de atualização no site 
+<https://tradicional.arq.br>.
+Tais recursos garantem a sustentabilidade do projeto em termos de 
+viabilidade econômica e técnica da continuidade das suas atividades, bem 
+como a possibilidade de desenvolvimento da pesquisa por parte dos alunos 
+envolvidos.
+
+À luz dos recursos disponíveis, a metodologia do trabalho compreende as 
+seguintes etapas:
+
+1. Identificar na bibliografia e em processos administrativos adquiridos pelo 
+   projeto de pesquisa as edificações a serem cadastradas em fichas 
+   informativas e interpretativas;
+
+2. Preencher as fichas de cadastro para cada edificação, validando as 
+   informações e o formato de preenchimento contra a especificação LIDO, e 
+   complementando concomitantemente os vocabulários controlados;
+
+3. Redesenhar os levantamentos arquitetônicos disponíveis, em formato vetorial 
+   aberto (dxf ou svg), usando as convenções gráficas do projeto, referenciando 
+   tais desenhos no cadastro das fichas;
+
+4. Realizar análise comparativa de morfologias arquitetônicas, sistemas 
+   construtivos e distribuição geográfica das casas.
+
 
 ### Bibliografia específica
+
+- AZEVEDO, Paulo Ormindo de (Org.). IPAC-BA : *Inventário de proteção do acervo 
+  cultural da Bahia*. Salvador: Secretaria de Indústria e Comércio, 1982. 5v.
+
+- BORGES, Ariane Magda. *Vernaculares*: a casa de fazenda seridoense do século 
+  XIX como exemplo de adaptação ao clima semiárido. Dissertação de Mestrado em 
+  Arquitetura e Urbanismo, Universidade Federal do Rio Grande do Norte, Centro 
+  de Tecnologia, Natal, 2015. Disponível em: 
+  <https://repositorio.ufrn.br/handle/123456789/21171>.
+  Acesso em: 22 jun. 2023.
+
+- COSTA, Írio Barbosa da; MESQUITA, Helena Maria. *Tipos de habitação rural no 
+  Brasil*. [s.l.: s.n.], 1978.
+
+- DUARTE, Romeu; JUCÁ, Clóvis; RIEDL, Titus (Orgs.). *Inventário de bens 
+  culturais imóveis do município de Barbalha–CE*. Barbalha: Iphan : 
+  Universidade Federal do Ceará : Universidade Regional do Cariri / Fundetec : 
+  Prefeitura municipal de Barbalha, 1969.
+
+- IPHAN, Instituto do Patrimônio Histórico e Artistico Nacional. *Casa à Rua 
+  Coronel Deocleciano Nunes, n°78*. Processo n.º 01422.000619/2020-78: [s.n.], 
+  2022. (Processo nº 01422.000619/2020-78).
+
+- IPHAN, Instituto do Patrimônio Histórico e Artistico Nacional. *Contratação 
+  de Empresa de Engenharia e/ou Arquitetura para execução de serviços de 
+  estabilização e consolidação estrutural de edificações localizadas em 
+  Natividade*. Processo nº 01422.000545/2022-31. Palmas: Superintendência do 
+  Iphan no Tocantins, 2023.
+
+- IPHAN, Instituto do Patrimônio Histórico e Artistico Nacional. *Dicionário 
+  Iphan de patrimônio cultural*. Rio de Janeiro: Iphan, 2008. (Cadernos de 
+  pesquisa e documentação, 3). Disponível em: 
+  <http://archive.org/details/dicionario-iphan-de-patrimonio-cultural>. Acesso 
+  em: 24 maio 2025.
+
+- SOUZA, Maressa Fonseca e; PINTO, Neide Maria de Almeida; STEPHAN, Ítalo 
+  Itamar Caixeiro; et al. Arquitetura doméstica no Brasil: do vernacular ao 
+  popular. In: GORDILHO SOUZA, Ana Maria; ANDRADE JUNIOR, Nivaldo Vieira de; 
+  BAETA, Rodrigo Espinha (Orgs.). V Encontro da Associação Nacional de Pesquisa 
+  e Pós-Graduação em Arquitetura e Urbanismo: *Arquitetura e Urbanismo no 
+  Brasil atual*: crises, impasses e desafios. Salvador: FAUFBA, 2018, v. 3, 
+  p. 5378–5394. Disponível em: <https://repositorio.ufba.br/handle/ri/27744>. 
+  Acesso em: 28 out. 2024.
 
 
 ### Justificativa
 
+A aluna responsável por este plano de trabalho,
+[Karolayne Alves](https://github.com/Karolayne-22),
+é estudante de Arquitetura e Urbanismo, em qual curso adquiriu competências em 
+descrição, análise e levantamento arquitetônico de edificações históricas.
+Já adquiriu o necessário domínio das ferramentas digitais que serão usadas na 
+execução do plano de trabalho e tem participado das atividades do projeto de 
+pesquisa.
+
 
 ### Cronograma
+
+| Mês | Atividade                                                         |
+|----:|-------------------------------------------------------------------|
+|  01 | Levantar bibliografia e selecionar casas a serem cadastradas      |
+|  02 | Organizar dados históricos, construtivos e morfológicos           |
+|  03 | Redesenhar levantamentos arquitetônicos                           |
+|  04 | Redesenhar levantamentos arquitetônicos                           |
+|  05 | Complementar vocabulários controlados                             |
+|  06 | Preencher fichas de cadastro seguindo especificação LIDO          |
+|  07 | Normalizar dados geográficos e cronológicos                       |
+|  08 | Revisar articulação entre fichas, desenhos e georreferenciamento  |
+|  09 | Realizar análises de distribuição morfológica e construtiva       |
+|  10 | Redigir artigo científico apresentando os resultados do trabalho  |
+|  11 | Revisar e formatar o artigo                                       |
+|  12 | Revisão e normalização final dos dados nas fichas para divulgação |
 
 

@@ -712,6 +712,7 @@ header:
   # Incluir uma imagem de cabeçalho e teaser (miniatura) se possível:
   teaser: "https://i.pinimg.com/564x/f7/76/49/f7764902ee90d4fc48b6f795307bc366.jpg"
   overlay_image: "https://i.pinimg.com/originals/f7/76/49/f7764902ee90d4fc48b6f795307bc366.jpg"
+  caption: ""
 ...
 
 <!-- <lido:objectDescriptionWrap>                                      {{{1 -->

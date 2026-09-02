@@ -220,11 +220,10 @@ que será gerado automaticamente pelo programa WASTH.
 
 ```yaml
 identifiers:
-  - term:
-      type: "uri"
-      display: ""
-      refid: ""
-      source:
+  - type: "uri"
+    display: ""
+    refid: ""
+    source:
 ```
 
 <details>

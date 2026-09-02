@@ -1,109 +1,165 @@
 
-O modelo de ficha abaixo ainda está sujeito a ajustes, mas
-demonstra a estrutura geral dos dados que será mantida em todos os
-subprojetos deste documentário.
+## Orientações gerais
+
+Todas as fichas dos projetos dos Documentários da arquitetura tradicional são 
+arquivos de texto sem formatação, que podem ser criados e editados em programas 
+como o Notepad++, Sublime Text, ou Zettlr, entre muitos outros.
+
+> :warning: As fichas **não** devem ser criadas nem editadas em processadores 
+> de texto formatado, tais como Microsoft Word, Google Docs, ou LibreOffice.
+
+A ficha se divide em dois blocos :
+um bloco de metadados delimitado por linhas contendo apenas três hífens `---` e 
+um bloco de conteúdo com texto livre.
+
+Os metadados são formatados segundo a especificação [YAML].
+O conteúdo é formatado segundo a especificação [Markdown],
+e pode incluir formatação específica do [Pandoc].
+
+Quanto às informações que devem ser inseridas na ficha,
+(quase) todos os campos são definidos pela especificação [LIDO] e,
+na medida do possível, têm uma equivalência com o [DublinCore].
+
+Na medida do possível, buscamos também adequar o conteúdo das fichas às normas 
+de preenchimento das fichas de Cadastro (M301, M302) do
+Sistema Integrado de Conhecimento e Gestão ([SICG]) do
+Instituto do Patrimônio Histórico e Artístico Nacional (IPHAN).
+
+[YAML]: https://www.yaml.info/learn/index.html
+
+[Markdown]: https://programminghistorian.org/pt/licoes/introducao-ao-markdown
+
+[Pandoc]: https://programminghistorian.org/pt/licoes/autoria-sustentavel-texto-simples-pandoc-markdown
+
+[LIDO]: https://icom-documentation.mini.icom.museum/working-groups/lido/lido-overview/
+
+[DublinCore]: https://www.dublincore.org/specifications/dublin-core/dcmi-terms/
+
+[SICG]: https://sicg.iphan.gov.br/sicg/manual/manual.html
+
+
+## Modelo de ficha com instruções e comentários
+
+Observe como exemplo de ficha (quase) completamente preenchida a
+[Casa dos Sete Candeeiros].
+
+Em caso de dúvidas quanto à formatação da ficha, observe as informações acerca 
+da especificação [YAML].
+
+Todos os grupos que começam com um hífen `-` são listas que podem
+conter qualquer número de linhas ou blocos.
+
+A ordem dos blocos não é importante, mas a hierarquia dentro de cada
+bloco e a indentação de dois espaços por nível hierárquico, sim.
+
+O caractere `#` indica o início de um comentário, que prossegue
+até o final da linha.
+Os comentários e as linhas que contêm apenas comentários
+devem ser apagados das fichas preenchidas.
+
+Campos não preenchidos também devem ser apagadas das fichas.
+
+
+### Metadados
 
 ```yaml
 ---
-########################################################################
-# INSTRUÇÕES DE PREENCHIMENTO                                     {{{1 #
-# Este arquivo é um gabarito (template). Todas as informações de cada  #
-# ficha de obra que forem idênticas ao que já consta deste arquivo     #
-# NÃO PRECISAM ser repetidas na ficha.                                 #
-# -------------------------------------------------------------------- #
-# (Quase) Todos os campos abaixo são definidos pela especificação LIDO:#
-# https://icom-documentation.mini.icom.museum/working-groups/lido/lido-overview/
-# -------------------------------------------------------------------- #
-# O caractere '#' indica o início de um comentário, que prossegue      #
-# até o final da linha. Os comentários e as linhas que contêm apenas   #
-# comentários podem ser apagados das fichas.                           #
-# Linhas que contêm campos não preenchidos ou idênticos aos deste      #
-# template também podem ser apagadas das fichas.                       #
-# -------------------------------------------------------------------- #
-# Todos os grupos que começam com um hífen `-` são listas que podem    #
-# conter qualquer número de linhas ou blocos.                          #
-# -------------------------------------------------------------------- #
-# A ordem dos blocos não é importante, mas a hierarquia dentro de cada #
-# bloco e a indentação de dois espaços por nível hierárquico, sim.     #
-########################################################################
-########################################################################
-##                        CAMPOS OBRIGATÓRIOS                    {{{1 ##
-########################################################################
-########################################################################
-# -------------------------------------------------------------------- #
-########################################################################
-#                          Bloco 1 : Cadastro                    {{{2  #
-########################################################################
-# <lido:lidoRecID lido:type="http://terminology.lido-schema.org/lido00100" 
-lido:source="">
-#   arqtrad/casa/PlusCode+11
-#   <!--
-#      -Cadastrar somente o PlusCode+11 no campo abaixo, os prefixos
-#      -serão acrescentados na exportação.
-#      -->
-id:
-    # Para calcular o PlusCode+11 (Open Location Code com precisão
-    # de 11 caracteres), seguir os passos abaixo:
-    #
-    # 1. Instalar o plugin Lat Lon Tools no QGIS.
-    # 2. Obter o polígono georreferenciado do imóvel num levantamento
-    #    georreferenciado,
-    #    na base cartográfica cadastral do município, ou, na falta dela,
-    #    carregar o Global Building Atlas LoD1 no QGIS.
-    # 3. Reprojetar o polígono para EPSG:4326 - WGS84.
-    # 4. Com o polígono da edificação selecionado, rodar o comando:
-    #    Vector > Geometry Tools > Centroids, com as opções
-    #    "selected features only" e "Create temporary layer"
-    # 5. Com o Layer "Centroids" selecionado, rodar o comando:
-    #    Plugins > Lat Lon Tools > Conversions > Point Layer to Plus Codes,
-    #    com a opção: "Plus Codes length" = 11.
-    # 6. Clicando com o botão direito no layer escolhido, selecionar
-    #    "Open Attribute Table" e copiar o valor do campo "pluscodes".
-# </lido:lidoRecID>
-# -------------------------------------------------------------------- #
-########################################################################
-#                         Bloco 2 : Descrição                     {{{2 #
-########################################################################
-# <lido:descriptiveMetadata xml:lang="pt">
-# Obs.: Na exportação, haverá um único bloco <lido:descriptiveMetadata>
-#       compreendendo os campos obrigatórios e os opcionais.
-# <lido:objectClassificationWrap>                                   {{{3
-# <lido:objectWorkTypeWrap>                                         {{{4
-workType:
-# Incluir um tipo em cada uma das sete categorias tiplógicas conforme:
-# http://terminology.lido-schema.org/objectWorkType_type
-# Em particular, indicar o contexto (urbano/rural), morfotipologia e
-# estado de preservação.
-  - type: "uri" # 'uri' (padrão), 'iri' ou 'local'
-    display: "" # Descrição textual opcional.
-    concept: "" # Categoria tipológica conforme link acima
-    refid: "" # Endereço de um termo de vocabulário controlado
-# </lido:objectWorkTypeWrap>
-# -------------------------------------------------------------------- #
-# <lido:objectIdentificationWrap>                                   {{{3
-# <lido:titleWrap>                                                  {{{4
-# <lido:titleSet lido:type="">
-# Um objeto pode ser conhecido por mais de um nome.
-# Por motivo de compatibilidade com sites, o título principal é
-# cadastrado separadamente dos títulos alternativos.
-# Se a edificação não tiver título próprio, usar como título o
-# endereço na forma "Casa à rua Tal, 111"
-# <lido:appellationValue lido:pref="http://terminology.lido-schema.org/lido00169" xml:lang="pt">
+```
+
+O bloco de metadados começa com uma linha contendo apenas três hífens,
+sem nenhuma linha em branco no início do arquivo.
+Não deixe linhas em branco dentro do bloco de metadados.
+
+#### Bloco 1 : identificação
+
+```yaml
 title: ""
-# </lido:appellationValue>
 title_type: "descriptive"
-# Titpos de título segundo DCMI:
-# brandName, cited, creator, descriptive, former, inscribed, owner, popular, repository, translated, other
-# <lido:sourceAppellation>
-# A fonte do título é opcional ; um título pode ser atestado em mais de
-# uma fonte. Equivalente DCMI: bibliographiCitation
-title_source:
-  - refid: "" # Chave de citação usada na biblioteca do nosso projeto de pesquisa no Zotero.
-    note: ""  # Número de página ou outro detalhamento da referência.
-# </lido:sourceAppellation>
-# </lido:titleSet>
-# </lido:titleWrap>
-# -------------------------------------------------------------------- #
+title_source:   # Opcional
+  - refid: ""   #  Código de citação usado na biblioteca do projeto no Zotero.
+    note: ""    # (Opcional) Complemento à citação, por exemplo número de página.
+    display: "" # Apenas se for preciso descrever a fonte de modo diverso
+                # da referência bibliográfica gerada a partir do Zotero.
+```
+
+Um objeto é obrigatoriamente conhecido por um nome preferencial : `title`.
+Se a edificação não tiver nome próprio, usar como título o endereço
+na forma "Casa à rua Tal, 111".
+
+O campo `title_type` pode ter um dos valores seguintes,
+definidos pelo DublinCore.
+O tipo padrão é `descriptive`, e pode ser omitido neste caso :
+
+- brandName
+- cited
+- creator
+- descriptive
+- former
+- inscribed
+- owner
+- popular
+- repository
+- translated
+- other
+
+A fonte do título `title_source` é opcional ;
+um título pode ser atestado em mais de uma fonte.
+Se a fonte for cadastrada, ela deve conter a chave de citação (`citation key`) 
+que consta do registro bibliográfico na biblioteca do nosso projeto de pesquisa 
+no [Zotero].
+
+Todos os campos `source` no restante da ficha devem ser preenchidos do mesmo 
+modo. (Equivalente DublinCore: `bibliographiCitation`)
+
+Cada edificação terá um identificador gerado a partir do seu 
+georreferenciamento usando Open Location Code ("PlusCode").
+Este identificador usa o campo `id` (não incluído no modelo abaixo),
+que será gerado automaticamente pelo programa WASTH.
+Não é necessário cadastrar o `id` manualmente na ficha.
+
+[Zotero]: https://www.zotero.org/groups/2495935/arquitetura_tradicional_luso-brasileira/
+
+
+#### Bloco 2 : tipologia
+
+```yaml
+work_type:
+  condition:      # Equivalente SICG: estado de preservação
+    - type: "uri" # Tipo de referência: 'uri' (padrão), 'iri' ou 'local'
+      display: "" # Descrição textual opcional.
+      refid: ""   # Endereço de um termo de vocabulário controlado.
+                  # O endereço deve ser um URI, IRI, ou código local,
+                  # conforme selecionado em `type` acima.
+      source:     # Uma referência que valida a informação fornecida neste bloco.
+  form:           # Tipologia formal e espacial.
+  function:       # Tipo de propósito, distinto de `use` abaixo.
+  context:        # Situação de implantação, por exemplo urbano ou rural.
+  material_tech:  # Caracterização construtiva geral.
+  subject_type:   # Caracterização iconográfica.
+  use:            # Uso do solo ou atividade(s) atual(is), distinto de `function`.
+```
+
+O grupo `work_type` é definido pela especificação [LIDO] como a categorização 
+básica do objeto, a ser preenchida usando o nosso vocabulário controlado.
+Há sete tipos na terminologia [object workType_type].
+
+[object workType_type]: http://terminology.lido-schema.org/objectWorkType_type
+
+Deve incluir, em geral, um item para cada um dos sete tipos
+(mas é possível, e às vezes necessário, cadastrar mais de um item).
+
+A estrutura de cada item está exemplificada sob o tipo `condition`.
+O campo `source` deve ser formatado como já explicado para `title_source`.
+
+> Obs.: Ainda não implementamos o bloco `objectClassification` do LIDO.
+> Talvez ele não seja relevante para o documentário de arquitetura doméstica.
+
+
+#### Bloco 3 : georreferenciamento
+
+A fazer : completar instruções de preenchimento a partir daqui.
+
+```yaml
 # DCMI coverage:spatial (continua <lido:objectIdentificationWrap>)  {{{3
 # NOTA DE CONCEITO : no LIDO, a espacialização do objeto é propriedade
 # subordinada à coleção museológica. Por isso, a localização geográfica
@@ -702,50 +758,35 @@ resource:
 # </lido:relatedWorksWrap>
 # </lido:objectRelationWrap>
 # </lido:resourceWrap>
-# -------------------------------------------------------------------- #
 # </lido:administrativeMetadata>
 # -------------------------------------------------------------------- #
-########################################################################
-# Os campos abaixo referem-se a informações de formatação da ficha.    #
-########################################################################
 header:
   # Incluir uma imagem de cabeçalho e teaser (miniatura) se possível:
   teaser: "https://i.pinimg.com/564x/f7/76/49/f7764902ee90d4fc48b6f795307bc366.jpg"
   overlay_image: "https://i.pinimg.com/originals/f7/76/49/f7764902ee90d4fc48b6f795307bc366.jpg"
-  caption: ""
-...
-
-<!-- <lido:objectDescriptionWrap>                                      {{{1 -->
-<!-- <lido:objectDescriptionSet> -->
-<!--
-  - Obs.: A especificação LIDO permite várias unidades de notas descritivas.
-  - Por ora, nosso formato de ficha só tem suporte para um único campo.
-  -->
-A descrição textual da edificação vai aqui.
-É permitido formatar o texto usando Markdown Pandoc
-(ver https://pandoc.org).
-
+  caption: "" # Legenda e créditos da imagem.
 ---
-# Indicar as referências bilbiográficas para a descrição textual aqui,
-# usando a chave de citação do Zotero precedida por "@".
-# Separar referências por vírgula.
-# <lido:objectDescriptionSet><lido:source>
-nocite: ""
-# Outros metadados referentes à descrição textual devem ser incluídos a seguir,
-# pendendo encontrarmos uma solução melhor para eles.
-author: "" # ORCID do membro da equipe responsável pelo conteúdo.
-rights: # http://terminology.lido-schema.org/rightsType_type
-  type: "http://terminology.lido-schema.org/lido00921"
-  date:
-    earliestDate: # ISO 8601.
-  holder:  # TODO: Formatar como os demais campos `legalBody`.
-  href: "" # URI de uma licença genérica. Omitir se não houver.
-  value:   # Se não houver `href`, preencher este grupo.
-    - lang: "pt"
-      text: ""
-credit: "" # Representação textual de autoria e direitos.
-...
-<!-- </lido:objectDescriptionSet> -->
-<!-- </lido:objectDescriptionWrap> -->
 ```
 
+
+### Conteúdo
+
+Deixe uma linha em branco após o fechamento dos metadados e inclua aqui
+uma descrição morfológica e histórica da edificação com texto livre,
+usando formatação Markdown.
+
+Poderá incluir um segundo bloco de metadados para indicar as referências 
+bibliográficas da descrição textual, no campo `nocite`.
+O formato é uma lista de chaves de citação do Zotero
+(cada uma começando com `@`) separadas por vírgulas.
+
+```yaml
+---
+nocite: ""
+---
+```
+
+
+## Observações complementares
+
+[Casa dos Sete Candeeiros]: https://github.com/arqtrad/casa/blob/main/br-ba-salvador-casa_7_candeeiros.md?plain=1

@@ -50,7 +50,7 @@ que estruturam os sites dos Documentários.
 
 - 📚 No **[Zotero]** temos a biblioteca pública do projeto,
   onde pode ver todas as referências que utilizamos. Siga o
-  [[Manual de configuração do Zotero]] para este projeto se pretende
+  [[Tutorial de configuração do Zotero]] para este projeto se pretende
   contribuir com a produção de fichas de conteúdo.
 
 [Zotero]: https://www.zotero.org/groups/2495935/arquitetura_tradicional_luso-brasileira/

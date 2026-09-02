@@ -467,7 +467,23 @@ locationHistoric:
 
 ##### Repositórios
 
-A fazer.
+<details>
+  <summary>O que são repositórios e como cadastrar</summary>
+
+  Usamos repositórios para indicar a inclusão da edificação em perímetros de 
+  sítios do patrimônio cultural, etc.
+
+  Os repositórios devem ser cadastrados de modo semelhante às informações de 
+  georreferenciamento, usando o tipo `other`.
+
+</details>
+
+```yaml
+repository:
+  - type: "other"
+    display: ""
+    source:
+```
 
 #### Grupo 4 : informações descritivas (opcional)
 
@@ -799,8 +815,6 @@ relation:
     # Portanto, se estamos citando uma pintura que retrata a edificação
     # objeto desta ficha, o tipo de relação será "Is Depicted In", na
     # voz passiva.
-  # </lido:relatedWorkRelType>
-  # <lido:relatedWork>                                              {{{6
     display_object: "" # <lido:displayObject xml:lang="@lang">       {{{7
     # <lido:object>                                                 {{{7
     # Para objetos não cadastrados no nosso banco de dados,
@@ -819,9 +833,6 @@ relation:
     object_note: # <lido:objectNote>
       text: ""
       source: # Fonte para a descrição do objeto, se houver.
-    # </lido:object>
-  # </lido:relatedWork>
-  # <lido:sourceRelatedWorkSet>                                     {{{6
     # O grupo `source` serve para indicar fontes de informação SOBRE
     # este relacionamento. No caso de uma relação de referência
     # bibliográfica (is documented by), a referência deve ser cadastrada
@@ -835,10 +846,16 @@ relation:
 <details>
   <summary>:lock_with_ink_pen: Como declarar os direitos incidentes :</summary>
 
-  > :warning: Este bloco se refere a eventuais direitos autorais sobre 
-  > A EDIFICAÇÃO E O SEU PROJETO, não sobre o conteúdo da ficha.
+  > :warning: Este bloco se refere a eventuais direitos autorais sobre A 
+  > EDIFICAÇÃO E O SEU PROJETO, não sobre o conteúdo da ficha ou sobre a 
+  > iconografia relacionada.
 
   Os direitos podem ser do tipo `generic` (padrão) ou `specific`.
+
+  Por padrão, as casas tradicionais pertencem ao domínio público até prova em 
+  contrário.
+  Essa informação e a declaração de direitos NKC (Sem direito autoral 
+  conhecido) NÃO PODE ser omitida da ficha.
 
   * Preencher `earliest_date` com a data de início da vigência dos direitos ou 
     a data do preenchimento da ficha.
@@ -860,23 +877,21 @@ rights:
     holder:
 ```
 
-#### Grupo 8 : Coleções
+#### Grupo 8 : Coleções (não implementado)
 
 Ainda não implementamos este grupo.
 
 
 #### Grupo 9 : representações gráficas (obrigatório)
 
-Ver o [[Tutorial para elaboração de desenhos]].
+A FAZER: preencher o [[Tutorial para elaboração de desenhos]].
 
 ```yaml
 resource:
-  # <lido:resourceSet lido:sortorder="@sort">                       {{{4
   - sort: # [1-n] Ordem de apresentação dos itens.
-    id: # <lido:resourceID>
+    id:
       type: "uri"
       refid: ""
-    # <lido:resourceRepresentation lido:type="@type">               {{{5
     # Cada recurso pode ser apresentado sob várias representações, como
     # pré-visualização, ampliação, ou serviço IIIF.
     representation:

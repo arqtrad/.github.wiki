@@ -20,7 +20,7 @@ As seguintes ações são prioritárias no âmbito deste projeto :
 - [ ] Estabelecer um vocabulário controlado de materiais e técnicas 
   construtivas, elementos morfológicos e conceitos ;
 - [x] Catalogar um número mínimo de casas como demonstração do projeto ;
-- [ ] Normalizar as fichas de catálogo segundo o padrão LIDO ;
+- [x] Normalizar as fichas de catálogo segundo o padrão LIDO ;
 - [ ] Desenvolver uma interface de preenchimento e edição de fichas ;
 - [ ] Implantar rotinas de importação e exportação de dados
   para SIG e HBIM ;

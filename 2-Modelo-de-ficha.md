@@ -613,7 +613,7 @@ format: # Repetido apenas para dar maior clareza ao recuo dos itens.
 #### Bloco 5 : cronologia (opcional)
 
 <details>
-  <summary>:clock: Linha do tempo</summary>
+  <summary>:hourglass: Linha do tempo</summary>
 
   Instruções de formatação :
   <https://timeline.knightlab.com/docs/json-format.html>
@@ -826,31 +826,42 @@ relation:
 ```
 
 
-#### Bloco 7 : gestão (opcional, mas fortemente recomendado)
+#### Bloco 7 : direitos (obrigatório)
+
+<details>
+  <summary>:lock_with_ink_pen: Como declarar os direitos incidentes :</summary>
+
+  > :warning: Este bloco se refere a eventuais direitos autorais sobre A 
+  > EDIFICAÇÃO, não sobre o conteúdo da ficha.
+
+  Os direitos podem ser do tipo `generic` (padrão) ou `specific`.
+
+  * Preencher `earliest_date` com a data de início da vigência dos direitos ou 
+    a data do preenchimento da ficha.
+  * `latest_date` pode ser omitido se não houver fim da vigência.
+  * `holder` pode ser omitido se a obra estiver no domínio público.
+
+</details>
 
 ```yaml
 rights:
-  - concept: "generic" # Generic or specific: 
-    http://terminology.lido-schema.org/rightsType_type
+  - concept: "generic"
     type:
       type: "uri"
       refid: "https://rightsstatements.org/vocab/NKC/1.0/"
-      display: "Sem direito autoral conhecido" # <lido:creditLine>
-    temporal: # <lido:rightsDate>
+      display: "Sem direito autoral conhecido"
+    temporal:
       earliest_date: # Formatar como outros grupos de data.
       latest_date:
-    holder: # Formatar como `legalBody` mesmo em se tratando de uma
-            # pessoa física.
-# </lido:rightsWorkWrap>
-# -------------------------------------------------------------------- #
-# <lido:collection>                                                 {{{3
-# TODO: Ainda não implementamos este grupo.
-# </lido:collection>
-# -------------------------------------------------------------------- #
+    holder:
 ```
 
+#### Bloco 8 : Coleções
 
-#### Bloco 8 : representações gráficas (obrigatório)
+Ainda não implementamos este grupo.
+
+
+#### Bloco 9 : representações gráficas (obrigatório)
 
 ```yaml
 resource:

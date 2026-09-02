@@ -66,21 +66,29 @@ Campos não preenchidos também devem ser apagadas das fichas.
 ---
 ```
 
-O bloco de metadados começa com uma linha contendo apenas três hífens,
+<details>
+  <summary>Abertura</summary>
+
+O bloco de metadados começa com uma linha contendo apenas três hifens,
 sem nenhuma linha em branco no início do arquivo.
-Não deixe linhas em branco dentro do bloco de metadados.
+Não deixe linhas em branco *dentro* do bloco de metadados.
+
+</details>
 
 #### Bloco 1 : identificação
 
 ```yaml
 title: ""
-title_type: "descriptive"
+title_type: "descriptive" # Opcional, `descriptive` por padrão.
 title_source:   # Opcional
-  - refid: ""   #  Código de citação usado na biblioteca do projeto no Zotero.
+  - refid: ""   # Código de citação usado na biblioteca do projeto no Zotero.
     note: ""    # (Opcional) Complemento à citação, por exemplo número de página.
     display: "" # Apenas se for preciso descrever a fonte de modo diverso
                 # da referência bibliográfica gerada a partir do Zotero.
 ```
+
+<details>
+  <summary>Título preferencial</summary>
 
 Um objeto é obrigatoriamente conhecido por um nome preferencial : `title`.
 Se a edificação não tiver nome próprio, usar como título o endereço
@@ -110,6 +118,20 @@ no [Zotero].
 
 Todos os campos `source` no restante da ficha devem ser preenchidos do mesmo 
 modo. (Equivalente DublinCore: `bibliographiCitation`)
+
+</details>
+
+```yaml
+titles:
+  - type:       # Opcional, mesma lista de opções que `title_type`.
+    display: "" # Obrigatório: conteúdo do título alternativo.
+    source:     # Opcional, formatar como `title_source`.
+```
+
+O bloco `titles` permite cadastrar outros nomes pelos quais a edificação será 
+eventualmente conhecida.
+É uma lista opcional de itens, e se existir, os campos de cada item da lista 
+devem ser preenchidos como os do título principal.
 
 Cada edificação terá um identificador gerado a partir do seu 
 georreferenciamento usando Open Location Code ("PlusCode").
@@ -155,16 +177,21 @@ O campo `source` deve ser formatado como já explicado para `title_source`.
 > Talvez ele não seja relevante para o documentário de arquitetura doméstica.
 
 
-#### Bloco 3 : georreferenciamento
+#### Bloco 3 : localização
 
-A fazer : completar instruções de preenchimento a partir daqui.
+Este bloco corresponde à terminologia do [DublinCore] `coverage > spatial`.
+
+Ele inclui informações de georreferenciamento, nomes históricos de lugares e 
+repositórios ou conjuntos aos quais pertence a edificação (por exemplo, um 
+conjunto urbano tombado / classificado).
+
+As informações de localização, especialmente o georreferenciamento,
+são indispensáveis para espacializar todos os demais atributos da ficha.
+
+
+##### Georreferenciamento
 
 ```yaml
-# DCMI coverage:spatial (continua <lido:objectIdentificationWrap>)  {{{3
-# NOTA DE CONCEITO : no LIDO, a espacialização do objeto é propriedade
-# subordinada à coleção museológica. Por isso, a localização geográfica
-# de bens imóveis fica atrelada a uma concepção institucional de
-# repositório.
 spatial:
 # <lido:repositoryWrap>                                             {{{4
 # <lido:repositorySet lido:type="http://terminology.lido-schema.org/lido01018">
@@ -244,6 +271,18 @@ spatial:
       # </gml:pos></gml:Point>
 #   </lido:repositorySet>
 #   <lido:repositorySet>
+```
+
+DCMI coverage:spatial (continua <lido:objectIdentificationWrap>)  {{{3
+NOTA DE CONCEITO : no LIDO, a espacialização do objeto é propriedade
+subordinada à coleção museológica. Por isso, a localização geográfica
+de bens imóveis fica atrelada a uma concepção institucional de
+repositório.
+
+
+##### Nomes históricos de lugares
+
+```yaml
 locationHistoric:                                                 # {{{5
 # O campo `locationHistoric` se refere a designações alternativas
 # ou jursidições antigas para o mesmo local, NÃO à localização
@@ -765,11 +804,20 @@ header:
   teaser: "https://i.pinimg.com/564x/f7/76/49/f7764902ee90d4fc48b6f795307bc366.jpg"
   overlay_image: "https://i.pinimg.com/originals/f7/76/49/f7764902ee90d4fc48b6f795307bc366.jpg"
   caption: "" # Legenda e créditos da imagem.
----
 ```
 
 
-### Conteúdo
+#### Fim dos metadados
+
+```yaml
+---
+
+```
+
+Fechar o bloco dos metadados com uma linha contendo apenas três hifens.
+
+
+### Conteúdo textual
 
 Deixe uma linha em branco após o fechamento dos metadados e inclua aqui
 uma descrição morfológica e histórica da edificação com texto livre,

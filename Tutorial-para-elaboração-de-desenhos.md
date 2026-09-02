@@ -1,0 +1,1 @@
+Este tutorial compreenderá convenções gráficas, normas para layers, nomenclatura de arquivos / ficheiros, etc.

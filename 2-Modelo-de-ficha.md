@@ -88,7 +88,7 @@ author:
 date:
 ```
 
-#### Bloco 1 : identificação
+#### Grupo 1 : identificação
 
 <details>
   <summary>Título preferencial :</summary>
@@ -240,7 +240,7 @@ excerpt: ""
 ```
 
 
-#### Bloco 2 : tipologia
+#### Grupo 2 : tipologia
 
 <details>
   <summary>Tipo de obra</summary>
@@ -319,7 +319,7 @@ work_type:        # Repetido apenas para dar maior clareza ao recuo dos itens.
 </details>
 
 
-#### Bloco 3 : localização
+#### Grupo 3 : localização
 
 Este bloco corresponde à terminologia do [DublinCore] `coverage > spatial`.
 Na especificação [LIDO], a localização física de um bem se confunde com a sua 
@@ -375,6 +375,8 @@ spatial:
 
 <details>
   <summary>:1234: Como indicar as coordenadas da edificação :</summary>
+
+A FAZER: [[Tutorial de georreferenciamento]].
 
 * Preencher OBRIGATORIAMENTE as linhas `lat` e `lon` com as respectivas 
   coordenadas de latitude e longitude, em graus decimais usando PONTO em vez de 
@@ -463,7 +465,11 @@ locationHistoric:
 ```
 
 
-#### Bloco 4 : informações descritivas (opcional)
+##### Repositórios
+
+A fazer.
+
+#### Grupo 4 : informações descritivas (opcional)
 
 Os blocos de informação abaixo podem ser usados para detalhar a descrição da 
 edificação, caso os dados estejam disponíveis e haja capacidade operacional 
@@ -609,7 +615,7 @@ format: # Repetido apenas para dar maior clareza ao recuo dos itens.
 ```
 
 
-#### Bloco 5 : cronologia (opcional)
+#### Grupo 5 : cronologia (opcional)
 
 <details>
   <summary>:hourglass: Linha do tempo</summary>
@@ -713,15 +719,16 @@ events:
 ```
 
 
-#### Bloco 6 : relacionamentos (opcional)
+#### Grupo 6 : relacionamentos (opcional)
 
-##### Conteúdo
+##### Tema
 
 <details>
-  <summary>Conteúdo</summary>
+  <summary>Como preencher o tema</summary>
 
   Recomenda-se articular o tema em três níveis :
   descrição, identificação e interpretação.
+
   1. DESCRIÇÃO se refere a elementos imediatamente reconhecíveis sem
      necessidade de conhecimento especializado : coluna(ta)s, arcadas,
      brasões, cunhais, ornamentos em geral.
@@ -736,7 +743,7 @@ events:
 
 ```yaml
 subject:
-  - display: "" # <lido:displaySubject xml:lang="@lang">            {{{6
+  - display: ""
     # Para o tipo de tema, seguir o vocabulário controlado em:
     # http://terminology.lido-schema.org/subject_type
     # Equivalentes VRA Core:
@@ -775,7 +782,7 @@ subject:
    que atestam o processo de projeto da edificação.
 
  ATENÇÃO : OS DESENHOS PRODUZIDOS POR ESTE PROJETO DE PESQUISA DEVEM SER 
- CADASTRADOS NO GRUPO `RESOURCE`, MAIS ABAIXO.
+ CADASTRADOS NO GRUPO `resource`, MAIS ABAIXO.
 
  O grupo `relation` é destinado unicamente a cadastrar relações desta
  edificação com objetos autônomos, tais como outras edificações,
@@ -786,9 +793,7 @@ subject:
 
 ```yaml
 relation:
-  # <lido:relatedWorksSet lido:sortorder="@sortorder">              {{{5
-  - display: "" # <lido:displayRelatedWork xml:lang="@lang">        {{{6
-  # <lido:relatedWorkRelType><skos:Concept>                         {{{6
+  - display: ""
     type: "" # http://terminology.lido-schema.org/relatedWorkRelType
     # ATENÇÃO: A obra titular desta ficha é o SUJEITO da relação.
     # Portanto, se estamos citando uma pintura que retrata a edificação
@@ -825,13 +830,13 @@ relation:
 ```
 
 
-#### Bloco 7 : direitos (obrigatório)
+#### Grupo 7 : direitos (obrigatório)
 
 <details>
   <summary>:lock_with_ink_pen: Como declarar os direitos incidentes :</summary>
 
-  > :warning: Este bloco se refere a eventuais direitos autorais sobre A 
-  > EDIFICAÇÃO, não sobre o conteúdo da ficha.
+  > :warning: Este bloco se refere a eventuais direitos autorais sobre 
+  > A EDIFICAÇÃO E O SEU PROJETO, não sobre o conteúdo da ficha.
 
   Os direitos podem ser do tipo `generic` (padrão) ou `specific`.
 
@@ -855,12 +860,14 @@ rights:
     holder:
 ```
 
-#### Bloco 8 : Coleções
+#### Grupo 8 : Coleções
 
 Ainda não implementamos este grupo.
 
 
-#### Bloco 9 : representações gráficas (obrigatório)
+#### Grupo 9 : representações gráficas (obrigatório)
+
+Ver o [[Tutorial para elaboração de desenhos]].
 
 ```yaml
 resource:

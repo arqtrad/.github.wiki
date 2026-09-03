@@ -131,7 +131,7 @@ author:
 date:
 ```
 
-#### Grupo 1 : identificação
+#### Grupo 1 : identificação (obrigatório)
 
 <details>
   <summary>Título preferencial :</summary>
@@ -283,7 +283,7 @@ excerpt: ""
 ```
 
 
-#### Grupo 2 : tipologia
+#### Grupo 2 : tipologia (obrigatório)
 
 <details>
   <summary>Tipo de obra</summary>
@@ -362,7 +362,7 @@ work_type:        # Repetido apenas para dar maior clareza ao recuo dos itens.
 </details>
 
 
-#### Grupo 3 : localização
+#### Grupo 3 : localização (obrigatório)
 
 Este bloco corresponde à terminologia do [DublinCore] `coverage > spatial`.
 Na especificação [LIDO], a localização física de um bem se confunde com a sua 

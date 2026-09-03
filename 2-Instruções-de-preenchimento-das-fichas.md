@@ -58,14 +58,21 @@ provavelmente à partida o repositório da
 [Casa tradicional](https://github.com/arqtrad/casa/),
 usando o botão `Fork 🔽` como ilustrado abaixo :
 
-<!-- Captura de tela -->
+<img width="2440" height="759" alt="Captura de tela" src="https://github.com/user-attachments/assets/6c22dcec-b8e1-4688-a504-d9ea640bdc43" />
 
 A partir daí, pode trabalhar livremente na sua própria cópia do repositório,
 usando as ferramentas `🔄 Sync fork` e  `⤴️ Contribute` para, respectivamente, 
 obter periodicamente atualizações *vindas do* repositório principal e
 propor as suas contribuições *para o* repositório principal.
 
-<!--Captura de tela-->
+<img width="2456" height="1018" alt="Captura de tela" src="https://github.com/user-attachments/assets/25905e40-99ef-4b23-b33e-cfe586c41001" />
+
+<img width="1840" height="861" alt="Captura de tela" src="https://github.com/user-attachments/assets/b5f6ef50-c122-4f01-8ec9-b16207a9b63d" />
+
+Poderá então abrir uma solicitação de integração das suas alterações
+ao repositório principal (**pull request**):
+
+<img width="2506" height="1990" alt="Captura de tela" src="https://github.com/user-attachments/assets/56de1236-6fa0-47f3-9e94-06218dace0a8" />
 
 Se não estiver à vontade para manipular diretamente os repositórios do GitHub, 
 sempre pode contribuir informações, sugestões ou desejos no

@@ -679,17 +679,80 @@ format: # Repetido apenas para dar maior clareza ao recuo dos itens.
 <details>
   <summary>:hourglass: Linha do tempo</summary>
 
-  Instruções de formatação :
+  Instruções gerais de formatação da linha do tempo :
   <https://timeline.knightlab.com/docs/json-format.html>
 
-  As categorias abaixo referenciam recursos externos a este site,
-  em geral.
+  Acrescentamos à estrutura de dados do TimelineJS3 alguns campos do [LIDO].
 
-  A FAZER: compatibilizar formato KnightLab com LIDO.
-
-  O LIDO prevê um único campo de texto, mas o TimelineJS divide em
+  O LIDO prevê um único campo de texto, mas o TimelineJS3 divide em
   `headline` e `text`.
+  É obrigatório preencher um dos dois.
   Além disso, `display_date` faz parte do campo <lido:displayEvent>.
+
+  O campo `href` é opcional e diz respeito, principalmente, a
+  eventos famosos que estejam cadastrados numa base como o Wikidata.
+
+  O campo `type` deve ser preenchido com a URI de um dos tipos de eventos 
+  previstos em <http://terminology.lido-schema.org/eventType>.
+
+  O campo `actor_role > display` pode conter o texto que nomeia e descreve a 
+  atuação de uma pessoa ou instituição no evento em questão.
+  Mas, caso não haja maior detalhamento, por exemplo com a inclusão do agente 
+  num vocabulário controlado, é melhor omitir todo o bloco `actor_role`.
+
+  Caso o agente conste em algum vocabulário controlado, tal como o Union List 
+  of Artists' Names ([ULAN]) do Instituto Getty, preencher os campos
+  `actor_role > name > type > "uri"` e `actor_role > name > refid` com a URI do 
+  registro no vocabulário.
+
+  O campo `actor_role > name > concept` aceita as categorias do [DublinCore] :
+
+  * `personal` : um indivíduo ;
+  * `family` : uma genealogia genética ou social de pessoas, no sentido amplo 
+    (inclusive filhos adotivos, genros / noras, discípulos com vínculos 
+    afetivos ou que herdam o estúdio ou outros bens do mestre, etc.) ;
+  * `corporate` : uma instituição, empresa, escola ou outro grupo 
+    socioeconômico que não constitua laços de caráter familiar.
+
+  Esses campos serão convertidos automaticamente pelo programa nos tipos usados 
+  pelo [LIDO] em <http://terminology.lido-schema.org/actor_type>.
+
+  O vocabulário controlado para o bloco `role` deve usar as categorias do 
+  [AAT] : <http://vocab.getty.edu/page/aat/300024980> e 
+  <http://vocab.getty.edu/page/aat/300025825>.
+
+  Os blocos `qualifier`, `extent` e `source` devem seguir as instruções já 
+  indicadas para blocos semelhantes.
+
+  Em todas as datas, apenas **o ano é obrigatório**.
+  Usar os qualificadores listados em 
+  <http://terminology.lido-schema.org/earliestDate_type> e
+  <http://terminology.lido-schema.org/latestDate_type>, respectivamente para 
+  `start_date` e `end_date`.
+
+  Os blocos opcionais `periods` e `cultures` são previstos pelo [LIDO] para 
+  registrar informações sobre o período histórico ou o contexto cultural nos 
+  quais os `events` tiveram lugar, se for relevante.
+  Usar, para tanto, os vocabulários controlados aplicáveis.
+
+  O mesmo se aplica aos blocos opcionais `materials_tech` e `measurements`,
+  onde é possível cadastrar, respetivamente, informações sobre materiais e 
+  técnicas usados no evento, e medidas aferidas no evento.
+
+  É possível mencionar outro evento relacionado ao evento que está sendo 
+  cadastrado, bem como objetos presentes durante o evento, usando os blocos 
+  `related_event` e `thing_present`.
+
+  :warning: Os blocos `periods`, `cultures`, `materials_tech`, `measurements`, 
+  `related_event` e `thing_present` são opcionais e, em quase todos os casos, 
+  desnecessários para o propósito dos Documentários.
+  Cadastre-os apenas se forem relevantes para o seu próprio projeto de 
+  investigação, e se for o caso, é obrigatório seguir a estrutura de 
+  cadastramento de vocabulários controlados, com os campos `type: "uri"` e 
+  `refid`.
+
+  :picture: O bloco `media` permite incluir uma imagem, vídeo ou miniatura de 
+  página da Wikipédia na visualização da linha do tempo.
 
 </details>
 
@@ -698,83 +761,43 @@ events:
   - text:
       headline: ""
       text: ""
-    # Os campos abaixo não são usados pelo TimelineJS.
-    sortorder: # 1-n
-    # O campo ID (`href`) é opcional e diz respeito, principalmente, a
-    # eventos famosos que estejam cadastrados numa base como o Wikidata.
-    href: "" # <lido:eventID>Wikidata</lido:eventID>
-  #   Equivalentes DCMI:
-  #   alteration, broadcast, bulk, commission, creation, design,
-  #   destruction, discovery, exhibition, inclusive, performance,
-  #   publication, restoration, view, other
-    type: "" # http://terminology.lido-schema.org/eventType
+    href: ""
+    type: ""
     actor_role:
       - display: ""
-            text: ""
-      # Lista de tipos na hierarquia:
-      # http://terminology.lido-schema.org/actor_type
-      # Equivalentes DCMI: personal, corporate, family, other
-        type: "personal"
-        type: "uri"
-        refid: ""
         name:
-          - lang: "pt"
-            text: ""
-            source: # Fonte para a identidade do agente, não para a
-                    # sua atuação no evento. Na maioria dos casos,
-                    # será excesso de preciosismo preencher este campo.
+          concept: "personal"
+          type: "uri"
+          refid: ""
         role:
-        # Usar termos das hierarquias:
-        # ocupações: http://vocab.getty.edu/page/aat/300024980
-        # atividade: http://vocab.getty.edu/page/aat/300025825
-          href: "" # <skos:Concept rdf:about="href">
-        # Usar termos da hierarquia: http://vocab.getty.edu/page/aat/300404264
-        qualifier:   # Omitir o grupo em caso de certeza.
-          - href: "" # Mais de uma categoria de atribuição pode ser usada.
-        extent: # Quando a ação se refere a parte(s) da edificação.
-          - href: ""
+          type: "uri"
+          refid: ""
+        qualifier:
+        extent:
         source:
     start_date:
-      year : "" # Apenas o ano é obrigatório.
+      year : ""
       month: ""
       day  : ""
       display_date: ""
-      type : "" # http://terminology.lido-schema.org/earliestDate_type
+      type : ""
     end_date:
-      year : "" # Apenas o ano é obrigatório.
+      year : ""
       month: ""
       day  : ""
       display_date: ""
-      type: "" # http://terminology.lido-schema.org/latestDate_type
+      type: ""
     periods:
-      - type: "uri"
-        refid: ""
-        display: ""
-    cultures: # <skos:Concept rdf:about="@href"> Mesma estrutura que períodos.
-  # <lido:eventMaterialsTech>
-  # Materiais e técnicas usados no evento.
-  # Mesmas instruções que <lido:objectMaterialsTech>,
-  # provavelmente associado aos tipos de eventos da hierarquia:
-  # http://terminology.lido-schema.org/lido01154
-  # </lido:eventMaterialsTech>
-  # <lido:eventObjectMeasurements>
-  # Aferição de medidas durante o evento. Não é usado para designar
-  # diretamente alterações físicas à edificação, mas para registrar
-  # quando ocorreu um levantamento (por exemplo).
-  # </lido:eventObjectMeasurements>
-  # <lido:relatedEvent>
-  # Registro de um evento não diretamente incidente sobre o objeto, mas
-  # relacionado com o evento aqui registrado.
-  # </lido:relatedEvent>
-  # <lido:thingPresent>
-  # Menciona coisas presentes no evento.
-  # </lido:thingPresent>
-  # O grupo `media` não é usado pelo LIDO, apenas pelo TimelineJS.
-    media:        # Uma mídia por evento, opcional:
-      href: "" # pode ser uma prévia da Wikipédia, imagem ou vídeo.
-      caption: "" # Legenda.
-      credit: "" # Créditos, se houver.
-      alt: "" # Descrição sucinta da mídia para acessibilidade.
+    cultures:
+    materials_tech:
+    measurements:
+    related_event:
+    thing_present:
+    media:
+      href: ""
+      caption: ""
+      credit: ""
+      alt: ""
 ```
 
 
@@ -1061,3 +1084,5 @@ nocite: ""
 [iPatrimonio]: https://ipatrimonio.org/
 
 [VRA Core]: https://www.loc.gov/standards/vracore/
+
+[ULAN]: https://www.getty.edu/research/tools/vocabularies/ulan

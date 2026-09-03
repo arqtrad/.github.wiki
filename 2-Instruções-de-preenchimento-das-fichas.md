@@ -471,7 +471,7 @@ spatial:         # Repetido apenas para dar maior clareza ao recuo dos itens.
       zoom:
       source:
         type: "corporate"
-        term:
+        concept:
           type: "uri"
           refid: ""
           display: ""
@@ -480,7 +480,7 @@ spatial:         # Repetido apenas para dar maior clareza ao recuo dos itens.
       coordinates: ""
       source:
         type: "corporate"
-        term:
+        concept:
           type: "uri"
           refid: ""
           display: ""
@@ -501,7 +501,7 @@ ou ainda se for relevante informar uma região física.
 ```yaml
 locationHistoric:
   - type: "corporate"
-    term:
+    concept:
       type: "uri"
       refid: ""
       display: ""
@@ -665,7 +665,7 @@ format: # Repetido apenas para dar maior clareza ao recuo dos itens.
     display: ""
     material:
       - type: "support"
-        term:
+        concept:
           type: "uri"
           refid: ""
         extent:
@@ -832,7 +832,7 @@ events:
   * `otherTopic` : outros tipos de tema (equivale ao LIDO 
     <http://terminology.lido-schema.org/lido00136>).
 
-  Apenas `type` e `term` são obrigatórios.
+  Apenas `type` e `concept` são obrigatórios.
 
 </details>
 
@@ -841,7 +841,7 @@ subject:
   - display: ""
     type: ""
     extent:
-    term:
+    concept:
       type: "uri"
       refid: ""
       display: ""
@@ -892,7 +892,7 @@ relation:
     # <lido:object>                                                 {{{7
     # Para objetos não cadastrados no nosso banco de dados,
     # usar preferencialmente um identificador universal como Wikidata.
-    term: # <lido:objectID> Formatar como o grupo <lido:objectPublishedID>
+    concept:
     # Preencher os grupos abaixo no caso de o objeto não estar
     # cadastrado nas nossas bases de dados.
     resource: # <lido:objectWebResource>

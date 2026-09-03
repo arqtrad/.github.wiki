@@ -1042,7 +1042,7 @@ nocite: ""
 
 [SmartGit]: https://www.smartgit.dev/
 
-[Fórum de discussão]: https://github.com/arqtrad/arqtrad.github.io/discussions
+[Fórum de discussão]: https://github.com/orgs/arqtrad/discussions 
 
 [*issue* no repositório da Casa]: https://github.com/arqtrad/casa/issues
 

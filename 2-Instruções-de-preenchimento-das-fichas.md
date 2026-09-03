@@ -735,7 +735,7 @@ format: # Repetido apenas para dar maior clareza ao recuo dos itens.
   quais os `events` tiveram lugar, se for relevante.
   Usar, para tanto, os vocabulários controlados aplicáveis.
 
-  O mesmo se aplica aos blocos opcionais `materials_tech` e `measurements`,
+  O mesmo se aplica aos blocos opcionais `material_tech` e `measurements`,
   onde é possível cadastrar, respetivamente, informações sobre materiais e 
   técnicas usados no evento, e medidas aferidas no evento.
 
@@ -743,7 +743,7 @@ format: # Repetido apenas para dar maior clareza ao recuo dos itens.
   cadastrado, bem como objetos presentes durante o evento, usando os blocos 
   `related_event` e `thing_present`.
 
-  :warning: Os blocos `periods`, `cultures`, `materials_tech`, `measurements`, 
+  :warning: Os blocos `periods`, `cultures`, `material_tech`, `measurements`, 
   `related_event` e `thing_present` são opcionais e, em quase todos os casos, 
   desnecessários para o propósito dos Documentários.
   Cadastre-os apenas se forem relevantes para o seu próprio projeto de 
@@ -789,7 +789,7 @@ events:
       type: ""
     periods:
     cultures:
-    materials_tech:
+    material_tech:
     measurements:
     related_event:
     thing_present:
@@ -821,20 +821,27 @@ events:
   3. INTERPRETAÇÃO diz respeito ao significado iconológico, alegórico
      ou político dos elementos, incluindo questões de status e estilo.
 
+  O campo `type` aceita um dos termos abaixo definidos pelo [VRA Core] :
+
+  * `conceptTopic` : tema interpretativo (equivale ao LIDO 
+    <http://terminology.lido-schema.org/lido00524>) ;
+  * `descriptiveTopic` : tema descritivo (equivale ao LIDO 
+    <http://terminology.lido-schema.org/lido00525>) ;
+  * `iconographicTopic` : tema iconográfico (equivale ao LIDO 
+    <http://terminology.lido-schema.org/lido00745>) ;
+  * `otherTopic` : outros tipos de tema (equivale ao LIDO 
+    <http://terminology.lido-schema.org/lido00136>).
+
+  Apenas `type` e `term` são obrigatórios.
+
 </details>
 
 ```yaml
 subject:
   - display: ""
-    # Para o tipo de tema, seguir o vocabulário controlado em:
-    # http://terminology.lido-schema.org/subject_type
-    # Equivalentes VRA Core:
-    # conceptTopic, descriptiveTopic, iconographicTopic, otherTopic
-    type: "descriptiveTopic"
-    extent: # Opcional <lido:extentSubject><skos:Concept [Objects Facet]>
-    # Usar vocabulário controlado para apresentar o tema em termos de
-    # descrição, identificação ou interpretação:
-    concept: # <lido:subjectConcept><skos:Concept>
+    type: ""
+    extent:
+    term:
       type: "uri"
       refid: ""
       display: ""

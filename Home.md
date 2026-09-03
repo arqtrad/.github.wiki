@@ -33,8 +33,8 @@ que estruturam os sites dos Documentários.
   a serem vencidos na implantação do projeto, bem como
   a visão de longo prazo que orienta o nosso trabalho.
 
-- O **[[Modelo de ficha|2 Modelo de ficha]]** é um arquivo comentado que 
-  demonstra o formato de inserção das informações e explica a lógica 
+- As **[[instruções de preenchimento das fichas|2 Instruções de preenchimento das fichas]]**
+  explicam o formato de inserção das informações e a lógica 
   estruturante do cadastro.
 
 - 🗂️ O projeto está dividido em vários

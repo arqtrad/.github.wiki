@@ -1,9 +1,10 @@
-
 ## Orientações gerais
 
 Todas as fichas dos projetos dos Documentários da arquitetura tradicional são 
 arquivos de texto sem formatação, que podem ser criados e editados em programas 
 como o Notepad++, Sublime Text, ou Zettlr, entre muitos outros.
+Elas podem, também, ser criadas e editadas diretamente online no repositório do 
+GitHub.
 
 > :warning: As fichas **não** devem ser criadas nem editadas em processadores 
 > de texto formatado, tais como Microsoft Word, Google Docs, ou LibreOffice.
@@ -36,6 +37,41 @@ Instituto do Patrimônio Histórico e Artístico Nacional (IPHAN).
 [DublinCore]: https://www.dublincore.org/specifications/dublin-core/dcmi-terms/
 
 [SICG]: https://sicg.iphan.gov.br/sicg/manual/manual.html
+
+
+## Antes de começar
+
+Para contribuir com os Documentários da Arquitetura Tradicional, você ou
+o seu grupo de pesquisa precisa ter sua própria versão dos repositórios.
+
+Comece aprendendo um pouco sobre como trabalhar com controle de versão no Git e 
+no GitHub, estudando
+[estes tutoriais em português](https://programminghistorian.org/pt/licoes/git-ferramenta-metodologica-projetos-historia-1)
+no site [Programming Historian].
+Em Windows ou MacOS, o jeito mais fácil de trabalhar com repositórios de dados 
+no GitHub é instalando o [GitHub Desktop].
+No Linux, há outras opções, como o [SmartGit]
+(também disponível para Windows e MacOS).
+
+Em seguida, precisa **bifurcar** (fork) o repositório no qual vai trabalhar, 
+provavelmente à partida o repositório da
+[Casa tradicional](https://github.com/arqtrad/casa/),
+usando o botão `Fork 🔽` como ilustrado abaixo :
+
+<!-- Captura de tela -->
+
+A partir daí, pode trabalhar livremente na sua própria cópia do repositório,
+usando as ferramentas `🔄 Sync fork` e  `⤴️ Contribute` para, respectivamente, 
+obter periodicamente atualizações *vindas do* repositório principal e
+propor as suas contribuições *para o* repositório principal.
+
+<!--Captura de tela-->
+
+Se não estiver à vontade para manipular diretamente os repositórios do GitHub, 
+sempre pode contribuir informações, sugestões ou desejos no
+[Fórum de discussão] deste projeto de pesquisa.
+Se tiver contribuições pontuais sobre fichas específicas, formatos ou lacunas, 
+pode também abrir uma [*issue* no repositório da Casa].
 
 
 ## Modelo de ficha com instruções e comentários
@@ -990,7 +1026,18 @@ nocite: ""
 
 ## Observações complementares
 
+
 [Casa dos Sete Candeeiros]: https://github.com/arqtrad/casa/blob/main/br-ba-salvador-casa_7_candeeiros.md?plain=1
+
+[Programming Historian]: https://programminghistorian.org/pt/
+
+[GitHub Desktop]: https://github.com/apps/desktop?locale=pt-br
+
+[SmartGit]: https://www.smartgit.dev/
+
+[Fórum de discussão]: https://github.com/arqtrad/arqtrad.github.io/discussions
+
+[*issue* no repositório da Casa]: https://github.com/arqtrad/casa/issues
 
 [Zotero]: https://www.zotero.org/groups/2495935/arquitetura_tradicional_luso-brasileira/
 
@@ -999,8 +1046,6 @@ nocite: ""
 [QGIS]: https://qgis.org/
 
 [ORCiD]: https://orcid.org/
-
-[SICG]: https://sicg.iphan.gov.br/
 
 [SIPA]: https://monumentos.gov.pt/
 

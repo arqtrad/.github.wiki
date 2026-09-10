@@ -389,11 +389,14 @@ Em ambos os casos, DEVE ser indicado o tipo de locação :
 
 * `site` designa a localização real, atual da edificação — é o que será usado 
   em quase todos os casos ;
-* `formerSite` indica que a edificação não se encontra mais no local indicado, 
+* `former_site` indica que a edificação não se encontra mais no local indicado, 
   seja porque foi deslocada ou demolida ;
 * `intended` sinaliza que a edificação devia ocupar um certo local, mas não 
   chegou a ser construída ;
 * `other` para casos não contemplados em nenhuma das categorias acima.
+
+`former_site`, `intended` e `other` recebem uma lista de lugares formatados
+do mesmo modo que o grupo `site`.
 
 :mailbox_with_no_mail:
 O campo `display` deve ser usado para cadastrar o endereço postal da 
@@ -408,12 +411,15 @@ As instruções de preenchimento são as mesmas que para os
 
 ```yaml
 spatial:
-  - type: "site"
+  site:
     display: ""
     place:
       type: "uri"
       refid: ""
       display: ""
+  former_site:
+    - display: ""
+      ...
 ```
 
 <details>

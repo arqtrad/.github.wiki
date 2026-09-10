@@ -466,7 +466,7 @@ Como exemplo, no [QGIS], isso pode ser feito seguindo as instruções abaixo :
 
 ```yaml
 spatial:         # Repetido apenas para dar maior clareza ao recuo dos itens.
-  - type: "site" # Repetido apenas para dar maior clareza ao recuo dos itens.
+  site:          # Repetido apenas para dar maior clareza ao recuo dos itens.
     display: ""  # Repetido apenas para dar maior clareza ao recuo dos itens.
     place:       # Repetido apenas para dar maior clareza ao recuo dos itens.
       ...        # Detalhes omitidos, ver acima.
@@ -495,7 +495,7 @@ spatial:         # Repetido apenas para dar maior clareza ao recuo dos itens.
 
 ##### Nomes históricos de lugares
 
-O campo `locationHistoric` se refere a designações alternativas
+O campo `location_historic` se refere a designações alternativas
 ou jurisdições antigas para o mesmo local, NÃO à localização
 original de uma construção fisicamente deslocada
 (para tanto, cadastrar outra localização do tipo `formerSite`).
@@ -505,7 +505,7 @@ o Oeste da Bahia, que originalmente pertencia a Pernambuco,
 ou ainda se for relevante informar uma região física.
 
 ```yaml
-locationHistoric:
+location_historic:
   - type: "corporate"
     concept:
       type: "uri"

@@ -343,8 +343,8 @@ O conteúdo de cada bloco é uma lista semelhante à do grupo
 </details>
 
 ```yaml
-work_type:        # Repetido apenas para dar maior clareza ao recuo dos itens.
-  use:            # Repetido apenas para dar maior clareza ao recuo dos itens.
+work_type:
+  condition:
     - refid: ""
       type: "uri"
       display: ""
@@ -413,7 +413,7 @@ As instruções de preenchimento são as mesmas que para os
 spatial:
   site:
     display: ""
-    place:
+    name:
       type: "uri"
       refid: ""
       display: ""
@@ -468,28 +468,22 @@ Como exemplo, no [QGIS], isso pode ser feito seguindo as instruções abaixo :
 spatial:         # Repetido apenas para dar maior clareza ao recuo dos itens.
   site:          # Repetido apenas para dar maior clareza ao recuo dos itens.
     display: ""  # Repetido apenas para dar maior clareza ao recuo dos itens.
-    place:       # Repetido apenas para dar maior clareza ao recuo dos itens.
+    name:       # Repetido apenas para dar maior clareza ao recuo dos itens.
       ...        # Detalhes omitidos, ver acima.
     location:
       lat:
       lon:
       alt:
-      zoom:
-      source:
-        type: "corporate"
-        concept:
-          type: "uri"
-          refid: ""
-          display: ""
+    zoom:
     extent:
       type: "Polygon" # Polygon ou MultiPolygon
       coordinates: ""
-      source:
-        type: "corporate"
-        concept:
-          type: "uri"
-          refid: ""
-          display: ""
+    source:
+      type: "corporate"
+      name:
+        type: "uri"
+        refid: ""
+        display: ""
 ```
 
 
@@ -507,7 +501,7 @@ ou ainda se for relevante informar uma região física.
 ```yaml
 location_historic:
   - type: "corporate"
-    concept:
+    name:
       type: "uri"
       refid: ""
       display: ""
@@ -965,71 +959,188 @@ Ainda não implementamos este grupo.
 
 A FAZER: preencher o [[Tutorial para elaboração de desenhos]].
 
+
+##### Identificação das representações gráficas
+
+<details>
+  <summary>
+    :triangular_ruler: Como identificar os desenhos
+  </summary>
+
+  Cada representação gráfica da nossa edificação deve ser identificada e 
+  descrita com precisão, usando os padrões internacionais de interoperabilidade 
+  de documentação arquitetônica.
+
+  `type:`
+  : Usar um vocabulário controlado para identificar o tipo de representação,
+    por exemplo as hierarquias do Getty AAT
+    [obras visuais](http://vocab.getty.edu/hier/aat/300191086).
+    ou [formatos de informação](http://vocab.getty.edu/hier/aat/300220751)
+
+  `rel_type:`
+  : Usamos os tipos de relação previstos pelo [VRA Core].
+  Provavelmente necessitamos apenas de :
+  
+  - `planFor` : desenho técnico bidimensional de levantamento
+    (padrão, pode ser omitido) ;
+  - `modelFor` : modelo tridimensional, com ou sem informações construtivas 
+    associadas (BIM) ;
+  - `imageOf` : outras representações em duas dimensões da edificação ;
+  - `preparatoryFor` : representação técnica de projeto para intervenções a 
+    serem realizadas (ou já realizadas) na edificação.
+
+  `description:`
+  : Um título para a representação gráfica.
+    Deve ser sucinto e descritivo, incluindo apenas as informações necessárias 
+    para o distinguir de representações eventualmente semelhantes,
+    por exemplo grau de precisão ou número da revisão.
+
+  `perspective:`
+  : Tipo de vista do desenho. Usar a numeração da ISO 19650--2 :
+
+    - 0 = geral
+    - 1 = planta baixa (padrão, pode ser omitido)
+    - 2 = elevação
+    - 3 = corte
+    - 4 = mapa de elementos
+    - 5 = detalhe
+    - 6 = mapa de revestimentos
+    - 7 = planta de forro
+    - 8 = vista ou modelo 3D
+    - 9 = definido pelo agente
+
+  `unit:`
+  : Unidade de medida usada no dimensionamento da representação,
+    por exemplo metros ou milímetros (usar um vocabulário controlado).
+
+  `date:`
+  : Data de execução desta representação gráfica,
+    pode ser um campo de data complexa.
+    Incluir descrição textual em `display` somente se houver necessidade de
+    mencionar alguma particularidade sobre o processo de produção deste
+    desenho, diferenças com respeito a versões anteriores, etc.
+
+  `source:`
+  : Entidade que forneceu este desenho, por padrão é o nosso projeto.
+
+  `citation:`
+  : Fontes de informação usadas para a produção deste desenho.
+
+  `credit:`
+  : [ORCiD] da pessoa que executou esta representação gráfica.
+
+  `rights:`
+  : Direitos sobre esta representação, caso sejam diferentes dos direitos sobre
+    a ficha da edificação.
+
+</details>
+
 ```yaml
 resource:
-  - sort: # [1-n] Ordem de apresentação dos itens.
-    id:
+  - id:
       type: "uri"
       refid: ""
-    # Cada recurso pode ser apresentado sob várias representações, como
-    # pré-visualização, ampliação, ou serviço IIIF.
-    representation:
-      # http://terminology.lido-schema.org/resourceRepresentation_type
-      - type: "placeholder" # http://terminology.lido-schema.org/resourceRepresentation_type
-        teaser: "" # Link para uma miniatura, se houver
-        format: "" # https://www.dublincore.org/specifications/dublin-core/dcmi-terms/elements11/format/
-        href: "" # Link para o arquivo ou a página que contém a sua representação.
-        measurements: # Um grupo de lista para cada medida (largura, altura, etc.)
-          - type: "http://terminology.lido-schema.org/lido00927"
-            unit:
-              type: "uri"
-              refid: "https://vocab.getty.edu/aat/300266190" # pixels
-            value: # Dimensão numérica, sem unidade nem aspas.
-            scale: # Representação numérica da escala, ou seja, se a escala for
-                   # 1:100, registrar 0.01, por exemplo.
-    # </lido:resourceRepresentation>
-    # <lido:resourceType><skos:Concept rdt:about="@type">           {{{5
-    # Trata-se do suporte (no caso, digital) e não do teor do desenho (planta, corte, etc.).
-    # Provisoriamente incluir LoD neste campo.
-    type: "Desenho técnico LoD100"
-    # </lido:resourceType>
-    # <lido:resourceDescription xml:lang="@lang">                   {{{5
-    # Metadados arquitetônicos
-    # Incluir extent, revision, suitability (B1192), LoD, period/date 
-    # (representados, não do desenho).
+    type:
+      type: "uri"
+      refid: ""
+      display: ""
+    rel_type: "planFor"
     description: ""
-    # </lido:resourceDescription>
-    # <lido:resourcePerspective>                                    {{{5
-    # Tipo de vista do desenho.
-    # 0 = geral, 1 = planta baixa (padrão), 2 = elevação, 3 = corte, 4 = mapa 
-    # de elementos, 5 = detalhe, 6 = mapa de revestimentos, 7 = planta de 
-    # forro, 8 = vista ou modelo 3D, 9 = definido pelo agente
     perspective: 1
-    # </lido:resourcePerspective>
-    # <lido:resourceDateTaken>                                      {{{5
-    date: # Data da versão atual deste desenho.
-      # Incluir descrição textual em `display` somente se houver necessidade de
-      # mencionar alguma particularidade sobre o processo de produção deste
-      # desenho, diferenças com respeito a versões anteriores, etc.
-      display: "" # <lido:displayDate>text</lido:displayDate>
-      # <lido:date>
-      earliest_date:
-      latest_date:
-      # </lido:date>
-    # </lido:resourceDateTaken>
-    # <lido:resourceSource>                                         {{{5
-    source: # Fontes de informação usadas na produção deste desenho.
-    credit: # Pessoa(s) responsável(is) pelo desenho e outros papéis.
-            # Formatar como `legal_body`.
-    # </lido:resourceSource>
-    # <lido:rightsResource>                                         {{{5
-    rights: # Formatar como os outros grupos `rights`.
-    # </lido:rightsResource>
-# </lido:relatedWorksSet>
-# </lido:relatedWorksWrap>
-# </lido:objectRelationWrap>
-# </lido:resourceWrap>
-# </lido:administrativeMetadata>
+    unit:
+    date:
+    source:
+      - type: "corporate"
+        name:
+          type: "uri"
+          refid: "https://tradicional.arq.br"
+          display: "Documentário da arquitetura tradicional"
+    citation:
+    credit: ""
+    rights:
+```
+
+##### Imagens e outros recursos fornecidos para as representações
+
+<details>
+  <summary>
+    :framed_picture: Como identificar as imagens e demais recursos
+  </summary>
+
+  `representation:`
+  : Os desenhos ou modelos da edificação são apresentados online por meio de
+    imagens vetoriais ou bitmap.
+
+    Cada desenho ou modelo pode ser apresentado sob várias representações, como
+    pré-visualização, imagem original, ou serviço [IIIF].
+    Essas imagens devem ser identificadas como segue :
+
+    As categorias de representação previstas no [LIDO] podem ser consultadas
+    em <http://terminology.lido-schema.org/resourceRepresentation_type>
+    e são inseridas na ficha como um mapa contendo :
+
+    `preview_image:`
+    : uma única miniatura da imagem original ;
+
+    `provided_image:`
+    : uma lista de versões ampliadas ou originais da imagem,
+      vetorial ou bitmap ;
+
+    `provided_3d:`
+    : um modelo tridimensional ou IFC da edificação ;
+
+    `service:`
+    : apenas no caso de a imagem ser fornecida como um serviço dinâmico
+      online, tal como a especificação [IIIF] ;
+
+    Obs.: não usamos a opção `placeholder`, ela será preenchida automaticamente 
+    em caso de ausência da miniatura,
+    nem outros tipos de miniaturas que não imagens.
+    A especificação LIDO admite listar mais de uma miniatura,
+    mas tampouco prevemos essa hipótese.
+
+    No processamento da ficha, os nomes acima serão substituídos pela URI do 
+    respetivo termo LIDO.
+
+    Cada mapa acima por sua vez pede as seguintes informações :
+
+    `format:`
+    : Campo disciplinado pela especificação [DublinCore] no campo
+      [format](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/elements11/format/).
+      Esta especificação sugere a [lista de tipos de mídia IANA].
+
+      No caso de haver mais de uma descrição de formato na lista acima,
+      preferir as que começam com `image/`.
+
+    `href:`
+    : Obrigatoriamente uma URI.
+    No caso de `preview_image` ou `provided_image`, o link deve referenciar
+    diretamente o arquivo (ficheiro) da imagem.
+    Em se tratando de `provided_3d` ou `service`, o link deve remeter a uma 
+    página web que forneça a respetiva API ou as informações acerca do modelo.
+    (A FAZER) Ver [Instruções para carregar imagens e desenhos].
+
+</details>
+
+```yaml
+resource:
+  - id:
+    ...
+    representation:
+      preview_image:
+        format: "image/jpeg"
+        href: ""
+      provided_image:
+        - format: "image/vnd.dxf"
+          href: ""
+          measurements:
+            - type: "http://terminology.lido-schema.org/lido00927"
+              unit:
+                type: "uri"
+                refid: "https://vocab.getty.edu/aat/300266190" # pixels
+              value: # Dimensão numérica, sem unidade nem aspas.
+              scale: # Representação numérica da escala, ou seja, se a escala for
+                     # 1:100, registrar 0.01, por exemplo.
 # -------------------------------------------------------------------- #
 header:
   # Incluir uma imagem de cabeçalho e teaser (miniatura) se possível:
@@ -1099,3 +1210,7 @@ nocite: ""
 [VRA Core]: https://www.loc.gov/standards/vracore/
 
 [ULAN]: https://www.getty.edu/research/tools/vocabularies/ulan
+
+[IIIF]: https://iiif.io/
+
+[lista de tipos de mídia IANA]: https://www.iana.org/assignments/media-types

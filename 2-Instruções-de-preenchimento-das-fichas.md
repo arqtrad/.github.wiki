@@ -1012,6 +1012,7 @@ A FAZER: preencher o [[Tutorial para elaboração de desenhos]].
   `unit:`
   : Unidade de medida usada no dimensionamento da representação,
     por exemplo metros ou milímetros (usar um vocabulário controlado).
+    Se omitido, o padrão é milímetros.
 
   `date:`
   : Data de execução desta representação gráfica,
@@ -1120,6 +1121,28 @@ resource:
     página web que forneça a respetiva API ou as informações acerca do modelo.
     (A FAZER) Ver [Instruções para carregar imagens e desenhos].
 
+    `caption:`
+    : Legenda ou título da imagem, para apresentação na galeria do site.
+    Se omitida, a descrição do recurso visual será utilizada no seu lugar.
+
+    `alt:`
+    : Texto alternativo para leitores de tela.
+
+    `credit:`
+    : [ORCiD] de quem forneceu a imagem, se for diferente de quem produziu a 
+    representação gráfica original.
+    Pode ser omitido.
+
+    `measurements:`
+    : Formatar como as medidas do grupo `format`, mas incluindo dimensões
+      digitais em pixels e resolução.
+      Caso seja relevante, incluir a escala do desenho :
+
+      `scale:`
+      : Número inverso da escala da imagem, se ela tiver uma resolução ou
+        tamanho de página definidos.
+        Por exemplo, para um desenho na escala 1 : 100, `scale: 100`.
+
 </details>
 
 ```yaml
@@ -1133,20 +1156,26 @@ resource:
       provided_image:
         - format: "image/vnd.dxf"
           href: ""
+          caption: ""
+          alt: ""
+          credit: ""
           measurements:
-            - type: "http://terminology.lido-schema.org/lido00927"
-              unit:
-                type: "uri"
-                refid: "https://vocab.getty.edu/aat/300266190" # pixels
-              value: # Dimensão numérica, sem unidade nem aspas.
-              scale: # Representação numérica da escala, ou seja, se a escala for
-                     # 1:100, registrar 0.01, por exemplo.
-# -------------------------------------------------------------------- #
+            - ...
+              scale: 1
+```
+
+
+##### Imagens para apresentação no site
+
+Incluir uma imagem de cabeçalho e teaser (miniatura) se possível.
+Pode ser uma imagem histórica, fotografia, etc., desde de permitida a sua 
+reprodução nos sites dos Documentários.
+
+```yaml
 header:
-  # Incluir uma imagem de cabeçalho e teaser (miniatura) se possível:
   teaser: "https://i.pinimg.com/564x/f7/76/49/f7764902ee90d4fc48b6f795307bc366.jpg"
   overlay_image: "https://i.pinimg.com/originals/f7/76/49/f7764902ee90d4fc48b6f795307bc366.jpg"
-  caption: "" # Legenda e créditos da imagem.
+  caption: ""
 ```
 
 

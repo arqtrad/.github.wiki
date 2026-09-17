@@ -380,6 +380,9 @@ são indispensáveis para espacializar todos os demais atributos da ficha.
 
 ##### Georreferenciamento
 
+Veja o [[Tutorial de georreferenciamento]] para maiores detalhes sobre como 
+obter e usar dados de georreferenciamento.
+
 <details>
   <summary>:globe_with_meridians: Como georreferenciar a edificação</summary>
 
@@ -387,20 +390,27 @@ A edificação DEVE ser georreferenciada segundo um ponto e, opcionalmente,
 PODE ser georreferenciada segundo o polígono da sua projeção.
 Em ambos os casos, DEVE ser indicado o tipo de locação :
 
-* `site` designa a localização real, atual da edificação — é o que será usado 
-  em quase todos os casos ;
-* `former_site` indica que a edificação não se encontra mais no local indicado, 
-  seja porque foi deslocada ou demolida ;
-* `intended` sinaliza que a edificação devia ocupar um certo local, mas não 
-  chegou a ser construída ;
-* `other` para casos não contemplados em nenhuma das categorias acima.
+`site:`
+: designa a localização real, atual da edificação — é o que será usado em quase 
+todos os casos ;
+
+`former_site:`
+: Indica que a edificação não se encontra mais no local indicado, seja porque 
+foi deslocada ou demolida ;
+
+`intended:`
+: Sinaliza que a edificação devia ocupar um certo local, mas não chegou a ser 
+construída ;
+
+`other:`
+: Para casos não contemplados em nenhuma das categorias acima.
 
 `former_site`, `intended` e `other` recebem uma lista de lugares formatados
 do mesmo modo que o grupo `site`.
 
 :mailbox_with_no_mail:
-O campo `display` deve ser usado para cadastrar o endereço postal da 
-edificação, sem incluir o nome do município.
+O campo `display` deve ser usado para cadastrar o endereço postal completo da 
+edificação. Para quebra de linha, deixe uma linha em branco.
 
 :link:
 O campo `place` contém uma única referência ao nosso [vocabulário de lugares].
@@ -425,7 +435,7 @@ spatial:
 <details>
   <summary>:1234: Como indicar as coordenadas da edificação :</summary>
 
-A FAZER: [[Tutorial de georreferenciamento]].
+Releia o [[Tutorial de georreferenciamento]] antes de prosseguir.
 
 * Preencher OBRIGATORIAMENTE as linhas `lat` e `lon` com as respectivas 
   coordenadas de latitude e longitude, em graus decimais usando PONTO em vez de 
@@ -436,7 +446,7 @@ A FAZER: [[Tutorial de georreferenciamento]].
   é 0 e o máximo é 18).
 * `source` permite informar a origem dos valores das coordenadas — observe que, 
   neste caso, não usamos a formatação bibliográfica e sim a referência a um 
-  repositório preferencialmente online.
+  repositório, preferencialmente online.
 
 A fonte preferencial de autoridade para o georreferenciamento é um órgão 
 público, por exemplo o IPHAN no Brasil (usando as coordenadas informadas no 
@@ -462,28 +472,33 @@ Como exemplo, no [QGIS], isso pode ser feito seguindo as instruções abaixo :
    copiar os valores e colar na ficha com o grau de precisão (casas decimais) 
    desejado.
 
+Como exemplo abaixo, indicamos como fonte dos dados o SICG do Iphan para a 
+locação (ponto) e o Global Building Atlas para o polígono.
+
 </details>
 
 ```yaml
-spatial:         # Repetido apenas para dar maior clareza ao recuo dos itens.
-  site:          # Repetido apenas para dar maior clareza ao recuo dos itens.
-    display: ""  # Repetido apenas para dar maior clareza ao recuo dos itens.
-    name:       # Repetido apenas para dar maior clareza ao recuo dos itens.
+spatial:
+  site:
       ...        # Detalhes omitidos, ver acima.
     location:
-      lat:
-      lon:
+      lat: -12.975915665500011
+      lon: -38.511749804
       alt:
-    zoom:
+      zoom:
+      source:
+        type: "corporate"
+        name:
+          refid: "https://sicg.iphan.gov.br/sicg/bem/visualizar/159"
+          display: "IPHAN SICG BA-2927408-BI-ED-00020"
     extent:
       type: "Polygon" # Polygon ou MultiPolygon
       coordinates: ""
-    source:
-      type: "corporate"
-      name:
-        type: "uri"
-        refid: ""
-        display: ""
+      source:
+        type: "corporate"
+        name:
+          refid: "https://huggingface.co/datasets/zhu-xlab/GBA.LoD1"
+          display: "Global Building Atlas LoD1"
 ```
 
 

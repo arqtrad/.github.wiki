@@ -377,8 +377,7 @@ conjunto urbano tombado / classificado).
 As informações de localização, especialmente o georreferenciamento,
 são indispensáveis para espacializar todos os demais atributos da ficha.
 
-
-##### Georreferenciamento
+##### Endereçamento
 
 Veja o [[Tutorial de georreferenciamento]] para maiores detalhes sobre como 
 obter e usar dados de georreferenciamento.
@@ -431,6 +430,9 @@ spatial:
     - display: ""
       ...
 ```
+
+
+##### Georreferenciamento
 
 <details>
   <summary>:1234: Como indicar as coordenadas da edificação :</summary>

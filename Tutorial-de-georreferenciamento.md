@@ -59,20 +59,76 @@ As instruções a seguir são para o [QGIS], caso use outro programa deverá
 encontrar outro modo de chegar ao mesmo resultado.
 
 
-## Locação
+## Preencher a locação
 
 Esta seção mostra como obter as coordenadas do centro geométrico de uma 
 edificação no QGIS.
 Neste exemplo, usamos uma quadrícula do Global Building Atlas,
 mas as instruções servem para qualquer camada vetorial.
 
-:warning: IMPORTANTE : verifique sempre se a projeção da camada está em 
-EPSG:4326 (WGS84).
+:warning: IMPORTANTE : verifique sempre se a projeção da camada do Global 
+Building Atlas está em EPSG:4326 (WGS84).
+Caso contrário, as coordenadas podem ser geradas em metros UTM em vez de graus 
+geográficos.
 
 
 Use a função `Vector > Geometry Tools > Centroids` para gerar o ponto no centro 
 geométrico da edificação.
+Em seguida, selecione o ponto que terá sido gerado numa camada temporária,
+e obtenha as suas coordenadas.
+Um modo conveniente de fazer isso é com o plugin `GetWKT` :
 
+
+Copie a latitude e a longitude para a ficha da edificação como segue :
+
+```yaml
+spatial:
+  site:
+    location:
+      lat: -12.975915665500011
+      lon: -38.511749804
+      source:
+        type: "corporate"
+        name:
+          refid: "https://huggingface.co/datasets/zhu-xlab/GBA.LoD1"
+          display: "Global Building Atlas LoD1"
+```
+
+## Preencher a implantação
+
+Com o polígono da edificação selecionado, use diretamente o plugin `GetWKT` na 
+função `get JSON` para obter as coordenadas da implantação da edificação :
+
+
+
+Copie a parte do resultado que inclui os colchetes `[[[...]]]` e cole na ficha 
+da edificação como segue :
+
+```yaml
+spatial:
+  site:
+    display: "Ladeira da Praça, 8
+
+    Salvador, Bahia, Brasil"
+    name:
+      refid: "https://lugar.tradicional.arq.br/32FHX+7H"
+    location:
+      lat: -12.975915665500011
+      lon: -38.511749804
+      source:
+        type: "corporate"
+        name:
+          refid: "https://huggingface.co/datasets/zhu-xlab/GBA.LoD1"
+          display: "Global Building Atlas LoD1"
+    extent:
+      type: "Polygon"
+      coordinates: ""
+      source:
+        type: "corporate"
+        name:
+          refid: "https://huggingface.co/datasets/zhu-xlab/GBA.LoD1"
+          display: "Global Building Atlas LoD1"
+```
 
 
 [GBA.LoD1]: https://huggingface.co/datasets/zhu-xlab/GBA.LoD1

@@ -189,13 +189,13 @@ diferente.
 Se necessário, incluir no campo `note` uma especificação adicional, como o 
 número da página da referência bibliográfica de onde a informação foi extraída.
 
-Todos os campos `source` no restante da ficha devem ser preenchidos do mesmo 
+Todos os campos `bibliographic_citation` no restante da ficha devem ser preenchidos do mesmo 
 modo. (Equivalente DublinCore: `bibliographiCitation`)
 
 </details>
 
 ```yaml
-title_source:
+bibliographic_citation:
   - refid: ""
     note: ""
 ```
@@ -215,10 +215,11 @@ Este bloco pode ser omitido por completo se não houver títulos alternativos.
 </details>
 
 ```yaml
-titles:
+alt_name:
   - type: ""
+    title_preference: ""
     display: ""
-    source: ""
+    bibliographic_citation: ""
 ```
 
 <details>
